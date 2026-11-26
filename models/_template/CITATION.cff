@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the source paper first, then this model record."
+title: "{{MODEL_NAME}}"
+type: dataset
+authors:
+  - name: "Particael"
+version: ""
+date-released: ""
+doi: ""
+license: MIT
+preferred-citation: {}
+references: []

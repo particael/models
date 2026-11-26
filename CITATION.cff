@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the source paper of the model first, then this record."
+title: "{{REPO_TITLE}}"
+type: software
+authors:
+  - name: "Particael"
+version: ""
+date-released: ""
+doi: ""
+license: MIT
+repository-code: ""
+url: ""
+abstract: ""
+keywords: []

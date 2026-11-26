@@ -1,0 +1,2 @@
+# sha256  relative/path   (expected generated UFO files; filled by the packaging tool)
+{{SHA256}}  {{UFO_FILE}}
