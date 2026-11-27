@@ -4,4 +4,5 @@ Every proposal sent to MadGraph or to a model's authors, with link and status. T
 
 | Date | Target | Link | Status |
 |---|---|---|---|
-| {{DATE}} | {{TARGET}} | {{LINK}} | {{STATUS}} |
+
+Nothing has been sent yet. Observations that are being prepared are in [`OBSERVATIONS.md`](OBSERVATIONS.md).
