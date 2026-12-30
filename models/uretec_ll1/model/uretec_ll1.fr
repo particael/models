@@ -1,0 +1,106 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_CZZ18_LL1";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version -> "2.1",
+  Date -> "25.11.2026",
+  References -> {"L. Calibbi, R. Ziegler, J. Zupan, Minimal Models for Dark Matter and the Muon g-2 Anomaly, arXiv:1804.00009v2, Table 1 (LL column 5, bold; PDF p.6)", "same paper, Appendix B.1, Eqs. (B.6)-(B.9) (PDF p.28)"}
+};
+
+M$ClassesDescription = {
+  S[601] == { ClassName -> S0, SelfConjugate -> True, Mass -> {MS0, Internal}, Width -> {WS0, 0.0},
+    PropagatorLabel -> "S0", PropagatorType -> D, PropagatorArrow -> None, PDG -> 9907301, ParticleName -> "s0",
+    FullName -> "scalar mass eigenstate (rxSx0R)" },
+  F[602] == { ClassName -> FN, SelfConjugate -> False, Mass -> {MFN, Internal}, Width -> {WFN, 3.509366495176292},
+    QuantumNumbers -> {Q -> 0, LeptonNumber -> 1}, PropagatorLabel -> "FN", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907311,
+    ParticleName -> "f0", AntiParticleName -> "f0~", FullName -> "Dirac fermion mass eigenstate" },
+  F[603] == { ClassName -> FM, SelfConjugate -> False, Mass -> {MFM, Internal}, Width -> {WFM, 3.509366495176292},
+    QuantumNumbers -> {Q -> -1, LeptonNumber -> 1}, PropagatorLabel -> "FM", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907312,
+    ParticleName -> "f-", AntiParticleName -> "f+", FullName -> "Dirac fermion mass eigenstate" }
+};
+
+M$Parameters = {
+  kap == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "+ kappa S0^2 |H|^2 (B.9)" },
+  MS2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 2, Value -> 40000.0,
+    Description -> "- 1/2 M_S^2 S0^2 (B.7)" },
+  xi == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 3, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "+ xi S0^4 (B.9)" },
+  MF == { ParameterType -> External, BlockName -> MASSNEW, OrderBlock -> 1, Value -> 500.0,
+    Description -> "- M_F (Fbar_- F_- + Fbar_0 F_0) (B.7); our default" },
+  lamLabs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|lamL| lepton flavour 1, generation 1 ((B.7))" },
+  lamLph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 1, Value -> 0.0,
+    Description -> "phase of lamL lepton flavour 1, generation 1 (rad)" },
+  lamLabs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 2, Value -> 1.0, InteractionOrder -> {QED, 1},
+    Description -> "|lamL| lepton flavour 2, generation 1 ((B.7))" },
+  lamLph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 2, Value -> 0.0,
+    Description -> "phase of lamL lepton flavour 2, generation 1 (rad)" },
+  lamLabs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 3, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|lamL| lepton flavour 3, generation 1 ((B.7))" },
+  lamLph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 3, Value -> 0.0,
+    Description -> "phase of lamL lepton flavour 3, generation 1 (rad)" },
+  lamL11 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lamLabs11 Exp[I lamLph11],
+    InteractionOrder -> {QED, 1}, Description -> "lamL = modulus x exp(i phase)" },
+  lamL21 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lamLabs21 Exp[I lamLph21],
+    InteractionOrder -> {QED, 1}, Description -> "lamL = modulus x exp(i phase)" },
+  lamL31 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lamLabs31 Exp[I lamLph31],
+    InteractionOrder -> {QED, 1}, Description -> "lamL = modulus x exp(i phase)" },
+  MS0 == { ParameterType -> Internal, Value -> Sqrt[MS2 + kap*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MFN == { ParameterType -> Internal, Value -> MF,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MFM == { ParameterType -> Internal, Value -> MF,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" }
+};
+
+LKinS := Block[{mu}, 1/2 del[S0, mu] del[S0, mu]];
+LKinF := Block[{mu},
+  + I FNbar.Ga[mu].del[FN, mu]
+  + I FMbar.Ga[mu].del[FM, mu]
+  + g1 (-1/2) HC[1] (1) FNbar.Ga[mu].ProjM.FN B[mu]
+  + gw (1/2) HC[1] (1) FNbar.Ga[mu].ProjM.FN Wi[mu, 3]
+  + gw (1/2) HC[1] (1) FNbar.Ga[mu].ProjM.FM Wi[mu, 1]
+  + gw (-1/2*I) HC[1] (1) FNbar.Ga[mu].ProjM.FM Wi[mu, 2]
+  + gw (1/2) HC[1] (1) FMbar.Ga[mu].ProjM.FN Wi[mu, 1]
+  + gw ((1/2)*I) HC[1] (1) FMbar.Ga[mu].ProjM.FN Wi[mu, 2]
+  + g1 (-1/2) HC[1] (1) FMbar.Ga[mu].ProjM.FM B[mu]
+  + gw (-1/2) HC[1] (1) FMbar.Ga[mu].ProjM.FM Wi[mu, 3]
+  + g1 (1/2) HC[-1] (-1) (-FMbar.Ga[mu].ProjP.FM) B[mu]
+  + gw (1/2) HC[-1] (-1) (-FMbar.Ga[mu].ProjP.FM) Wi[mu, 3]
+  + gw (1/2) HC[-1] (1) (-FNbar.Ga[mu].ProjP.FM) Wi[mu, 1]
+  + gw (-1/2*I) HC[-1] (1) (-FNbar.Ga[mu].ProjP.FM) Wi[mu, 2]
+  + gw (1/2) HC[1] (-1) (-FMbar.Ga[mu].ProjP.FN) Wi[mu, 1]
+  + gw ((1/2)*I) HC[1] (-1) (-FMbar.Ga[mu].ProjP.FN) Wi[mu, 2]
+  + g1 (1/2) HC[1] (1) (-FNbar.Ga[mu].ProjP.FN) B[mu]
+  + gw (-1/2) HC[1] (1) (-FNbar.Ga[mu].ProjP.FN) Wi[mu, 3]];
+
+feynmangaugerules := If[Not[FeynmanGauge], {G0|GP|GPbar -> 0}, {}];
+
+LPotNew := ( 0
+
+  - kap ((Phibar[1])*(Phi[1])*(S0)^2 + (Phibar[2])*(Phi[2])*(S0)^2)
+
+  - MS2 ((1/2)*(S0)^2)
+
+  - xi ((S0)^4)
+ ) /. feynmangaugerules;
+
+LYukNew0 := ( 0
+
+  - (1) MF (1) (1) FNbar.ProjM.FN
+  - (-1) MF (1) (-1) FMbar.ProjM.FM
+
+  - ((S0)) lamL11 (-1) FMbar.ProjM.e
+  - ((S0)) lamL21 (-1) FMbar.ProjM.mu
+  - ((S0)) lamL31 (-1) FMbar.ProjM.ta
+  - (-(S0)) lamL11 (1) FNbar.ProjM.ve
+  - (-(S0)) lamL21 (1) FNbar.ProjM.vm
+  - (-(S0)) lamL31 (1) FNbar.ProjM.vt
+ );
+LYukNew := (LYukNew0 + HC[LYukNew0]) /. feynmangaugerules;
+
+LNew := LKinS + LKinF + LPotNew + LYukNew;
+LFull := LSM + LNew;

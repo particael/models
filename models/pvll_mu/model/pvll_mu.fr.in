@@ -1,0 +1,138 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "PVLL_Mu_DarkPhoton"@@SM_1@@"Particael"},
+  Version    -> "1.0",
+  Date       -> "24.11.2026",
+  References -> {"K. Tewary, S. Biswas, S. Verma, arXiv:2511.00578v3, Eqs.(1)-(13),(18),(20), App. A"}
+};
+
+M$GaugeGroups = {
+  U1D @@SM_2@@ gD,
+    GaugeBoson       -> Ad,
+    Charge           -> QD
+  }
+};
+
+IndexRange[Index[LepGen]] = Range[4];  IndexStyle[LepGen, f];
+
+M$ClassesDescription = {
+
+  @@SM_3@@, mup@@SM_4@@LepGen]},
+    FlavorIndex      -> LepGen@@SM_5@@, {MMUP, 1000.@@SM_6@@ 0, {WMUP, 51.22916@@SM_7@@ @@SM_8@@, "mup"@@SM_9@@, 9905013@@SM_10@@, "mup"@@SM_11@@, "mup~"@@SM_12@@, "Heavy muon partner (portal VLL)"@@SM_13@@,ff2@@SM_14@@ UL3[ff,ff2] l[sp2,ff2@@SM_15@@,ff2@@SM_16@@ UR3[ff,ff2] l[sp2,ff2]] }
+  },
+
+  F[101] == {
+    ClassName      -> MUPG@@SM_17@@
+    @@SM_18@@, QD -> 1},
+    Definitions    -> { MUPG[sp1@@SM_19@@ (ProjM[sp1,sp2] UL4[ff2] + ProjP[sp1,sp2] UR4[ff2]) l[sp2,ff2]] }
+  },
+
+  V[5] == {
+    ClassName       -> Ad@@SM_20@@MAd, 90.},
+    Width           -> {WAd, 0.003798119},
+    ParticleName    -> "ad",
+    PDG             -> 9905032,
+    PropagatorLabel -> "Ad"@@SM_21@@ "Dark photon"
+  },
+
+  U[5] == {
+    ClassName       -> ghAd@@SM_22@@ Ad@@SM_23@@MAd, 90.},
+    Width           -> {WAd, 0.003798119},
+    PropagatorLabel -> "uAd"@@SM_24@@
+
+  @@SM_25@@ hh@@SM_26@@004059825},
+    PropagatorLabel -> "h"@@SM_27@@ "h",
+    FullName        -> "h"
+  },
+  S@@SM_28@@ hd@@SM_29@@MHD, 250.},
+    Width           -> {WHD, 1.847616},
+    PropagatorLabel -> "hd"@@SM_30@@ 9905035,
+    ParticleName    -> "hd",
+    FullName        -> "Dark Higgs"
+  },
+  S[5] == {
+    ClassName       -> Gd@@SM_31@@ Ad,
+    Mass            -> {MAd, 90.},
+    Width           -> {WAd, 0.003798119},
+    PropagatorLabel -> "Gd"@@SM_32@@ 9905250,
+    ParticleName    -> "Gd",
+    FullName        -> "Gd"
+  },
+
+  S@@SM_33@@ Phid@@SM_34@@
+    QuantumNumbers -> {QD -> 1},
+    Definitions    -> { Phid -> (vd - sths hh + cths hd + I Gd@@SM_35@@5] ] = GaugeXi[Ad];
+GaugeXi[ S[4@@SM_36@@5] ] = GaugeXi[Ad];
+GaugeXi[ U[5] ] = GaugeXi[Ad];
+
+M$Parameters = {
+  sthL @@SM_37@@ ComplexParameter -> False, BlockName -> PVLLIN@@SM_38@@ 4.0*^-05,
+    Description   -> "sin theta_L, muon-mup left mixing ([TBV] Eq.(12)); Table 2 BP1" },
+  gD @@SM_39@@ ComplexParameter -> False, BlockName -> PVLLIN@@SM_40@@ 0.45@@SM_41@@
+    Description   -> "dark gauge coupling g_d ([TBV] Eq.(2)-(5)); Table 2 BP1" },
+  sths @@SM_42@@ ComplexParameter -> False, BlockName -> PVLLIN@@SM_43@@05,
+    Description   -> "sin theta_s, scalar mixing ([TBV] Eq.(8)); Table 2 BP1" },
+  cthL @@SM_44@@ ComplexParameter -> False@@SM_45@@ sthL^2], Description -> "cos theta_L" },
+  cths @@SM_46@@ ComplexParameter -> False@@SM_47@@ sths^2], Description -> "cos theta_s" },
+  vd @@SM_48@@ ComplexParameter -> False, Value -> MAd/gD@@SM_49@@ "dark Higgs vev: M_Ad = vd gD ([TBV] PDF p.5, eps = 0)" },
+  DDp @@SM_50@@ ComplexParameter -> False, Value -> Sqrt[MMU^2 cthL^2/MMUP^2 + sthL^2],
+    Description   -> "D of [TBV] Eq.(13)" },
+  sthR @@SM_51@@ ComplexParameter -> False, Value -> sthL/DDp, Description -> "sin theta_R ([TBV] Eq.(18))" },
+  cthR @@SM_52@@ ComplexParameter -> False@@SM_53@@ sthR^2], Description -> "cos theta_R" },
+  ymu @@SM_54@@ ComplexParameter -> False, Value -> Sqrt[2] MMUP DDp/vev@@SM_55@@
+    Description   -> "gauge-basis muon Yukawa y_m ([TBV] Eq.(13a))" },
+  wf @@SM_56@@ ComplexParameter -> False@@SM_57@@
+    Value         -> MMUP (1 - MMU^2/MMUP^2)/(Sqrt[2] vd DDp) 2 sthL cthL,
+    Description   -> "portal Yukawa omega_f ([TBV] Eq.(13b), sin 2thL = 2 sL cL)" },
+  MMUPG @@SM_58@@ ComplexParameter -> False, Value -> MMU/DDp,
+    Description   -> "gauge-basis vector-like mass m_mu'p ([TBV] Eq.(13c))" },
+  lamh @@SM_59@@ ComplexParameter -> False@@SM_60@@
+    Value -> (cths^2 MH^2 + sths^2 MHD^2)/(2 vev^2), Description -> "lambda_h ([TBV] Eq.(6)); our inversion of Eqs.(6)-(8)" },
+  lamd @@SM_61@@ ComplexParameter -> False@@SM_62@@
+    Value -> (sths^2 MH^2 + cths^2 MHD^2)/(2 vd^2), Description -> "lambda_hd ([TBV] Eq.(6)); our inversion" },
+  lamhd @@SM_63@@ ComplexParameter -> False@@SM_64@@
+    Value -> sths cths (MHD^2 - MH^2)/(vev vd), Description -> "lambda_hhd ([TBV] Eq.(6)); our inversion" },
+  muh2 @@SM_65@@ ComplexParameter -> False, Value -> lamh vev^2 + lamhd vd^2/2,
+    Description   -> "mu_h^2 from the minimum conditions of Eq.(6)" },
+  mud2 @@SM_66@@ ComplexParameter -> False, Value -> lamd vd^2 + lamhd vev^2/2,
+    Description   -> "mu_hd^2 from the minimum conditions of Eq.(6)" },
+  ylg @@SM_67@@ ComplexParameter @@SM_68@@Generation]}, AllowSummation -> True@@SM_69@@
+    Value -> {ylg[@@SM_70@@ Me/vev, ylg[2] -> ymu, ylg[@@SM_71@@ MTA/vev},
+    Description -> "gauge-basis SM lepton Yukawas (e, tau as SM.fr; mu = y_m of Eq.(13a))" },
+  UL3 @@SM_72@@ ComplexParameter @@SM_73@@Generation], Index[LepGen]},
+    Value -> {UL3[1,1] -> 1, UL3[1,2] -> 0, UL3@@SM_74@@ UL3[1,4] -> 0,
+              UL3[2,1] -> 0, UL3[2,2] -> cthL, UL3@@SM_75@@ UL3[2,4] -> sthL,
+              UL3@@SM_76@@ UL3@@SM_77@@ UL3@@SM_78@@, UL3[3,4] -> 0},
+    Description -> "left mixing: gauge e_L, mu'_L, tau_L rows; columns = mass states ([TBV] Eq.(12))" },
+  UL4 @@SM_79@@ ComplexParameter @@SM_80@@LepGen]},
+    Value -> {UL4[1] -> 0, UL4[2] -> -sthL, UL4[3] -> 0, UL4[4] -> cthL},
+    Description -> "left mixing: gauge mu'p_L row ([TBV] Eq.(12))" },
+  UR3 @@SM_81@@ ComplexParameter @@SM_82@@Generation], Index[LepGen]},
+    Value -> {UR3[1,1] -> 1, UR3[1,2] -> 0, UR3@@SM_83@@ UR3[1,4] -> 0,
+              UR3[2,1] -> 0, UR3[2,2] -> cthR, UR3@@SM_84@@ UR3[2,4] -> sthR,
+              UR3@@SM_85@@ UR3@@SM_86@@ UR3@@SM_87@@, UR3[3,4] -> 0},
+    Description -> "right mixing: gauge e_R, mu'_R, tau_R rows ([TBV] Eq.(12))" },
+  UR4 @@SM_88@@ ComplexParameter @@SM_89@@LepGen]},
+    Value -> {UR4[1] -> 0, UR4[2] -> -sthR, UR4[3] -> 0, UR4[4] -> cthR},
+    Description -> "right mixing: gauge mu'p_R row ([TBV] Eq.(12))" }
+};
+
+LDGauge @@SM_90@@}, -1/4 FS[Ad, mu, nu] FS[Ad, mu, nu]];
+
+LDHiggs := Block[{ii, jj, mu, PhiSq, PhidSq@@SM_91@@|Gd @@SM_92@@
+  PhiSq  = ExpandIndices[@@SM_93@@, FlavorExpand -> SU2D];
+  PhidSq = Phidbar Phid;
+  (DC[Phidbar, mu] DC[Phid, mu] + muh2 PhiSq + mud2 PhidSq - lamh PhiSq^2 - lamd PhidSq^2 - lamhd PhiSq PhidSq) /. feynmangaugerules];
+
+LPKin @@SM_94@@ @@SM_95@@ @@SM_96@@ + MUPGbar@@SM_97@@MUPG@@SM_98@@];
+LPMass := Block[{sp}, -MMUPG MUPGbar[sp].MUPG[sp]];
+
+LPYuk @@SM_99@@ ff@@SM_100@@|Gd @@SM_101@@ ylg[ff] LLbar[sp,ii,ff].lR[sp,ff] Phi[ii] - wf Phid MUPGbar[sp].lR[sp,2], FlavorExpand -> {SU2D}];
+  (yuk + HC[yuk]) /. feynmangaugerules];
+
+LDGhost @@SM_102@@
+  If[FeynmanGauge, -ghAdbar.del[del[ghAd, mu], mu] - MAd^2 (1 + (-sths hh + cths hd)/vd) ghAdbar.ghAd, 0]];
+
+LNuR @@SM_103@@ I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LPVLL := LSM + LDGauge + LDHiggs + LPKin + LPMass + LPYuk + LDGhost + LNuR;

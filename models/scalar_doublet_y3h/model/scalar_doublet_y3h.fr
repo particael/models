@@ -1,0 +1,37 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_Doublet_Y3h";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Alloul, Frank, Fuks, Rausch de Traubenberg, arXiv:1307.1711v2 Eqs.(2.1),(2.4),(2.5)"}
+};
+
+YMULTS2D = 3/2;
+TD = { {{0, 1}, {1, 0}}/2, {{0, -I}, {I, 0}}/2, {{1, 0}, {0, -1}}/2 };
+S2DF = {S2D1, S2D2};
+
+M$ClassesDescription = {
+  S[401] == { ClassName -> S2D1, SelfConjugate -> False, Mass -> {MS2D1, Internal}, Width -> {WS2D1, 0.}, QuantumNumbers -> {Q -> 2},
+    PropagatorLabel -> "S2D1", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905211,
+    ParticleName -> "s2d1++", AntiParticleName -> "s2d1--", FullName -> "scalar_doublet_y3h: T3 = 1/2, Q = 2" },
+  S[402] == { ClassName -> S2D2, SelfConjugate -> False, Mass -> {MS2D2, Internal}, Width -> {WS2D2, 0.}, QuantumNumbers -> {Q -> 1},
+    PropagatorLabel -> "S2D2", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905221,
+    ParticleName -> "s2d2+", AntiParticleName -> "s2d2-", FullName -> "scalar_doublet_y3h: T3 = -1/2, Q = 1" }
+};
+
+M$Parameters = {
+  MS2D == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_doublet_y3h: common tree-level mass M (GeV), 1307.1711 Eq.(2.4) mass term" },
+  MS2D1 == { ParameterType -> Internal, Value -> MS2D, Description -> "S2D1 mass = M (tree-level degenerate)" },
+  MS2D2 == { ParameterType -> Internal, Value -> MS2D, Description -> "S2D2 mass = M (tree-level degenerate)" }
+};
+
+DS2D[i_, mu_] := del[S2DF[[i]], mu] - I g1 YMULTS2D B[mu] S2DF[[i]] - I gw Sum[TD[[aa, i, j]] S2DF[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 2}];
+
+LS2DKin := Block[{mu}, Sum[ HC[DS2D[i, mu]] DS2D[i, mu], {i, 1, 2}] - MS2D^2 Sum[ HC[S2DF[[i]]] S2DF[[i]], {i, 1, 2}] ];
+
+LS2D := LSM + LS2DKin;

@@ -1,0 +1,81 @@
+{
+  "model": "triplet_dirac_y0",
+  "archived_verdict": "pass",
+  "date": "2026-11-23",
+  "identity": {
+    "tested_particle_table_sha256": "7ebc4b13482a013e3357c67a3f2b32012bef324b2aefffea8fd26ae6fa2e025b",
+    "archived_particle_table_sha256": "7ebc4b13482a013e3357c67a3f2b32012bef324b2aefffea8fd26ae6fa2e025b"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "photon-1",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.01169881470438486,
+      "observed": 0.011698,
+      "source": "verdict",
+      "relative_tolerance": 0.0012238613438194563,
+      "decision": "pass",
+      "error_pb": 8.7291e-07,
+      "ratio": 0.9999303600915609
+    },
+    {
+      "point": "photon-2",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.013944041768862762,
+      "observed": 0.013945,
+      "source": "verdict",
+      "relative_tolerance": 0.0013792757260666906,
+      "decision": "pass",
+      "error_pb": 1.763e-06,
+      "ratio": 1.0000687197552276
+    },
+    {
+      "point": "ratio",
+      "quantity": "cross section ratio",
+      "unit": "1",
+      "expected": 0.8389830508474576,
+      "observed": 0.8388669774112585,
+      "source": "verdict",
+      "decision": "pass",
+      "deviation_sigma": 0.9425414469738131,
+      "limit_sigma": 3
+    },
+    {
+      "point": "vll_triplet_y0__NC0",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.06094279031381656,
+      "observed": 0.06094,
+      "source": "electroweak_verdict",
+      "relative_tolerance": 0.0012555070561207746,
+      "decision": "pass",
+      "error_pb": 5.1902e-06,
+      "ratio": 0.9999542142097172
+    },
+    {
+      "point": "vll_triplet_y0__CC1",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.1370035200762053,
+      "observed": 0.137,
+      "source": "electroweak_verdict",
+      "relative_tolerance": 0.0012834671532846716,
+      "decision": "pass",
+      "error_pb": 1.2945e-05,
+      "ratio": 0.999974306673264
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "0ffec63c1861456e7231f5721c354afe56fd77218d19d017462b2679308fd10b",
+    "acceptance_criteria_ZW": "2c55fb073d551e9a0ec605d521142a3a01f71d69b495166827aa011b22f9e888"
+  },
+  "records_sha256": {
+    "verdict": "6ab43a8470dbb0427e5b97f499083f5a64b4414261fd8e6afe927e068f9349a8",
+    "reference": "73436cfd00ad99b579c098a7787b0326e53f96cf2f6beedadf8fcc09b465e90b",
+    "electroweak_verdict": "1357c09b6e46ae6f571d01c333c1e672462b8d5a995af4baeb8608f2d32db447"
+  }
+}

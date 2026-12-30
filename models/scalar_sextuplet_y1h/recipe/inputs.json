@@ -1,0 +1,20 @@
+{
+  "id": "scalar_sextuplet_y1h",
+  "model": "Particael_Scalar_6plet_Y1o2",
+  "version": "1.0",
+  "lagrangian": "LS6A",
+  "source_sha256": "08d25e30f9bfda52983924c50ea1872219c8933d8c3dbe29f967e120ae76138f",
+  "distributed_sha256": "aedec1976bc8126f6f988bb50aac7d66882097aad671a99fbb1a0f219db960a9",
+  "distributed_file": "scalar_sextuplet_y1h.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "66b900a9fbac9ae29347c7b7ef4caf7997312b323dd8c6272803514dd9c73790",
+  "archive_sha256": "fc092a02cbaf7e6d67e0b464ca0ddaf29e590f4b4e6feb87d3b7d7907f61c102"
+}

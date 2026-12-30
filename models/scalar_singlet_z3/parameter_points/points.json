@@ -1,0 +1,56 @@
+{
+  "model": "scalar_singlet_z3",
+  "shared_inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "MW": 79.82435974619784,
+    "sw2": 0.23369913342182447,
+    "vev": 246.2205690734859,
+    "MH": 125.0,
+    "sqrt_s": 1000.0
+  },
+  "points": {
+    "1": {
+      "mS": 30.0,
+      "lamHS": 0.01,
+      "mh": 125.0
+    },
+    "2": {
+      "mS": 50.0,
+      "lamHS": 0.01,
+      "mh": 125.0
+    },
+    "3": {
+      "mS": 50.0,
+      "lamHS": 0.03,
+      "mh": 125.0
+    },
+    "scaling": {
+      "numerator": "3",
+      "denominator": "2"
+    },
+    "D2-A0": {
+      "mass_GeV": 50,
+      "coupling": 0.01,
+      "sqrt_s_TeV": 13,
+      "events": 10000,
+      "process": "p p > z sz3 sz3~",
+      "denominator": "p p > z h",
+      "Higgs_width_GeV": 0.00407,
+      "control": true
+    },
+    "D2-A1": {
+      "mass_GeV": 50,
+      "coupling": 0.01,
+      "sqrt_s_TeV": 13,
+      "events": 10000,
+      "process": "p p > z sz3 sz3~",
+      "denominator": "p p > z h",
+      "Higgs_width_GeV": 0.004648922,
+      "control": false
+    }
+  }
+}

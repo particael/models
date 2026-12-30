@@ -1,0 +1,51 @@
+{
+  "model": "higgs_portal_vector",
+  "mg5": "3.5.17",
+  "stage": "complete",
+  "passed": true,
+  "python_sha256": {
+    "CT_couplings.py": "204b99894840b7971e67c0a7271a5b79ed7a56ab913653e5e19bda73c2959367",
+    "__init__.py": "d45e53907ae3f642a7b0a17ebd5351fd6424cb0802e75ba82dd0cafb11981219",
+    "coupling_orders.py": "9396e4da38a692fec7161f64f5005f1072a9279cf87e8f967114151c63b2ece1",
+    "couplings.py": "913052cdcd06ba8c1dd82d4eabbbdb56b7679756aab7c9a0eca6b33efc942b23",
+    "decays.py": "6a580911a9e08e0632b59bdad80f4963a5882f2e4cb3cd29c5b44de39bc3ca3c",
+    "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+    "lorentz.py": "6855d616086d1d2ef83e8c04b2f8cb037ce9fbd22659f04272f89b4ebef190b8",
+    "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+    "parameters.py": "f74ff926c419ffb1507f41194cb3086512b3362d642ef4423438589f29c85b9c",
+    "particles.py": "d6455675ceb3dc599e988790910a0027374b5c7e33c4d4719d4caad2da083038",
+    "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+    "vertices.py": "ca490ba89ae47a76fb217146fde7a613d2a81eac1ca8a419eb4227a558a60839"
+  },
+  "particles": [
+    {
+      "pdg": 9907001,
+      "ufo_qnumbers": [
+        0.0,
+        3,
+        1,
+        0
+      ],
+      "reader_mass": 50.0,
+      "reader_width": 0.0,
+      "card_qnumbers": [
+        0.0,
+        3.0,
+        1.0,
+        0.0
+      ],
+      "card_mass": 50.0,
+      "card_width": 0.0,
+      "checks": {
+        "keys": true,
+        "charge": true,
+        "spin": true,
+        "color": true,
+        "antiparticle": true,
+        "mass": true,
+        "width": true
+      }
+    }
+  ],
+  "card_sha256": "c183b75447289f9b46303bff45ee1ce3e0fc7e399623cb317203b4ba79af3658"
+}

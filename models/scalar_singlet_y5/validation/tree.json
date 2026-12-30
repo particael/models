@@ -1,0 +1,284 @@
+{
+  "version": "3.5.17",
+  "python_tree_sha256": "279b3f5e8ff83e55592e636cfc7fbaf341e01645e5b17a48ca350c388483d79e",
+  "passed": true,
+  "brs_pass_count": 1,
+  "processes": [
+    {
+      "id": "p000",
+      "process": "u u~ > s1y5+++++ s1y5----- --energy=3000",
+      "checks": {
+        "gauge": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "u u~ > s1y5+++++ s1y5-----",
+              "values": [
+                0.0065083542275,
+                0.0065083542275
+              ],
+              "metric": 0.0,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        },
+        "lorentz_invariance": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "u u~ > s1y5+++++",
+              "values": [
+                0.0065712014744,
+                0.0065712014744
+              ],
+              "metric": 9.2396073831e-16,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        },
+        "permutation": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "u u~ > s1y5+++++ s1y5-----",
+              "values": [
+                0.0013057634744,
+                0.0013057634744
+              ],
+              "metric": 1.660640987e-16,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        }
+      },
+      "energy": {
+        "check_energy_GeV": 3000.0,
+        "user_given": true,
+        "remaining_clashes_GeV": [],
+        "moved_from_default": false
+      }
+    },
+    {
+      "id": "p001",
+      "process": "e+ e- > s1y5+++++ s1y5----- --energy=3000",
+      "checks": {
+        "gauge": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "e+ e- > s1y5+++++ s1y5-----",
+              "values": [
+                0.03260363581,
+                0.03260363581
+              ],
+              "metric": 0.0,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        },
+        "lorentz_invariance": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "e+ e- > s1y5+++++",
+              "values": [
+                0.037463455359,
+                0.037463455359
+              ],
+              "metric": 1.6669590281e-15,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        },
+        "permutation": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "e+ e- > s1y5+++++ s1y5-----",
+              "values": [
+                0.035119942435,
+                0.035119942435
+              ],
+              "metric": 7.9030811816e-16,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        }
+      },
+      "energy": {
+        "check_energy_GeV": 3000.0,
+        "user_given": true,
+        "remaining_clashes_GeV": [],
+        "moved_from_default": false
+      }
+    },
+    {
+      "id": "p002",
+      "process": "a a > s1y5+++++ s1y5----- --energy=3000",
+      "checks": {
+        "gauge": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "a a > s1y5+++++ s1y5-----",
+              "values": [
+                6.085701145,
+                6.085701145
+              ],
+              "metric": 0.0,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        },
+        "lorentz_invariance": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "a a > s1y5+++++ s",
+              "values": [
+                10.573399837,
+                10.573399837
+              ],
+              "metric": 1.7808257314e-14,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        },
+        "brs": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "a a > s1y5+++++ s1y5-----",
+              "values": [
+                10.40782095,
+                1.2325951644e-32
+              ],
+              "metric": 1.1842970497e-33,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        },
+        "permutation": {
+          "status": "pass",
+          "rows": [
+            {
+              "process": "a a > s1y5+++++ s1y5-----",
+              "values": [
+                6.0833401414,
+                6.0833401414
+              ],
+              "metric": 0.0,
+              "status": "pass",
+              "jamp": []
+            }
+          ],
+          "summary": {
+            "passed": 1,
+            "failed": 0,
+            "total": 1
+          },
+          "errors": [],
+          "failed_list": null,
+          "not_checked_list": null,
+          "mg5_returncode": 0
+        }
+      },
+      "energy": {
+        "check_energy_GeV": 3000.0,
+        "user_given": true,
+        "remaining_clashes_GeV": [],
+        "moved_from_default": false
+      }
+    }
+  ]
+}

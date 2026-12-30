@@ -1,0 +1,42 @@
+{
+  "model": "triplet_dirac_ym2",
+  "shared_inputs": {},
+  "points": {
+    "photon-1": {
+      "process": "u u~ > X X~ / z",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "Q": 3
+    },
+    "photon-2": {
+      "process": "u u~ > X X~ / z",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "Q": 2
+    },
+    "ratio": {
+      "points": [
+        "photon-1",
+        "photon-2"
+      ]
+    },
+    "vll_triplet_ym2__NC0": {
+      "process": "u u~ > q3c1- q3c1+",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7231011
+    },
+    "vll_triplet_ym2__NC1": {
+      "process": "u u~ > q3c3--- q3c3+++",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7231012
+    },
+    "vll_triplet_ym2__CC2": {
+      "process": "u d~ > q3c3+++ q3c2--",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7231013
+    }
+  }
+}

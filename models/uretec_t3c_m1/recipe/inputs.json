@@ -1,0 +1,20 @@
+{
+  "id": "uretec_t3c_m1",
+  "model": "Particael_RZY13_T3C_am1",
+  "version": "1.0",
+  "lagrangian": "LFull",
+  "source_sha256": "40f3d7bba42f5c49a4c11df8efb76de37b0df53306592bd850ac034e32ac1847",
+  "distributed_sha256": "b9a84c07a8d309d4b8718d282ecbe3dc40cc2a3aa07a69f2835bb9e875e0606e",
+  "distributed_file": "uretec_t3c_m1.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "0443ea2488821270f504f77071574b3c7465abc56ee48e92089a97bd1b508c64",
+  "archive_sha256": "a4bf9e810fcfc3d7d43f26fc1c0271ea2527f6b9374db57b69e939b270750523"
+}

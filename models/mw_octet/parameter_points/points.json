@@ -1,0 +1,217 @@
+{
+  "model": "mw_octet",
+  "shared_inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "MW": 79.82435974619784,
+    "SW2": 0.23369913342182447,
+    "vev": 246.2205690734859,
+    "MT": 172.0,
+    "MB": 4.7,
+    "WZ": 2.4952,
+    "WW": 2.085
+  },
+  "points": {
+    "P1_default": {
+      "parameters": {
+        "mS": 750.0,
+        "l1": 4.0,
+        "l2": 1.0,
+        "l3": 1.0,
+        "eUr": 0.3,
+        "eUi": 0.0,
+        "eDr": 0.0,
+        "eDi": 0.0
+      }
+    },
+    "P2_deg_m750": {
+      "parameters": {
+        "mS": 750.0,
+        "l1": 0.0,
+        "l2": 0.0,
+        "l3": 0.0,
+        "eUr": 0.3,
+        "eUi": 0.0,
+        "eDr": 0.0,
+        "eDi": 0.0
+      }
+    },
+    "P3_deg_m1200_cplx": {
+      "parameters": {
+        "mS": 1200.0,
+        "l1": 0.0,
+        "l2": 0.0,
+        "l3": 0.0,
+        "eUr": 0.2,
+        "eUi": 0.2,
+        "eDr": 0.0,
+        "eDi": 0.0
+      }
+    },
+    "P5_m500_imag": {
+      "parameters": {
+        "mS": 500.0,
+        "l1": 1.0,
+        "l2": 2.0,
+        "l3": -0.5,
+        "eUr": 0.0,
+        "eUi": 0.1,
+        "eDr": 0.0,
+        "eDi": 0.0
+      }
+    },
+    "SM_limit": {
+      "configuration": "OFF"
+    },
+    "Q1_gg_SpSm": {
+      "sets": [
+        "MS8 750",
+        "lam1 4",
+        "lam2 1",
+        "lam3 1",
+        "etaUr 0.3",
+        "etaUi 0",
+        "etaDr 0",
+        "etaDi 0",
+        "WS8P 0",
+        "WS8R 0",
+        "WS8I 0"
+      ],
+      "proc": "g g > s8p s8m",
+      "seed": 7350001,
+      "M": 789.382396962886,
+      "sqrt_s": 3000.0
+    },
+    "Q2_uu_SpSm": {
+      "sets": [
+        "MS8 750",
+        "lam1 4",
+        "lam2 1",
+        "lam3 1",
+        "etaUr 0.3",
+        "etaUi 0",
+        "etaDr 0",
+        "etaDi 0",
+        "WS8P 0",
+        "WS8R 0",
+        "WS8I 0"
+      ],
+      "proc": "u u~ > s8p s8m QED=0",
+      "seed": 7350002,
+      "M": 789.382396962886,
+      "sqrt_s": 3000.0
+    },
+    "Q3_gg_SRSR": {
+      "sets": [
+        "MS8 750",
+        "lam1 4",
+        "lam2 1",
+        "lam3 1",
+        "etaUr 0.3",
+        "etaUi 0",
+        "etaDr 0",
+        "etaDi 0",
+        "WS8P 0",
+        "WS8R 0",
+        "WS8I 0"
+      ],
+      "proc": "g g > s8r s8r",
+      "seed": 7350003,
+      "M": 817.675360464668,
+      "sqrt_s": 3000.0
+    },
+    "Q4_gg_SISI": {
+      "sets": [
+        "MS8 750",
+        "lam1 4",
+        "lam2 1",
+        "lam3 1",
+        "etaUr 0.3",
+        "etaUi 0",
+        "etaDr 0",
+        "etaDi 0",
+        "WS8P 0",
+        "WS8R 0",
+        "WS8I 0"
+      ],
+      "proc": "g g > s8i s8i",
+      "seed": 7350004,
+      "M": 779.7233012268862,
+      "sqrt_s": 3000.0
+    },
+    "E1_uu_SpSm_Z0": {
+      "sets": [
+        "MS8 1000",
+        "lam1 0",
+        "lam2 0",
+        "lam3 0",
+        "etaUr 0",
+        "etaUi 0",
+        "etaDr 0",
+        "etaDi 0",
+        "WS8P 0",
+        "WS8R 0",
+        "WS8I 0"
+      ],
+      "proc": "u u~ > s8p s8m QCD=0",
+      "seed": 7350005,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "E2_uu_SRSI_Z0": {
+      "sets": [
+        "MS8 1000",
+        "lam1 0",
+        "lam2 0",
+        "lam3 0",
+        "etaUr 0",
+        "etaUi 0",
+        "etaDr 0",
+        "etaDi 0",
+        "WS8P 0",
+        "WS8R 0",
+        "WS8I 0"
+      ],
+      "proc": "u u~ > s8r s8i QCD=0",
+      "seed": 7350006,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "EW_udbar_SpS0_Z0": {
+      "sets": [
+        "MS8 1000",
+        "lam1 0",
+        "lam2 0",
+        "lam3 0",
+        "etaUr 0",
+        "etaUi 0",
+        "etaDr 0",
+        "etaDi 0",
+        "WS8P 0",
+        "WS8R 0",
+        "WS8I 0"
+      ],
+      "proc": "u d~ > s8p s80",
+      "seed": 7350007,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "L1_lib_dmx_gg_XC8": {
+      "sets": [
+        "MX 789.382397"
+      ],
+      "proc": "21 21 > 9000208 -9000208 NP=0",
+      "seed": 7350008,
+      "sqrt_s": 3000.0
+    },
+    "L2_lib_sgluon_gg_sig8": {
+      "sets": [
+        "m8 817.6753605"
+      ],
+      "proc": "21 21 > 9000001 9000001 NP=0",
+      "seed": 7350009,
+      "sqrt_s": 3000.0
+    }
+  }
+}

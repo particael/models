@@ -1,0 +1,107 @@
+{
+  "model": "scalar_singlet_z3",
+  "archived_verdict": "pass",
+  "date": "2026-11-23",
+  "identity": {
+    "tested_particle_table_sha256": "7bdaa5356fff0e0ab9492b3375b3c744c8ef0d89ad8322cd53fbe2f18ad02640",
+    "archived_particle_table_sha256": "7bdaa5356fff0e0ab9492b3375b3c744c8ef0d89ad8322cd53fbe2f18ad02640"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "1",
+      "quantity": "partial Higgs width",
+      "unit": "GeV",
+      "expected": 0.0008464500259110264,
+      "observed": 0.000846450190516,
+      "source": "verdict",
+      "relative_tolerance": 0.001,
+      "decision": "pass",
+      "branching_fraction": 0.1303057,
+      "total_GeV": 0.00649588
+    },
+    {
+      "point": "2",
+      "quantity": "partial Higgs width",
+      "unit": "GeV",
+      "expected": 0.0005789219862632182,
+      "observed": 0.0005789219550899201,
+      "source": "verdict",
+      "relative_tolerance": 0.001,
+      "decision": "pass",
+      "branching_fraction": 0.09294946,
+      "total_GeV": 0.006228352
+    },
+    {
+      "point": "3",
+      "quantity": "partial Higgs width",
+      "unit": "GeV",
+      "expected": 0.0052102978763689635,
+      "observed": 0.0052102986349679995,
+      "source": "verdict",
+      "relative_tolerance": 0.001,
+      "decision": "pass",
+      "branching_fraction": 0.4797816,
+      "total_GeV": 0.01085973
+    },
+    {
+      "point": "scaling",
+      "quantity": "coupling scaling ratio",
+      "unit": "1",
+      "expected": 9.0,
+      "observed": 9.000001794989307,
+      "source": "verdict",
+      "relative_tolerance": 0.001,
+      "decision": "pass"
+    },
+    {
+      "point": "D2-A0",
+      "quantity": "A0/B cross section ratio",
+      "unit": "1",
+      "expected": 0.14224127426614697,
+      "observed": 0.14229957805907173,
+      "source": "supplementary_verdict_D2",
+      "relative_tolerance": 0.015051816228025795,
+      "cross_sections_and_errors_pb": {
+        "A0": [
+          0.08094,
+          9.515e-05
+        ],
+        "B": [
+          0.5688,
+          0.0006858
+        ]
+      }
+    },
+    {
+      "point": "D2-A1",
+      "quantity": "A1/B cross section ratio",
+      "unit": "1",
+      "expected": 0.12452822137558668,
+      "observed": 0.12471870604781998,
+      "source": "supplementary_verdict_D2",
+      "relative_tolerance": 0.014766651607007394,
+      "cross_sections_and_errors_pb": {
+        "A1": [
+          0.07094,
+          7.341e-05
+        ],
+        "B": [
+          0.5688,
+          0.0006858
+        ]
+      }
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "e43ca5fcafdc0ab0b19345def31aab215d311f492591be676ea320f50c840383",
+    "acceptance_clarification_2026-11-24": "c2cf583a3b119d4c679de754bfdc3beb3a6cf18de427f68a4c5e72a839c07a14",
+    "acceptance_criteria_D2": "b01372951853c0b7762085f9af3fd11b2ca041716dd94148806cad1f69420d94"
+  },
+  "records_sha256": {
+    "verdict": "febcd235abe1527c4e2776daad30de05fba5e83bb5edd1906c86aab42d88b8fc",
+    "reference": "5f837f1ef38e48a54912fce9ad9a39980d7e74c8c107353f222013d2d77a0c24",
+    "supplementary_verdict_D2": "2ffd55bab9731ca967071620181bee78e19f13863cab53fd961c325a18078e62"
+  }
+}

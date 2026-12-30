@@ -1,0 +1,456 @@
+[
+  {
+    "model": "quadruplet_ym1h",
+    "family_input_sha256": "162fb8e1609291ce08d8250941f6327b584c9d52dd2e01679d913c4b8cc4174e",
+    "historical_input_digest": "162fb8e1609291ce",
+    "recorded_digest_hex_length": 16,
+    "digest_document_sha256": "65c12786380d073f73b6bb8f3922e1299588ba2314ba7a3c9ba026f40a5d2ce1",
+    "digest_line": 77,
+    "generation_summary_sha256": "6ce452ef6d7a2991c854ae8132c14f0f18ab3e6256cb86892e7a4a3ee011eac7",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-29T04:05:05",
+    "model_lagrangians": [
+      "LQ4A"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "1113164cbea37954e4f7df755df0d951d78dacf594ce1c17d6da0a26d1cd224f",
+    "candidate_tree_sha256": "9fd8b935a5a4f357ee000a83f22b2c550ab5a94ff5870394671fed2a8c3efa29",
+    "raw_candidate_differences": [
+      "object_library.py",
+      "write_param_card.py"
+    ],
+    "measured_tree_candidate_differences": [
+      "object_library.py",
+      "write_param_card.py"
+    ],
+    "measured_tree_evidence": "direct",
+    "historical_checks": [
+      {
+        "sha256": "196ac19d82c1aa621bb88b2728481fbe2293d0c4f84566343a9b79f61f0d86aa",
+        "tree_sha256": "1113164cbea37954e4f7df755df0d951d78dacf594ce1c17d6da0a26d1cd224f",
+        "all_pass": true,
+        "process_count": 4
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "6068937099173ccdf8ae3f4e823e067563fd052ca9c829875c487796bcf5049d",
+      "__init__.py": "59b5b32533571a9ece4f3bd151e03e41845dbe294877c67fca4d0c4cd3000461",
+      "coupling_orders.py": "cecfad8aafa3ef0b55acf02a5e59256cb9123b04eb54c0ffc3c2a2a9b62f570e",
+      "couplings.py": "8ec62d2a62272558fc101e0434f46a21c73b59c4fa2a0d86cbf201872ac414e1",
+      "decays.py": "a11850c35eadbbdf1cdb00b4ab9d5f2937df3737fced94006989491d7fbb66f2",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "82daa1ad3c3b869beb982f4204c7bcd6dd83ffd8ed703bfc4af4e21e217b3053",
+      "parameters.py": "1746b163d167bc172146da3fcdc4d74ec29d2a3f1c3eefb01e21e51bbe9d86bc",
+      "particles.py": "2db0994a4071c9d2a8e6c72ab9b2a0dfe2c9c97223a8cdf35a930f5767304d10",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "0234ba79ad7747addfb867c0e43328c8781a5a2df5c77b582cc9f190acc78057"
+    },
+    "changed_helpers": {
+      "object_library.py": {
+        "historical_sha256": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+        "candidate_sha256": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11"
+      },
+      "write_param_card.py": {
+        "historical_sha256": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10",
+        "candidate_sha256": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+      }
+    }
+  },
+  {
+    "model": "quadruplet_ym3h",
+    "family_input_sha256": "634fc33169856ea15758e9c70f15239f3e6035ad3b76877f3b66867a3f191f07",
+    "historical_input_digest": "634fc33169856ea1",
+    "recorded_digest_hex_length": 16,
+    "digest_document_sha256": "65c12786380d073f73b6bb8f3922e1299588ba2314ba7a3c9ba026f40a5d2ce1",
+    "digest_line": 77,
+    "generation_summary_sha256": "3416f267360dbf8c9ad2754f1a2142d17ad4309cb0339ed61c5629ccc3609cd2",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-29T04:10:46",
+    "model_lagrangians": [
+      "LQ4B"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "e894c7fa50a9531315fc33c367910d20b62b6179384d256e9c8f54bdc2ebfcd9",
+    "candidate_tree_sha256": "240eed8164349a0a57ca51785ee8dfb88cbdf811a348935c4bf80102f41aa2b4",
+    "raw_candidate_differences": [
+      "object_library.py",
+      "write_param_card.py"
+    ],
+    "measured_tree_candidate_differences": [
+      "object_library.py",
+      "write_param_card.py"
+    ],
+    "measured_tree_evidence": "direct",
+    "historical_checks": [
+      {
+        "sha256": "beb95c36a96180242bae4e1649b2ba4ccef746cdbf3e2ff675a8c01ac05db88e",
+        "tree_sha256": "e894c7fa50a9531315fc33c367910d20b62b6179384d256e9c8f54bdc2ebfcd9",
+        "all_pass": true,
+        "process_count": 4
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "38eab66c19c4fc3425cc081068210a5d81bdac94816afb164471642d363dfd57",
+      "__init__.py": "59b5b32533571a9ece4f3bd151e03e41845dbe294877c67fca4d0c4cd3000461",
+      "coupling_orders.py": "a6ba356a9b66553193ed1303db0f1405025bf9344f8fe80efcaceb26d5d7a3b6",
+      "couplings.py": "5ce1c7bcfe75d17bf4d942cc825ffb692b297d76dadc9ed944d35509cd1637c6",
+      "decays.py": "533b73bec46bb7749338b8c5e91d55c15adb97365983cdae27ffb2d85b560d10",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "5a07876e5786cd4b675cd7ce87ec42c1e77d216e774816dd3515614feceb3e23",
+      "parameters.py": "cc26be9d6ba09164ee5044e143037e3e2ee68067f804acebfe265bd1d44d5db6",
+      "particles.py": "50d0ec33857c879b74b54b119cdd8542547b40ff8717934509ce0fdeeffc2930",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "bb2bcfa152167fbfdcccb262227817a2ed1626c7fa03eb8a3c83257364d2d14b"
+    },
+    "changed_helpers": {
+      "object_library.py": {
+        "historical_sha256": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+        "candidate_sha256": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11"
+      },
+      "write_param_card.py": {
+        "historical_sha256": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10",
+        "candidate_sha256": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+      }
+    }
+  },
+  {
+    "model": "quintuplet_dirac_y0",
+    "family_input_sha256": "f34846707199d9a52226a5ad6398aba27727852286fd5f55daa8e654e55348de",
+    "historical_input_digest": "f34846707199d9a5",
+    "recorded_digest_hex_length": 16,
+    "digest_document_sha256": "65c12786380d073f73b6bb8f3922e1299588ba2314ba7a3c9ba026f40a5d2ce1",
+    "digest_line": 77,
+    "generation_summary_sha256": "a58470d49b02803a8e6d44bb78ecf5f47193f981214e234b77524e3e821ca4f5",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-29T04:11:11",
+    "model_lagrangians": [
+      "LQ5A"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "8ab4e527d536b3747f96e97afcf13b8900bf8ab5b4eac7d2689724abf11a0580",
+    "candidate_tree_sha256": "8ab4e527d536b3747f96e97afcf13b8900bf8ab5b4eac7d2689724abf11a0580",
+    "raw_candidate_differences": [],
+    "measured_tree_candidate_differences": [],
+    "measured_tree_evidence": "direct",
+    "historical_checks": [
+      {
+        "sha256": "c13ccdd9e05e8c2477526414fa521aab9eb0b0fe260496ccf8f1eef1aefc761b",
+        "tree_sha256": "8ab4e527d536b3747f96e97afcf13b8900bf8ab5b4eac7d2689724abf11a0580",
+        "all_pass": true,
+        "process_count": 5
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "7aa07e280b7237791b0ff82d4758194b85fa3853f26fcf78a207a7fa4dfcf185",
+      "__init__.py": "59b5b32533571a9ece4f3bd151e03e41845dbe294877c67fca4d0c4cd3000461",
+      "coupling_orders.py": "619d816312c80b0294599961ad5adbb50ccda3cd6756179416ebc7ac448f4e5d",
+      "couplings.py": "97b78ff8412427e1c150e536f9bfbfd0232363fc436e5df291955e4a379caba1",
+      "decays.py": "ffdd4aeb12b9a1f874173f63d4c203ad5be6c8aad7968afd160e1b1b20ba4fb3",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "2a097883c05ebfbf73ec377a87e319f3fe49d4ce70335d155793b295c42240f4",
+      "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+      "parameters.py": "8ed6e9f3204c7d3306e03896e822bc5aed4d032de00b75818fbd465fb0e8f206",
+      "particles.py": "10ebb9f4d2995680a4c1139d303d5c416637e235a5c6951bf35c61e2f420ae73",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "e6b213cac22dafb00bfdd1c59926f0779709e5eedbf3f8ee5da232eacc2968e5",
+      "write_param_card.py": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+    },
+    "changed_helpers": {}
+  },
+  {
+    "model": "quintuplet_dirac_ym1",
+    "family_input_sha256": "95b15c41e152c7edce2796ac2db1684521ecffcc0cb3dbc8392990949f157790",
+    "historical_input_digest": "95b15c41e152c7ed",
+    "recorded_digest_hex_length": 16,
+    "digest_document_sha256": "65c12786380d073f73b6bb8f3922e1299588ba2314ba7a3c9ba026f40a5d2ce1",
+    "digest_line": 78,
+    "generation_summary_sha256": "bb4f0947b1b5ab6e5a38409aef04f72a91908289ea45099b284392702cb81f71",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-29T04:11:37",
+    "model_lagrangians": [
+      "LQ5B"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "0b31629c16c6319516e32812e4daa799eab3d608798de7a25ff2cde97cdb8d1a",
+    "candidate_tree_sha256": "0b31629c16c6319516e32812e4daa799eab3d608798de7a25ff2cde97cdb8d1a",
+    "raw_candidate_differences": [],
+    "measured_tree_candidate_differences": [],
+    "measured_tree_evidence": "direct",
+    "historical_checks": [
+      {
+        "sha256": "0e33aa7e62379e0b90c5bad353e726da8a7e1a4a1a13338fb0b7b0c40076e094",
+        "tree_sha256": "0b31629c16c6319516e32812e4daa799eab3d608798de7a25ff2cde97cdb8d1a",
+        "all_pass": true,
+        "process_count": 4
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "6f8d6353883d67a5c93d36182ef4215ca9f92368768af5f8e1164d67f51e348e",
+      "__init__.py": "59b5b32533571a9ece4f3bd151e03e41845dbe294877c67fca4d0c4cd3000461",
+      "coupling_orders.py": "1caf4c20c1a9b8beb36a1bf594115339a9a33907d80da0af3ad25e60472143cf",
+      "couplings.py": "006a02779c5b42a31d8db1c26559696d0437d0684704a356618a0f6e2f270058",
+      "decays.py": "4dd2e37629bf89517eac0fe0549805f529a3db91e561907d4424c7a465348a82",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "d51b54b08bf29b0fa14686a2dafd216d073d4fe7f857f7ada9a683ccda27fb83",
+      "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+      "parameters.py": "6ef1c9bd014d57f4c16636b794fde51e2d8120a3e9e3f96acf4b22910e25915c",
+      "particles.py": "3e03c445d580a7706ce8ef30dbc8ca59d7e4886b0a63c9c86387d9ac04a62c6d",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "074309329e0efa956f4a385b8ccdb775a3f76988c9292ec4231dbf8b17fd1820",
+      "write_param_card.py": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+    },
+    "changed_helpers": {}
+  },
+  {
+    "model": "quintuplet_majorana_y0",
+    "family_input_sha256": "d54f84b376f09050f6cd5838e0df7b39f4c5d48419a236657b0be738132a997a",
+    "historical_input_digest": "d54f84b376f09050",
+    "recorded_digest_hex_length": 16,
+    "digest_document_sha256": "65c12786380d073f73b6bb8f3922e1299588ba2314ba7a3c9ba026f40a5d2ce1",
+    "digest_line": 78,
+    "generation_summary_sha256": "21521a9c255b0ee3bd599dccf863af93def17d812d0333ba9fc671bcd26b0eae",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-29T04:12:03",
+    "model_lagrangians": [
+      "LQ5M"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "f45bc1ac033f29c758f95f9a651a76d9c9d4ef0a6815c27940986a6687de158a",
+    "candidate_tree_sha256": "f45bc1ac033f29c758f95f9a651a76d9c9d4ef0a6815c27940986a6687de158a",
+    "raw_candidate_differences": [],
+    "measured_tree_candidate_differences": [],
+    "measured_tree_evidence": "direct",
+    "historical_checks": [
+      {
+        "sha256": "21effa93eb62ba0fbdb487b9b20c6464e5caf91efe3473a36c3fcabe797ba05f",
+        "tree_sha256": "f45bc1ac033f29c758f95f9a651a76d9c9d4ef0a6815c27940986a6687de158a",
+        "all_pass": true,
+        "process_count": 4
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "235fe53bef6e68ca0124b764909dcf7a2032ec71cab8f541547b9b2a7991ff16",
+      "__init__.py": "59b5b32533571a9ece4f3bd151e03e41845dbe294877c67fca4d0c4cd3000461",
+      "coupling_orders.py": "8b0230c7ee38742c34710ff772d31a0b2521fe76f3971aa38414b6f275b086b8",
+      "couplings.py": "3f8e9159f568cf7132892a881dcf4fcb16d677681c6c1383668c7414393e3e44",
+      "decays.py": "972c193fe179b981d6d22abeb7afe6494b84cb848ae9771c4c7428e02c2c0df5",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "549c9ac599f2d2c91f5393dc764dd3871793053d9521cb524bf3653f7059f6f7",
+      "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+      "parameters.py": "adbce02b1b9254cd9232b10c2845ae981ea5a765fe0e671e93d516f6f8ff1df2",
+      "particles.py": "d9a90f1db34b294569c9d3a41c319f6583f8c8ffb5ae3b1e15af227281a53a9d",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "42e76373e0133ff77431fade83fb1ac5e74fe1604159568d76efe549ab69ba92",
+      "write_param_card.py": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+    },
+    "changed_helpers": {}
+  },
+  {
+    "model": "lstar_emu",
+    "family_input_sha256": "f2c5e203d01ae42a385c5288f7410ec908cdae73f215c4c0f18e9e2a8c19847b",
+    "historical_input_digest": "f2c5e203d01ae42a",
+    "recorded_digest_hex_length": 16,
+    "digest_document_sha256": "557667b018789e74f3b1e12be119ab7b60d43cb72abbc098973962b458c4134f",
+    "digest_line": 134,
+    "generation_summary_sha256": "1d2ceedf25336ffdeea76ed12eb447aa5790bb64d3bda2a9cf517a1250256f44",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-29T21:18:31",
+    "model_lagrangians": [
+      "LLSTAR"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "c27be9a86d3d7e0d67b5a3f8ba67dbc51f73b49771891340b609a31c5700d7ee",
+    "candidate_tree_sha256": "c27be9a86d3d7e0d67b5a3f8ba67dbc51f73b49771891340b609a31c5700d7ee",
+    "raw_candidate_differences": [],
+    "measured_tree_candidate_differences": [],
+    "measured_tree_evidence": "direct",
+    "historical_checks": [
+      {
+        "sha256": "26ede00352d5d5d170c4b7b4545d079538b6da2b3001b0cdcef3e07312ff3fd9",
+        "tree_sha256": "c27be9a86d3d7e0d67b5a3f8ba67dbc51f73b49771891340b609a31c5700d7ee",
+        "all_pass": true,
+        "process_count": 7
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "36620f0d3200573a4e8b31df4e7f5e922a722a88faca224f42925d8ab7e1dd16",
+      "__init__.py": "c10ba3d3caf59360f5d84d29b205b4cab2ce7d148eeaec410d23fd15855fdc9f",
+      "coupling_orders.py": "54da32fba5137da67c09b31a8e1c20ce6859ceb427fd9d77f874dbba0112e847",
+      "couplings.py": "323aac81777aa6efd83d08de65730e9489f2257cc61dec76344866697634ca91",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "5a1a0d721729851d8d942cdaae066d8929778d2496a452eace1dd7231f5f450a",
+      "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+      "parameters.py": "d160022bc3c5f1ba61f91f964953234d2a4401ec3ca2cf6b5079e65f779661b4",
+      "particles.py": "693b158fab494f51e54ca46f2bcc082c86fd5cc41db4582ffbfd4a4e742d35e7",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "049502a95894daf0d2a19b0fbcdfa11623ae3afc915d0586c132b37dde5dc1e0",
+      "write_param_card.py": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+    },
+    "changed_helpers": {}
+  },
+  {
+    "model": "doublet_ym3h_min",
+    "family_input_sha256": "95be2b8c732b5ec6c87be69bfbe61f279f1e35ea2583da270c167b8d9eb839ae",
+    "historical_input_digest": "95be2b8c732b5ec6c87be69bfbe61f279f1e35ea2583da270c167b8d9eb839ae",
+    "recorded_digest_hex_length": 64,
+    "digest_document_sha256": "c746e951586697eb398d5dcfd145cfbf5c245f4037db8570667adecdbdee0c2b",
+    "digest_line": 1,
+    "generation_summary_sha256": "df666eb448e2b4b412d6acccd1b240c730fe2f0ff0fb41709721e6ff23d3dab6",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-30T04:18:15",
+    "model_lagrangians": [
+      "LX2D"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "146118cba4e3ae5921960aaec7b97d43176a03363c80f144917135d353eda80f",
+    "candidate_tree_sha256": "e56b8c56764281c1a78b601717fee691a41fa1b484609ddb886133599e3f0674",
+    "raw_candidate_differences": [
+      "object_library.py",
+      "write_param_card.py"
+    ],
+    "measured_tree_candidate_differences": [
+      "object_library.py",
+      "write_param_card.py"
+    ],
+    "measured_tree_evidence": "direct",
+    "historical_checks": [
+      {
+        "sha256": "aad9b973e359739f71b281f59b46c5876a08658f1df196faea08a4a119a932df",
+        "tree_sha256": "146118cba4e3ae5921960aaec7b97d43176a03363c80f144917135d353eda80f",
+        "all_pass": true,
+        "process_count": 4
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "ca6608751c8ce44859b19001ee966423af4ddc4c3fa58bcc224697c270aa493e",
+      "__init__.py": "de8c3a8cde84814a50d6724ec931fd2b3bc2fe8f95d621d9fcee14fbab23678b",
+      "coupling_orders.py": "3ae23673b00f30d5cb295f289e9e02c594725b9e187b10828e45eddfa06e1705",
+      "couplings.py": "52a2baad8844282123ef406ce8e502a7943261892d83d61e38a93a73f329891a",
+      "decays.py": "b393afda0f8f5e0d6234a946d0f66eb7b4a1f6e5e11f443adbff2027aae4ac22",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "9e72f7203f112805ec586f76807fd6131c72b3d2bde40a4a54bb267aad477e37",
+      "parameters.py": "4c963e0471dd9eeb64464779cb8cfc6cd9bf08707b985eed2577ae75bc2585de",
+      "particles.py": "d3b0fa756be3fceee7d10cb50b9e812e97eb013e51a410f9d93cb9d8ad782500",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "8b7831d99480475d93ea2a58cf5ec7bed995e12c43de707d8ab5f57252182ead"
+    },
+    "changed_helpers": {
+      "object_library.py": {
+        "historical_sha256": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+        "candidate_sha256": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11"
+      },
+      "write_param_card.py": {
+        "historical_sha256": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10",
+        "candidate_sha256": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+      }
+    }
+  },
+  {
+    "model": "triplet_ym1_min",
+    "family_input_sha256": "28165d06816ace8e8a9e96791f69a3ba1a16d8f6549fb424d8c1f7ef674ab28a",
+    "historical_input_digest": "28165d06816ace8e8a9e96791f69a3ba1a16d8f6549fb424d8c1f7ef674ab28a",
+    "recorded_digest_hex_length": 64,
+    "digest_document_sha256": "c746e951586697eb398d5dcfd145cfbf5c245f4037db8570667adecdbdee0c2b",
+    "digest_line": 15,
+    "generation_summary_sha256": "b2392075a62e66ad16b28ca60f5d541732866e65ff066f80799f9214a476321f",
+    "input_path_matches": true,
+    "output_path_matches": true,
+    "generation_time": "2026-10-30T04:18:39",
+    "model_lagrangians": [
+      "LX3T"
+    ],
+    "feynrules_version": "2.3.49",
+    "feynrules_checks": {
+      "CheckHermiticity": "pass",
+      "CheckKineticTermNormalisation": "pass",
+      "CheckMassSpectrum": "pass"
+    },
+    "raw_tree_sha256": "dfb65208f3b9d8a73c780e1eafc92a636900d4c058621635a1e70172ef9e9d78",
+    "candidate_tree_sha256": "dfb65208f3b9d8a73c780e1eafc92a636900d4c058621635a1e70172ef9e9d78",
+    "raw_candidate_differences": [],
+    "measured_tree_candidate_differences": [
+      "object_library.py",
+      "write_param_card.py"
+    ],
+    "measured_tree_evidence": "reconstructed helper pair",
+    "historical_checks": [
+      {
+        "sha256": "ec91e999e239de04056b0a36763ef087b95f54c2e8659f3fb47b7b4374e30e4d",
+        "tree_sha256": "ab3bf96aab88fee74d0760021f229ab69f39e62ddc0910693eeac6fc41ca0d61",
+        "all_pass": false,
+        "process_count": 5
+      },
+      {
+        "sha256": "bb0df7b92ea9756ac9159c3eb2653e773f1a7ca8695485d221da125f6c453e53",
+        "tree_sha256": "ab3bf96aab88fee74d0760021f229ab69f39e62ddc0910693eeac6fc41ca0d61",
+        "all_pass": false,
+        "process_count": 1
+      }
+    ],
+    "files_identical_to_measured_tree": {
+      "CT_couplings.py": "96e93955bff1bf278243844327849a04b43427b95e8954c701735f179077afed",
+      "__init__.py": "de8c3a8cde84814a50d6724ec931fd2b3bc2fe8f95d621d9fcee14fbab23678b",
+      "coupling_orders.py": "22b979ddcac283ac884b8f298b26319fe94f90f47d3774f613c23a4452ac5a31",
+      "couplings.py": "8e8b7043bcc83fb8cd3bbbdf959c4fe1f582e98fc9406d3622878fa27c885313",
+      "decays.py": "09181b9f0cc5cf8e5ca203f5e7f7c1d7a76b475bbde9547c1ee6e5b141e5e6d4",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "e3a13f4924783d2b9c6f75c15c0f4795451ccb348258310fc45e1bb3f683070a",
+      "parameters.py": "37c267e2553f1070604d69984eb7c395016be4e5d90f85292d7cdb46c517a4c7",
+      "particles.py": "06ce5f051e2ba3112cd25962be58b0acf07d000feff821ecd79a2d72d0ffbc31",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "010361e80e3b79a7216641bda7df0e3b4ce6983d2e03c56517ad2dca2a32b785"
+    },
+    "changed_helpers": {
+      "object_library.py": {
+        "historical_sha256": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+        "candidate_sha256": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11"
+      },
+      "write_param_card.py": {
+        "historical_sha256": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10",
+        "candidate_sha256": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+      }
+    }
+  }
+]

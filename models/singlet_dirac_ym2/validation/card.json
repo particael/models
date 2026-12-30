@@ -1,0 +1,51 @@
+{
+  "model": "singlet_dirac_ym2",
+  "mg5": "3.5.17",
+  "stage": "complete",
+  "passed": true,
+  "python_sha256": {
+    "CT_couplings.py": "f2ecf1405fdb262e54fd51ccf44ec07d26bbdc21896b77b936b0a4e1049fb108",
+    "__init__.py": "d45e53907ae3f642a7b0a17ebd5351fd6424cb0802e75ba82dd0cafb11981219",
+    "coupling_orders.py": "7866de15a71ff813616e23c0bb23c1af3ca1d2038dce6373386663214cece4b5",
+    "couplings.py": "3226fce967833d8568f4b0c44ed5d7e8de805707fe4f59f73a538d75dba286ad",
+    "decays.py": "a40134b77ac5ef5b16c1c21de12db063b97579d26aba496fff57569d9f968a90",
+    "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+    "lorentz.py": "e8a5485f902cd8085937a70bf851a18246a0fd43a159f5bf7ddb149f3d2cda63",
+    "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+    "parameters.py": "81ad9cf986ea5bfd80cdab6e0a9a5d3331f9b86b231069bfc350104aaba7260f",
+    "particles.py": "180ae9c1a2f0faf27c1a53f63dd36241dbb3eba19507e7742f267cb4df521964",
+    "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+    "vertices.py": "f76f475d9ad37c9aa49ab79cd51048b845fdda2a7680aa1c528ecc16466fb6c3"
+  },
+  "particles": [
+    {
+      "pdg": 9904111,
+      "ufo_qnumbers": [
+        -6.0,
+        2,
+        1,
+        1
+      ],
+      "reader_mass": 1000.0,
+      "reader_width": 0.0,
+      "card_qnumbers": [
+        -6.0,
+        2.0,
+        1.0,
+        1.0
+      ],
+      "card_mass": 1000.0,
+      "card_width": 0.0,
+      "checks": {
+        "keys": true,
+        "charge": true,
+        "spin": true,
+        "color": true,
+        "antiparticle": true,
+        "mass": true,
+        "width": true
+      }
+    }
+  ],
+  "card_sha256": "6e15e4d9716f753204641d8193c36b0ab71fc562e1ba2839e7647922d84f9ddb"
+}

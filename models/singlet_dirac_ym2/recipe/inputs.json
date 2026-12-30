@@ -1,0 +1,20 @@
+{
+  "id": "singlet_dirac_ym2",
+  "model": "Particael_VLL_Singlet_Dirac_Ym2",
+  "version": "1.0",
+  "lagrangian": "LS1C",
+  "source_sha256": "abc4a958cacb1eac2ae9640ada49e5d94eea848b6877a55cb3fb02c44f681c07",
+  "distributed_sha256": "936394d23d74bdf0a24bc1170ca5af83f3573e2c404ca85cfb69c3223bc9ede4",
+  "distributed_file": "singlet_dirac_ym2.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "9651b6c5c36d567413963650511a09b8fc26e143040d1c8c1ac712f554c1151c",
+  "archive_sha256": "5526febb6839789d5c43b5975ba4d835e44b48b57f21c77555168b919b5c6b90"
+}

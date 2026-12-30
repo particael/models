@@ -1,0 +1,35 @@
+{
+  "model": "scalar_doublet_y3h",
+  "version": "pair-2",
+  "process": "a a > s2d1++ s2d1--",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 1000.0,
+    "twice_spin": 0,
+    "charge": 2.0,
+    "colour_dimension": 1,
+    "external_widths_GeV": 0,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 3,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 2500.0,
+      "expected_pb": 0.14575286279051014,
+      "observed_pb": 0.14575286279051008,
+      "relative_error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 3333.333333333334,
+      "expected_pb": 0.09462672336077933,
+      "observed_pb": 0.09462672336076751,
+      "relative_error": 1.249000902703301e-13,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

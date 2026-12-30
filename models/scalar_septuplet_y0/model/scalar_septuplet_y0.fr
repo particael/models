@@ -1,0 +1,49 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_7plet_Y0_Real";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1), Table 1", "Nomura, Okada, Orikasa, arXiv:1605.02601v2 Eq.(III.2)"}
+};
+
+TGEN = {
+  {{0, Sqrt[6]/2, 0, 0, 0, 0, 0}, {Sqrt[6]/2, 0, Sqrt[10]/2, 0, 0, 0, 0}, {0, Sqrt[10]/2, 0, Sqrt[12]/2, 0, 0, 0}, {0, 0, Sqrt[12]/2, 0, Sqrt[12]/2, 0, 0}, {0, 0, 0, Sqrt[12]/2, 0, Sqrt[10]/2, 0}, {0, 0, 0, 0, Sqrt[10]/2, 0, Sqrt[6]/2}, {0, 0, 0, 0, 0, Sqrt[6]/2, 0}},
+  {{0, -I Sqrt[6]/2, 0, 0, 0, 0, 0}, {I Sqrt[6]/2, 0, -I Sqrt[10]/2, 0, 0, 0, 0}, {0, I Sqrt[10]/2, 0, -I Sqrt[12]/2, 0, 0, 0}, {0, 0, I Sqrt[12]/2, 0, -I Sqrt[12]/2, 0, 0}, {0, 0, 0, I Sqrt[12]/2, 0, -I Sqrt[10]/2, 0}, {0, 0, 0, 0, I Sqrt[10]/2, 0, -I Sqrt[6]/2}, {0, 0, 0, 0, 0, I Sqrt[6]/2, 0}},
+  DiagonalMatrix[{3, 2, 1, 0, -1, -2, -3}] };
+YMULTS7A = 0;
+
+M$ClassesDescription = {
+  S[711] == { ClassName -> S7A1, SelfConjugate -> False, Mass -> {MS7A1, Internal}, Width -> {WS7A1, 0.}, QuantumNumbers -> {Q -> 3},
+    PropagatorLabel -> "S7A1", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905711,
+    ParticleName -> "s7a1+++", AntiParticleName -> "s7a1---", FullName -> "scalar_septuplet_y0: T3 = 3, Q = 3" },
+  S[712] == { ClassName -> S7A2, SelfConjugate -> False, Mass -> {MS7A2, Internal}, Width -> {WS7A2, 0.}, QuantumNumbers -> {Q -> 2},
+    PropagatorLabel -> "S7A2", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905721,
+    ParticleName -> "s7a2++", AntiParticleName -> "s7a2--", FullName -> "scalar_septuplet_y0: T3 = 2, Q = 2" },
+  S[713] == { ClassName -> S7A3, SelfConjugate -> False, Mass -> {MS7A3, Internal}, Width -> {WS7A3, 0.}, QuantumNumbers -> {Q -> 1},
+    PropagatorLabel -> "S7A3", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905731,
+    ParticleName -> "s7a3+", AntiParticleName -> "s7a3-", FullName -> "scalar_septuplet_y0: T3 = 1, Q = 1" },
+  S[714] == { ClassName -> S7A0, SelfConjugate -> True, Mass -> {MS7A0, Internal}, Width -> {WS7A0, 0.}, QuantumNumbers -> {Q -> 0},
+    PropagatorLabel -> "S7A0", PropagatorType -> D, PropagatorArrow -> None, PDG -> 9905741,
+    ParticleName -> "s7a0", FullName -> "scalar_septuplet_y0: T3 = 0, Q = 0 (real)" }
+};
+
+M$Parameters = {
+  MS7A == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_septuplet_y0: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MS7A1 == { ParameterType -> Internal, Value -> MS7A, Description -> "S7A1 mass = M (tree-level degenerate)" },
+  MS7A2 == { ParameterType -> Internal, Value -> MS7A, Description -> "S7A2 mass = M (tree-level degenerate)" },
+  MS7A3 == { ParameterType -> Internal, Value -> MS7A, Description -> "S7A3 mass = M (tree-level degenerate)" },
+  MS7A0 == { ParameterType -> Internal, Value -> MS7A, Description -> "S7A0 mass = M (tree-level degenerate)" }
+};
+
+S7AF = {S7A1, S7A2, S7A3, S7A0, -S7A3bar, S7A2bar, -S7A1bar};
+
+DS7A[i_, mu_] := del[S7AF[[i]], mu] - I gw Sum[TGEN[[aa, i, j]] S7AF[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 7}];
+
+LS7AKin := Block[{mu}, 1/2 Sum[ HC[DS7A[i, mu]] DS7A[i, mu], {i, 1, 7}] - 1/2 MS7A^2 Sum[ HC[S7AF[[i]]] S7AF[[i]], {i, 1, 7}] ];
+
+LS7A := LSM + LS7AKin;

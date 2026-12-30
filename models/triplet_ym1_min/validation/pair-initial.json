@@ -1,0 +1,34 @@
+{
+  "model": "triplet_ym1_min",
+  "version": "pair-1",
+  "process": "a a > x3t3-- x3t3++",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 596.8,
+    "twice_spin": 1,
+    "charge": 2.0,
+    "colour_dimension": 1,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 2,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 1491.9999999999998,
+      "expected_pb": 2.1619890214886914,
+      "observed_pb": 2.1619890214886897,
+      "relative_error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 1989.3333333333337,
+      "expected_pb": 2.1258235642147993,
+      "observed_pb": 2.12582356421485,
+      "relative_error": 2.375877272697835e-14,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

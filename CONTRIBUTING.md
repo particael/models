@@ -4,7 +4,7 @@ Thank you for looking. This repository exists so that a model and the evidence f
 
 ## Reporting a problem with a model
 
-Open an issue with: the model folder, the MadGraph version, the command that failed, and the full message. If the problem is a physics inconsistency, include the two coupling expressions or the number that disagrees. We aim to answer within {{RESPONSE_TARGET}}.
+Open an issue with: the model folder, the MadGraph version, the command that failed, and the full message. If the problem is a physics inconsistency, include the two coupling expressions or the number that disagrees. Remove personal paths and credentials from any logs.
 
 ## Proposing a change to a model
 

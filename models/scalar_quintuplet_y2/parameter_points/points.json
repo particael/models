@@ -1,0 +1,43 @@
+{
+  "model": "scalar_quintuplet_y2",
+  "shared_inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "MW": 79.82435974619784,
+    "sw2": 0.23369913342182447,
+    "vev": 246.2205690734859,
+    "MH": 125.0,
+    "sqrt_s": 1000.0
+  },
+  "points": {
+    "s5y2_NC_s5a1": {
+      "process": "u u~ > s5a1++++ s5a1----",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7240016,
+      "Q": 4.0,
+      "T3": 2.0,
+      "kind": "NC"
+    },
+    "s5y2_NC_s5a5": {
+      "process": "u u~ > s5a50 s5a50~",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7240017,
+      "Q": 0.0,
+      "T3": -2.0,
+      "kind": "NC"
+    },
+    "s5y2_CC_s5a3_s5a4": {
+      "process": "u d~ > s5a3++ s5a4-",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7240018,
+      "k2": 6.0,
+      "kind": "CC"
+    }
+  }
+}

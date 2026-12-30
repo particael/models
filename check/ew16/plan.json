@@ -1,0 +1,220 @@
+{
+  "version": "EW16-1",
+  "inputs": {
+    "aEWM1": 127.9,
+    "Gf": 0.0000116637,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "Vud": 1
+  },
+  "sqrt_s_GeV": 1000,
+  "mass_GeV": 400,
+  "cos_theta": [
+    -0.5773502691896258,
+    0.5773502691896258
+  ],
+  "weights": [
+    1,
+    1
+  ],
+  "relative_tolerance": 0.000001,
+  "models": [
+    {
+      "id": "doublet_ym3h_min",
+      "dimension": 2,
+      "Y": -1.5,
+      "block": "MULTIPLET",
+      "parameter_order": [
+        "MX2D"
+      ],
+      "defaults": [
+        400
+      ],
+      "point": [
+        400
+      ],
+      "nc": {
+        "process": "u u~ > x2d2-- x2d2++",
+        "T3": -0.5
+      },
+      "cc": {
+        "process": "u d~ > x2d1- x2d2++",
+        "lower_T3": -0.5
+      }
+    },
+    {
+      "id": "triplet_ym1_min",
+      "dimension": 3,
+      "Y": -1,
+      "block": "MULTIPLET",
+      "parameter_order": [
+        "MX3T"
+      ],
+      "defaults": [
+        596.8
+      ],
+      "point": [
+        400
+      ],
+      "nc": {
+        "process": "u u~ > x3t3-- x3t3++",
+        "T3": -1
+      },
+      "cc": {
+        "process": "u d~ > x3t2- x3t3++",
+        "lower_T3": -1
+      }
+    },
+    {
+      "id": "quadruplet_ym1h",
+      "dimension": 4,
+      "Y": -0.5,
+      "block": "MULTIPLET",
+      "parameter_order": [
+        "MQ4A"
+      ],
+      "defaults": [
+        300
+      ],
+      "point": [
+        400
+      ],
+      "nc": {
+        "process": "u u~ > q4a4-- q4a4++",
+        "T3": -1.5
+      },
+      "cc": {
+        "process": "u d~ > q4a1+ q4a20~",
+        "lower_T3": 0.5
+      }
+    },
+    {
+      "id": "quadruplet_ym3h",
+      "dimension": 4,
+      "Y": -1.5,
+      "block": "MULTIPLET",
+      "parameter_order": [
+        "MQ4B"
+      ],
+      "defaults": [
+        2600
+      ],
+      "point": [
+        400
+      ],
+      "nc": {
+        "process": "u u~ > q4b4--- q4b4+++",
+        "T3": -1.5
+      },
+      "cc": {
+        "process": "u d~ > q4b3-- q4b4+++",
+        "lower_T3": -1.5
+      }
+    },
+    {
+      "id": "quintuplet_dirac_y0",
+      "dimension": 5,
+      "Y": 0,
+      "block": "MULTIPLET",
+      "parameter_order": [
+        "MQ5A"
+      ],
+      "defaults": [
+        599
+      ],
+      "point": [
+        400
+      ],
+      "nc": {
+        "process": "u u~ > q5a1++ q5a1--",
+        "T3": 2
+      },
+      "cc": {
+        "process": "u d~ > q5a1++ q5a2-",
+        "lower_T3": 1
+      }
+    },
+    {
+      "id": "quintuplet_dirac_ym1",
+      "dimension": 5,
+      "Y": -1,
+      "block": "MULTIPLET",
+      "parameter_order": [
+        "MQ5B"
+      ],
+      "defaults": [
+        400
+      ],
+      "point": [
+        400
+      ],
+      "nc": {
+        "process": "u u~ > q5b5--- q5b5+++",
+        "T3": -2
+      },
+      "cc": {
+        "process": "u d~ > q5b1+ q5b20~",
+        "lower_T3": 1
+      }
+    },
+    {
+      "id": "quintuplet_majorana_y0",
+      "dimension": 5,
+      "Y": 0,
+      "block": "MULTIPLET",
+      "parameter_order": [
+        "MQ5M"
+      ],
+      "defaults": [
+        400
+      ],
+      "point": [
+        400
+      ],
+      "nc": {
+        "process": "u u~ > q5m++ q5m--",
+        "T3": 2
+      },
+      "cc": {
+        "process": "u d~ > q5m++ q5m-",
+        "lower_T3": 1
+      }
+    },
+    {
+      "id": "lstar_emu",
+      "dimension": 2,
+      "Y": -0.5,
+      "block": "LSTAR",
+      "parameter_order": [
+        "MLSE",
+        "MLSM",
+        "LAMLS",
+        "FLS",
+        "FPLS"
+      ],
+      "defaults": [
+        1000,
+        1000,
+        10000,
+        1,
+        1
+      ],
+      "point": [
+        400,
+        400,
+        10000,
+        1,
+        1
+      ],
+      "nc": {
+        "process": "u u~ > ex- ex+ QED=2 NPM=0 NPC=0",
+        "T3": -0.5
+      },
+      "cc": {
+        "process": "u d~ > vex ex+ QED=2 NPM=0 NPC=0",
+        "lower_T3": -0.5
+      }
+    }
+  ]
+}

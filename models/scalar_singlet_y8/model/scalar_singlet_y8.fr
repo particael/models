@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_Singlet_Y8";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.1),(2.3)"}
+};
+
+YMULTS1Y8 = 8;
+
+M$ClassesDescription = {
+  S[418] == { ClassName -> S1Y8, SelfConjugate -> False, Mass -> {MS1Y8C, Internal}, Width -> {WS1Y8, 0.}, QuantumNumbers -> {Q -> 8},
+    PropagatorLabel -> "S1Y8", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905118,
+    ParticleName -> "s1y8++++++++", AntiParticleName -> "s1y8--------", FullName -> "scalar_singlet_y8: Q = 8" }
+};
+
+M$Parameters = {
+  MS1Y8 == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_singlet_y8: mass m (GeV), 2204.03667 Eq.(2.1) mass term" },
+  MS1Y8C == { ParameterType -> Internal, Value -> MS1Y8, Description -> "S1Y8 mass = m" }
+};
+
+DS1Y8[mu_] := del[S1Y8, mu] - I g1 YMULTS1Y8 B[mu] S1Y8;
+
+LS1Y8Kin := Block[{mu}, HC[DS1Y8[mu]] DS1Y8[mu] - MS1Y8^2 HC[S1Y8] S1Y8 ];
+
+LS1Y8 := LSM + LS1Y8Kin;

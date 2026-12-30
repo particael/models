@@ -1,0 +1,107 @@
+{
+  "model": "triplet_ym1_tau",
+  "mg5": "3.5.17",
+  "stage": "complete",
+  "passed": true,
+  "python_sha256": {
+    "CT_couplings.py": "d1f2a9fe2353dccb40450e3a990f1137c3c940264a68b99aa25a20b5d0bddaab",
+    "__init__.py": "4b265caf24fb9ce13e9bd5ddb9273b96bd7e9ec46566aa3b65633da8d7042a48",
+    "coupling_orders.py": "3afbdb1281f4ad6967038163b3a59aa00fed9c6259bab47a93feb114cc9569af",
+    "couplings.py": "98dc6abb3d436899ad719baec08a7db07dd5f11bcb3fd05f34448846c85306dd",
+    "decays.py": "0318095dd68849296296d5650ebc027f89388a145ae817c8ea453bed10d06143",
+    "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+    "lorentz.py": "70df10e1e7a0b1c435e78c344ffc715abae3b123f1be4abafff50c54f1c6ef6b",
+    "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+    "parameters.py": "6a80191a13d14f77ce34ac2ef5e1d559bb7bf680dcfe61cc933d1e9ec08badd1",
+    "particles.py": "374fcce310fe9e1d558715ae6910a681419eef73ddec95f6d9b878ff120dde06",
+    "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+    "vertices.py": "29de5e102d2c1bd9ee3348b7643cffd2aba5616528cd86aa0149a98bc84b0222"
+  },
+  "particles": [
+    {
+      "pdg": 9904602,
+      "ufo_qnumbers": [
+        0.0,
+        2,
+        1,
+        1
+      ],
+      "reader_mass": 200.0099986712099,
+      "reader_width": 0.00016534616788,
+      "card_qnumbers": [
+        0.0,
+        2.0,
+        1.0,
+        1.0
+      ],
+      "card_mass": 200.01,
+      "card_width": 0.0001653462,
+      "checks": {
+        "keys": true,
+        "charge": true,
+        "spin": true,
+        "color": true,
+        "antiparticle": true,
+        "mass": true,
+        "width": true
+      }
+    },
+    {
+      "pdg": 9904612,
+      "ufo_qnumbers": [
+        -3.0,
+        2,
+        1,
+        1
+      ],
+      "reader_mass": 200.0049997927816,
+      "reader_width": 0.0002049976426,
+      "card_qnumbers": [
+        -3.0,
+        2.0,
+        1.0,
+        1.0
+      ],
+      "card_mass": 200.005,
+      "card_width": 0.0002049976,
+      "checks": {
+        "keys": true,
+        "charge": true,
+        "spin": true,
+        "color": true,
+        "antiparticle": true,
+        "mass": true,
+        "width": true
+      }
+    },
+    {
+      "pdg": 9904622,
+      "ufo_qnumbers": [
+        -6.0,
+        2,
+        1,
+        1
+      ],
+      "reader_mass": 200.0,
+      "reader_width": 0.00024466244225,
+      "card_qnumbers": [
+        -6.0,
+        2.0,
+        1.0,
+        1.0
+      ],
+      "card_mass": 200.0,
+      "card_width": 0.0002446624,
+      "checks": {
+        "keys": true,
+        "charge": true,
+        "spin": true,
+        "color": true,
+        "antiparticle": true,
+        "mass": true,
+        "width": true
+      }
+    }
+  ],
+  "card_sha256": "9da3e0b98e4b12b79c9f49e29b17a93181ae51129a479dcef5ae540acf96cba4"
+}

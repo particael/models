@@ -1,0 +1,55 @@
+{
+  "version": "EW16-1",
+  "inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "Vud": 1
+  },
+  "sqrt_s_GeV": 1000,
+  "mass_GeV": 400,
+  "cos_theta": [
+    -0.5773502691896258,
+    0.5773502691896258
+  ],
+  "weights": [
+    1,
+    1
+  ],
+  "relative_tolerance": 1e-06,
+  "id": "lstar_emu",
+  "dimension": 2,
+  "Y": -0.5,
+  "block": "LSTAR",
+  "parameter_order": [
+    "MLSE",
+    "MLSM",
+    "LAMLS",
+    "FLS",
+    "FPLS"
+  ],
+  "defaults": [
+    1000,
+    1000,
+    10000,
+    1,
+    1
+  ],
+  "point": [
+    400,
+    400,
+    10000,
+    1,
+    1
+  ],
+  "nc": {
+    "process": "u u~ > ex- ex+ QED=2 NPM=0 NPC=0",
+    "T3": -0.5
+  },
+  "cc": {
+    "process": "u d~ > vex ex+ QED=2 NPM=0 NPC=0",
+    "lower_T3": -0.5
+  }
+}

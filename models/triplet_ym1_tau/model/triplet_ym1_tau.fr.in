@@ -1,0 +1,109 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "VLL_Triplet_Ym1_TauMix"@@SM_1@@"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"T. Ma, B. Zhang, G. Cacciapaglia, arXiv:1309.7396 Eqs.(1)-(3),(5),(7),(10)-(14),(16),(21)-(22)",
+                 "C.-H. Chen, T. Nomura, arXiv:1602.07519 Eqs.(3)-(4) (Yukawa written with the triplet matrix)",
+                 "A. Alloul, M. Frank, B. Fuks, M. Rausch de Traubenberg, arXiv:1307.1711 Eqs.(2.2)-(2.5),(2.17)"}
+};
+
+IndexRange[Index[LepGen]] = Range[4];  IndexStyle[LepGen, f];
+IndexRange[Index[NuGen]]  = Range[4];  IndexStyle[NuGen, n];
+
+M$ClassesDescription = {
+
+  @@SM_2@@, X0@@SM_3@@NuGen]},
+    FlavorIndex      -> NuGen@@SM_4@@Mvl, {Mve, 0}, {Mvm, 0}, {Mvt, 0}, {MX0, Internal@@SM_5@@ 0, {WX0, 1.6534616788*^-04}}@@SM_6@@, "X0"@@SM_7@@, 9904602@@SM_8@@, "sn0"@@SM_9@@, "sn0~"@@SM_10@@, "Triplet X0 (Q=0)"@@SM_11@@, X1@@SM_12@@LepGen]},
+    FlavorIndex      -> LepGen@@SM_13@@, {MX1, Internal@@SM_14@@ 0, {WX1, 2.0499764260*^-04@@SM_15@@ @@SM_16@@, "X1"@@SM_17@@, 9904612@@SM_18@@, "sl1-"@@SM_19@@, "sl1+"@@SM_20@@, "Triplet X- (Q=-1)"}
+  },
+
+  F[100] == {
+    ClassName        -> X2@@SM_21@@MX2@@SM_22@@WX2, 2.4466244225*^-04@@SM_23@@ -2@@SM_24@@ "X2"@@SM_25@@ 9904622,
+    ParticleName     -> "sl2--",
+    AntiParticleName -> "sl2++",
+    FullName         -> "Triplet X-- (Q=-2)"
+  @@SM_26@@,ff2@@SM_27@@ UN3[ff,ff2] vl[sp2,ff2@@SM_28@@,ff2@@SM_29@@ UL3[ff,ff2] l[sp2,ff2@@SM_30@@,ff2@@SM_31@@ UR3[ff,ff2] l[sp2,ff2]] }
+  },
+
+  F[101] == {
+    ClassName      -> XT@@SM_32@@@@SM_33@@
+    @@SM_34@@
+      XT[sp1_,1@@SM_35@@ ( ProjM[sp1,sp2] UN4[ff2] vl[sp2,ff2] + ProjP@@SM_36@@4] + X2[sp1] )/Sqrt[2] ],
+      XT[sp1_,2@@SM_37@@ I*( ProjM[sp1,sp2] UN4[ff2] vl[sp2,ff2] + ProjP@@SM_38@@4] - X2[sp1] )/Sqrt[2] ],
+      XT[sp1_,3@@SM_39@@ (ProjM[sp1,sp2] UL4[ff2] + ProjP[sp1,sp2] UR4[ff2]) l[sp2,ff2] ] }
+  }
+};
+
+M$Parameters = {
+  MVX @@SM_40@@ XTIN@@SM_41@@ 200.0,
+    Description   -> "vector-like mass M1 of the triplet ([MZC] Eq.(2)), GeV" },
+  yXT @@SM_42@@ ComplexParameter -> False, BlockName -> XTIN, OrderBlock -> 2@@SM_43@@ Value -> 1.1486751728*^-02,
+    Description   -> "Yukawa of the triplet to the tau doublet; |m3^tau| = yXT vev/Sqrt[2] ([MZC] Eq.(3))" },
+  m3n @@SM_44@@ ComplexParameter -> False, Value -> yXT vev/Sqrt[2],
+    Description   -> "|m3^tau| ([MZC] Eq.(3)): neutral off-diagonal mass entry" },
+  bbX @@SM_45@@ ComplexParameter -> False, Value -> -yXT vev/2,
+    Description   -> "charged off-diagonal mass entry (tau_L - X-_R), = m3/Sqrt[2] with sign" },
+  NLX @@SM_46@@ ComplexParameter -> False, Value -> Sqrt[bbX^2 MVX^2 + (MVX^2 - MTA^2)^2],
+    Description   -> "normalisation of the heavy left vector" },
+  sLX @@SM_47@@ ComplexParameter -> False, Value -> bbX MVX/NLX,
+    Description   -> "sin thetaL ([MZC] Eq.(10)), sign of bbX" },
+  cLX @@SM_48@@ ComplexParameter -> False, Value -> (MVX^2 - MTA^2)/NLX,
+    Description   -> "cos thetaL" },
+  sRX @@SM_49@@ ComplexParameter -> False, Value -> MTA sLX/MVX,
+    Description   -> "sin thetaR = (m_tau/M1) sin thetaL ([MZC] Eq.(14))" },
+  cRX @@SM_50@@ ComplexParameter -> False@@SM_51@@ sRX^2],
+    Description   -> "cos thetaR" },
+  m1X @@SM_52@@ ComplexParameter -> False, Value -> MTA Sqrt[1 + m3n^2/(2 (MVX^2 - MTA^2))],
+    Description   -> "gauge-basis tau mass m1^tau ([MZC] Eq.(11))" },
+  MX1 @@SM_53@@ ComplexParameter -> False, Value -> Sqrt[MVX^2 + MVX^2 m3n^2/(2 (MVX^2 - MTA^2))],
+    Description   -> "X- mass ([MZC] Eq.(12) with m3^e = m3^mu = 0)" },
+  MX0 @@SM_54@@ ComplexParameter -> False, Value -> Sqrt[MVX^2 + m3n^2],
+    Description   -> "X0 mass ([MZC] Eq.(5), massless neutrinos)" },
+  MX2 @@SM_55@@ ComplexParameter -> False, Value -> MVX,
+    Description   -> "X-- mass = M1 ([MZC] Eq.(5))" },
+  sNX @@SM_56@@ ComplexParameter -> False, Value -> m3n/MX0,
+    Description   -> "neutral left mixing |v_N^tau| = |m3|/M3 ([MZC] Eq.(7))" },
+  cNX @@SM_57@@ ComplexParameter -> False, Value -> MVX/MX0,
+    Description   -> "neutral left mixing, cosine" },
+  ylg @@SM_58@@ ComplexParameter @@SM_59@@Generation]}, AllowSummation -> True@@SM_60@@
+    Value -> {ylg[@@SM_61@@ Me/vev, ylg[@@SM_62@@ MMU/vev, ylg[@@SM_63@@ m1X/vev},
+    Description -> "gauge-basis SM lepton Yukawas (e, mu as SM.fr; tau from Eq.(11))" },
+  UL3 @@SM_64@@ ComplexParameter @@SM_65@@Generation], Index[LepGen]},
+    Value -> {UL3[1,1] -> 1, UL3[1,2] -> 0, UL3@@SM_66@@ UL3[1,4] -> 0,
+              UL3[2,1] -> 0, UL3[2,2] -> 1, UL3@@SM_67@@ UL3[2,4] -> 0,
+              UL3@@SM_68@@ UL3@@SM_69@@ UL3[3,3] -> cLX, UL3[3,4] -> sLX},
+    Description -> "left mixing: gauge e_L, mu_L, tau_L rows; columns = mass states" },
+  UL4 @@SM_70@@ ComplexParameter @@SM_71@@LepGen]},
+    Value -> {UL4[1] -> 0, UL4[2] -> 0, UL4[3] -> -sLX, UL4[4] -> cLX},
+    Description -> "left mixing: gauge X-_L row" },
+  UR3 @@SM_72@@ ComplexParameter @@SM_73@@Generation], Index[LepGen]},
+    Value -> {UR3[1,1] -> 1, UR3[1,2] -> 0, UR3@@SM_74@@ UR3[1,4] -> 0,
+              UR3[2,1] -> 0, UR3[2,2] -> 1, UR3@@SM_75@@ UR3[2,4] -> 0,
+              UR3@@SM_76@@ UR3@@SM_77@@ UR3[3,3] -> cRX, UR3[3,4] -> sRX},
+    Description -> "right mixing: gauge e_R, mu_R, tau_R rows" },
+  UR4 @@SM_78@@ ComplexParameter @@SM_79@@LepGen]},
+    Value -> {UR4[1] -> 0, UR4[2] -> 0, UR4[3] -> -sRX, UR4[4] -> cRX},
+    Description -> "right mixing: gauge X-_R row" },
+  UN3 @@SM_80@@ ComplexParameter @@SM_81@@Generation], Index[NuGen]},
+    Value -> {UN3[1,1] -> 1, UN3[1,2] -> 0, UN3@@SM_82@@ UN3[1,4] -> 0,
+              UN3[2,1] -> 0, UN3[2,2] -> 1, UN3@@SM_83@@ UN3[2,4] -> 0,
+              UN3@@SM_84@@ UN3@@SM_85@@ UN3[3,3] -> cNX, UN3[3,4] -> sNX},
+    Description -> "neutral left mixing: gauge nu_L rows" },
+  UN4 @@SM_86@@ ComplexParameter @@SM_87@@NuGen]},
+    Value -> {UN4[1] -> 0, UN4[2] -> 0, UN4[3] -> -sNX, UN4[4] -> cNX},
+    Description -> "neutral left mixing: gauge X0_L row" }
+};
+
+LXKin @@SM_88@@ @@SM_89@@ @@SM_90@@ + XTbar@@SM_91@@XT@@SM_92@@];
+
+LXMass := Block[{sp, aa},
+  ExpandIndices[ -MVX XTbar[sp,aa].XT[sp@@SM_93@@
+
+LXYuk @@SM_94@@ aa, ff@@SM_95@@ ylg[ff] LLbar[sp,ii,ff].lR[sp,ff] Phi[ii]
+     - Sqrt[2] yXT LLbar[sp,ii,3].XT[sp,aa] Ta[aa,ii,@@SM_96@@;
+  (yuk + HC[yuk]) /. feynmangaugerules];
+
+LNuR @@SM_97@@ I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LTripletTau := LSM + LXKin + LXMass + LXYuk + LNuR;

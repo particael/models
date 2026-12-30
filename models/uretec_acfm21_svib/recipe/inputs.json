@@ -1,0 +1,20 @@
+{
+  "id": "uretec_acfm21_svib",
+  "model": "Particael_ACFM21_SVIB",
+  "version": "2.4",
+  "lagrangian": "LFull",
+  "source_sha256": "1c223321233c9392fc42d4ea1aed74606fc0320bf81a41e60fab4706c829aadd",
+  "distributed_sha256": "9a549697aff1546c104796839edd3c4fbb559edd4b06a96de83cbba5818a96b6",
+  "distributed_file": "uretec_acfm21_svib.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "c70254d39cf6d8ae49376d8fafa6115221609e01d112d37c88071ebcea1b58e1",
+  "archive_sha256": "69849b3ff45fdff29844d7c68fe126d94efb53a019de664793cc6cb3af377378"
+}

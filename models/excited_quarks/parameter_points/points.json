@@ -1,0 +1,151 @@
+{
+  "model": "excited_quarks",
+  "shared_inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "MW": 79.82435974619784,
+    "SW2": 0.23369913342182447,
+    "MH": 125.0,
+    "aS_MZ": 0.1184,
+    "cabi": 0.227736
+  },
+  "points": {
+    "P1_default": {
+      "parameters": {
+        "MQS": 5000.0,
+        "LQS": 5000.0,
+        "fS": 1.0,
+        "fW": 1.0,
+        "fB": 1.0
+      }
+    },
+    "P2_m1000": {
+      "parameters": {
+        "MQS": 1000.0,
+        "LQS": 1000.0,
+        "fS": 1.0,
+        "fW": 1.0,
+        "fB": 1.0
+      }
+    },
+    "P3_f_only_W": {
+      "parameters": {
+        "MQS": 2000.0,
+        "LQS": 4000.0,
+        "fS": 1.0,
+        "fW": 1.0,
+        "fB": 0.0
+      }
+    },
+    "P4_f_only_B": {
+      "parameters": {
+        "MQS": 2000.0,
+        "LQS": 4000.0,
+        "fS": 0.5,
+        "fW": 0.0,
+        "fB": 1.0
+      }
+    },
+    "P5_mixed": {
+      "parameters": {
+        "MQS": 3000.0,
+        "LQS": 6000.0,
+        "fS": 0.3,
+        "fW": -0.7,
+        "fB": 0.4
+      }
+    },
+    "SM_limit": {
+      "configuration": "OFF"
+    },
+    "L1_lib_vlq_gg_TT": {
+      "sets": [
+        "MTP 1500",
+        "WTP 0",
+        "WBP 0",
+        "WX 0",
+        "WY 0"
+      ],
+      "proc": "g g > tp tp~",
+      "seed": 7470006,
+      "sqrt_s": 4000.0
+    },
+    "Q1_gg_uexuex": {
+      "sets": [
+        "MQS 1500",
+        "LQS 1500",
+        "fS 0",
+        "fW 0",
+        "fB 0",
+        "WUEX 0",
+        "WDEX 0"
+      ],
+      "proc": "g g > uex uex~",
+      "seed": 7470001,
+      "M": 1500.0,
+      "sqrt_s": 4000.0
+    },
+    "Q2_uu_uexuex": {
+      "sets": [
+        "MQS 1500",
+        "LQS 1500",
+        "fS 0",
+        "fW 0",
+        "fB 0",
+        "WUEX 0",
+        "WDEX 0"
+      ],
+      "proc": "u u~ > uex uex~ QED=0",
+      "seed": 7470002,
+      "M": 1500.0,
+      "sqrt_s": 4000.0
+    },
+    "E1_uu_uexuex": {
+      "sets": [
+        "MQS 1500",
+        "LQS 1500",
+        "fS 0",
+        "fW 0",
+        "fB 0",
+        "WUEX 0",
+        "WDEX 0"
+      ],
+      "proc": "u u~ > uex uex~ QCD=0",
+      "seed": 7470003,
+      "M": 1500.0,
+      "sqrt_s": 4000.0
+    },
+    "E2_uu_dexdex": {
+      "sets": [
+        "MQS 1500",
+        "LQS 1500",
+        "fS 0",
+        "fW 0",
+        "fB 0",
+        "WUEX 0",
+        "WDEX 0"
+      ],
+      "proc": "u u~ > dex dex~ QCD=0",
+      "seed": 7470004,
+      "M": 1500.0,
+      "sqrt_s": 4000.0
+    },
+    "EW_udbar_uexdex": {
+      "sets": [
+        "MQS 1500",
+        "LQS 1500",
+        "fS 0",
+        "fW 0",
+        "fB 0",
+        "WUEX 0",
+        "WDEX 0",
+        "cabi 0"
+      ],
+      "proc": "u d~ > uex dex~ QCD=0",
+      "seed": 7470005,
+      "M": 1500.0,
+      "sqrt_s": 4000.0
+    }
+  }
+}

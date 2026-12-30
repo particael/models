@@ -1,0 +1,17 @@
+{
+  "id": "doublet_ym3h_mu",
+  "model": "VLL_Doublet_Ym3h_MuMix",
+  "version": "1.0",
+  "lagrangian": "LDoubletMu",
+  "source_sha256": "fecb0341ca0d3719987fd19abe7f9fc3d44feffa9683c579bad41b7836ec1b4e",
+  "distributed_sha256": "ebe1d17fbd041ee4956d91c7340ecb97de32df0672797266fb6469992ddf28b8",
+  "distributed_file": "vll2_mu.fr.in",
+  "requires_assembly": true,
+  "restrictions": [],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "b87377215faee481613feb1f171c0bf4eb746da5f77fc7d8d6f01878ca9b3a9f",
+  "archive_sha256": "6c6171924441242782ea40cdb4547333fcb61a6ce3ee10fa21af07dea9e7e50c"
+}

@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_Singlet_Y7";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.1),(2.3)"}
+};
+
+YMULTS1Y7 = 7;
+
+M$ClassesDescription = {
+  S[417] == { ClassName -> S1Y7, SelfConjugate -> False, Mass -> {MS1Y7C, Internal}, Width -> {WS1Y7, 0.}, QuantumNumbers -> {Q -> 7},
+    PropagatorLabel -> "S1Y7", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905117,
+    ParticleName -> "s1y7+++++++", AntiParticleName -> "s1y7-------", FullName -> "scalar_singlet_y7: Q = 7" }
+};
+
+M$Parameters = {
+  MS1Y7 == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_singlet_y7: mass m (GeV), 2204.03667 Eq.(2.1) mass term" },
+  MS1Y7C == { ParameterType -> Internal, Value -> MS1Y7, Description -> "S1Y7 mass = m" }
+};
+
+DS1Y7[mu_] := del[S1Y7, mu] - I g1 YMULTS1Y7 B[mu] S1Y7;
+
+LS1Y7Kin := Block[{mu}, HC[DS1Y7[mu]] DS1Y7[mu] - MS1Y7^2 HC[S1Y7] S1Y7 ];
+
+LS1Y7 := LSM + LS1Y7Kin;

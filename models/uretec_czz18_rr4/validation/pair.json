@@ -1,0 +1,35 @@
+{
+  "model": "uretec_czz18_rr4",
+  "version": "pair-2",
+  "process": "a a > f+ f-",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 200.0,
+    "twice_spin": 1,
+    "charge": 1.0,
+    "colour_dimension": 1,
+    "external_widths_GeV": 0,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 2,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 500.0,
+      "expected_pb": 1.2031814822828004,
+      "observed_pb": 1.2031814822827998,
+      "relative_error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 666.6666666666669,
+      "expected_pb": 1.1830548266625631,
+      "observed_pb": 1.1830548266625907,
+      "relative_error": 2.3314683517128287e-14,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

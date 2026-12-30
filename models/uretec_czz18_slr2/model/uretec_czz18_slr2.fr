@@ -1,0 +1,152 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_CZZ18_SLR2";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version -> "2.4",
+  Date -> "25.11.2026",
+  References -> {"L. Calibbi, R. Ziegler, J. Zupan, Minimal Models for Dark Matter and the Muon g-2 Anomaly, arXiv:1804.00009v2, Table 2 (class SLR, member 2; PDF p.6)", "Eq. (2.5) (PDF p.3): mass, trilinear a H S_L S_R and the two Yukawa terms; SU(2) contractions, Higgs-portal and self-couplings written by us; completeness rests on the generator's own count = BasisGen"}
+};
+
+M$ClassesDescription = {
+  S[601] == { ClassName -> S0, SelfConjugate -> False, Mass -> {MS0, Internal}, Width -> {WS0, 2.4222374167118095},
+    QuantumNumbers -> {Q -> 0, LeptonNumber -> -1}, PropagatorLabel -> "S0", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9908314,
+    ParticleName -> "s0", AntiParticleName -> "s0~", FullName -> "scalar mass eigenstate (SR[1] complex neutral)" },
+  S[602] == { ClassName -> SP1, SelfConjugate -> False, Mass -> {MSP1, Internal}, Width -> {WSP1, 1.7180180970329557},
+    QuantumNumbers -> {Q -> 1, LeptonNumber -> -1}, PropagatorLabel -> "SP1", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9908312,
+    ParticleName -> "sp1+", AntiParticleName -> "sp1-", FullName -> "scalar mass eigenstate (2x2 [('SL', 0), ('SR', 0)])" },
+  S[603] == { ClassName -> SP2, SelfConjugate -> False, Mass -> {MSP2, Internal}, Width -> {WSP2, 2.4089603557443113},
+    QuantumNumbers -> {Q -> 1, LeptonNumber -> -1}, PropagatorLabel -> "SP2", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9908313,
+    ParticleName -> "sp2+", AntiParticleName -> "sp2-", FullName -> "scalar mass eigenstate (2x2 [('SL', 0), ('SR', 0)])" },
+  F[604] == { ClassName -> CHI, SelfConjugate -> True, Mass -> {MCHI, Internal}, Width -> {WCHI, 0.0},
+    PropagatorLabel -> "CHI", PropagatorType -> Straight, PropagatorArrow -> None, PDG -> 9908311, ParticleName -> "chi",
+    FullName -> "Majorana fermion mass eigenstate" }
+};
+
+M$Parameters = {
+  l1SL == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- l1SL (H^dag H)(SL^dag SL) our form (Eq. (2.5) prints the mass, trilinear and Yukawa terms only; Higgs-portal and self-couplings are not printed)" },
+  l1SR == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 2, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- l1SR (H^dag H)(SR^dag SR) our form (Eq. (2.5) prints the mass, trilinear and Yukawa terms only; Higgs-portal and self-couplings are not printed)" },
+  l2SR == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 3, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- l2SR (H^dag SR)(SR^dag H) our form (Eq. (2.5) prints the mass, trilinear and Yukawa terms only; Higgs-portal and self-couplings are not printed)" },
+  Atri == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 4, Value -> 150.0, InteractionOrder -> {QED, 1},
+    Description -> "- (Atri (H.S_R) S_L + H.c.)  [S_L = SL^*] 1804.00009v2 Eq. (2.5) (PDF p.3)" },
+  s1SL == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 5, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- s1SL (SL^dag SL)^2 our form (Eq. (2.5) prints the mass, trilinear and Yukawa terms only; Higgs-portal and self-couplings are not printed)" },
+  MSL2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 6, Value -> 250000.0,
+    Description -> "- M_SL^2 S_L^* S_L 1804.00009v2 Eq. (2.5) (PDF p.3)" },
+  sLR == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 7, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- sLR (SL^dag SL)(SR^dag SR) our form (Eq. (2.5) prints the mass, trilinear and Yukawa terms only; Higgs-portal and self-couplings are not printed)" },
+  s1SR == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 8, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- s1SR (SR^dag SR)^2 our form (Eq. (2.5) prints the mass, trilinear and Yukawa terms only; Higgs-portal and self-couplings are not printed)" },
+  MSR2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 9, Value -> 360000.0,
+    Description -> "- M_SR^2 S_R^* S_R 1804.00009v2 Eq. (2.5) (PDF p.3)" },
+  yLabs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|yL| lepton flavour 1, generation 1 (1804.00009v2 Eq. (2.5) (PDF p.3))" },
+  yLph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 1, Value -> 0.0,
+    Description -> "phase of yL lepton flavour 1, generation 1 (rad)" },
+  yLabs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 2, Value -> 0.5, InteractionOrder -> {QED, 1},
+    Description -> "|yL| lepton flavour 2, generation 1 (1804.00009v2 Eq. (2.5) (PDF p.3))" },
+  yLph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 2, Value -> 0.0,
+    Description -> "phase of yL lepton flavour 2, generation 1 (rad)" },
+  yLabs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 3, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|yL| lepton flavour 3, generation 1 (1804.00009v2 Eq. (2.5) (PDF p.3))" },
+  yLph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 3, Value -> 0.0,
+    Description -> "phase of yL lepton flavour 3, generation 1 (rad)" },
+  yRabs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 4, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|yR| lepton flavour 1, generation 1 (1804.00009v2 Eq. (2.5) (PDF p.3))" },
+  yRph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 4, Value -> 0.0,
+    Description -> "phase of yR lepton flavour 1, generation 1 (rad)" },
+  yRabs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 5, Value -> 0.5, InteractionOrder -> {QED, 1},
+    Description -> "|yR| lepton flavour 2, generation 1 (1804.00009v2 Eq. (2.5) (PDF p.3))" },
+  yRph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 5, Value -> 0.0,
+    Description -> "phase of yR lepton flavour 2, generation 1 (rad)" },
+  yRabs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 6, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|yR| lepton flavour 3, generation 1 (1804.00009v2 Eq. (2.5) (PDF p.3))" },
+  yRph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 6, Value -> 0.0,
+    Description -> "phase of yR lepton flavour 3, generation 1 (rad)" },
+  MX == { ParameterType -> External, BlockName -> MASSNEW, OrderBlock -> 1, Value -> 200.0,
+    Description -> "- (1/2 M_F X X + H.c.) 1804.00009v2 Eq. (2.5) (PDF p.3); our default" },
+  yL11 == { ParameterType -> Internal, ComplexParameter -> True, Value -> yLabs11 Exp[I yLph11],
+    InteractionOrder -> {QED, 1}, Description -> "yL = modulus x exp(i phase)" },
+  yL21 == { ParameterType -> Internal, ComplexParameter -> True, Value -> yLabs21 Exp[I yLph21],
+    InteractionOrder -> {QED, 1}, Description -> "yL = modulus x exp(i phase)" },
+  yL31 == { ParameterType -> Internal, ComplexParameter -> True, Value -> yLabs31 Exp[I yLph31],
+    InteractionOrder -> {QED, 1}, Description -> "yL = modulus x exp(i phase)" },
+  yR11 == { ParameterType -> Internal, ComplexParameter -> True, Value -> yRabs11 Exp[I yRph11],
+    InteractionOrder -> {QED, 1}, Description -> "yR = modulus x exp(i phase)" },
+  yR21 == { ParameterType -> Internal, ComplexParameter -> True, Value -> yRabs21 Exp[I yRph21],
+    InteractionOrder -> {QED, 1}, Description -> "yR = modulus x exp(i phase)" },
+  yR31 == { ParameterType -> Internal, ComplexParameter -> True, Value -> yRabs31 Exp[I yRph31],
+    InteractionOrder -> {QED, 1}, Description -> "yR = modulus x exp(i phase)" },
+  SP1thdd == { ParameterType -> Internal, Value -> MSL2 - MSR2 + (1/2)*l1SL*vev^2 - 1/2*l1SR*vev^2,
+    Description -> "a - d of the 2x2 block (separate parameter: the 1e-300 regulator is added after the difference)" },
+  SP1th == { ParameterType -> Internal, Value -> -1/2*ArcTan[2^(1/2)*Atri*vev/(SP1thdd + 1/1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000)],
+    Description -> "2x2 mixing angle of [('SL', 0), ('SR', 0)] (theta = 1/2 arctan(2b/((a-d)+1e-300)); the 1e-300 changes nothing unless a = d exactly)" },
+  MS0 == { ParameterType -> Internal, Value -> Sqrt[MSR2 + (1/2)*l1SR*vev^2 + (1/2)*l2SR*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MSP1 == { ParameterType -> Internal, Value -> Sqrt[-2^(1/2)*Atri*vev*Sin[SP1th]*Cos[SP1th] + (MSL2 + (1/2)*l1SL*vev^2)*Cos[SP1th]^2 + (MSR2 + (1/2)*l1SR*vev^2)*Sin[SP1th]^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MSP2 == { ParameterType -> Internal, Value -> Sqrt[2^(1/2)*Atri*vev*Sin[SP1th]*Cos[SP1th] + (MSL2 + (1/2)*l1SL*vev^2)*Sin[SP1th]^2 + (MSR2 + (1/2)*l1SR*vev^2)*Cos[SP1th]^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MCHI == { ParameterType -> Internal, Value -> MX,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" }
+};
+
+TSL = {{{0}}, {{0}}, {{0}}};
+VSL = {(Cos[SP1th] SP1 - Sin[SP1th] SP2)};
+YSL = 1;
+DSL[i_, mu_] := del[VSL[[i]], mu] - I g1 YSL B[mu] VSL[[i]] - I gw Sum[TSL[[aa, i, j]] VSL[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 1}];
+LKinSL := Block[{mu}, Sum[HC[DSL[i, mu]] DSL[i, mu], {i, 1, 1}]];
+TSR = {{{0, 1/2}, {1/2, 0}}, {{0, -1/2*I}, {(1/2)*I, 0}}, {{1/2, 0}, {0, -1/2}}};
+VSR = {(Sin[SP1th] SP1 + Cos[SP1th] SP2), S0};
+YSR = 1/2;
+DSR[i_, mu_] := del[VSR[[i]], mu] - I g1 YSR B[mu] VSR[[i]] - I gw Sum[TSR[[aa, i, j]] VSR[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 2}];
+LKinSR := Block[{mu}, Sum[HC[DSR[i, mu]] DSR[i, mu], {i, 1, 2}]];
+LKinF := Block[{mu},
+  + 1/2 I CHIbar.Ga[mu].del[CHI, mu]];
+
+feynmangaugerules := If[Not[FeynmanGauge], {G0|GP|GPbar -> 0}, {}];
+
+LPotNew := ( 0
+
+  - l1SL ((Phibar[1])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[1])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (Phibar[2])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[2])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)))
+
+  - l1SR ((Phibar[1])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[1])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (Phibar[1])*(HC[S0])*(Phi[1])*(S0) + (Phibar[2])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[2])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (Phibar[2])*(HC[S0])*(Phi[2])*(S0))
+
+  - l2SR ((Phibar[1])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[1])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (Phibar[1])*(HC[S0])*(Phi[2])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (Phibar[2])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[1])*(S0) + (Phibar[2])*(HC[S0])*(Phi[2])*(S0))
+
+  - Atri ((Phibar[1])*(HC[S0])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) - (Phibar[2])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[1])*(S0) - (HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[2])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)))
+
+  - s1SL ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])^2*((Cos[SP1th] SP1 - Sin[SP1th] SP2))^2)
+
+  - MSL2 ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)))
+
+  - sLR ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*((Cos[SP1th] SP1 - Sin[SP1th] SP2))*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(HC[S0])*((Cos[SP1th] SP1 - Sin[SP1th] SP2))*(S0))
+
+  - s1SR ((HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])^2*((Sin[SP1th] SP1 + Cos[SP1th] SP2))^2 + 2*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(HC[S0])*((Sin[SP1th] SP1 + Cos[SP1th] SP2))*(S0) + (HC[S0])^2*(S0)^2)
+
+  - MSR2 ((HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (HC[S0])*(S0))
+ ) /. feynmangaugerules;
+
+LYukNew0 := ( 0
+
+  - ((S0)) yL11 (1) CHIbar.ProjM.ve
+  - ((S0)) yL21 (1) CHIbar.ProjM.vm
+  - ((S0)) yL31 (1) CHIbar.ProjM.vt
+  - (-((Sin[SP1th] SP1 + Cos[SP1th] SP2))) yL11 (1) CHIbar.ProjM.e
+  - (-((Sin[SP1th] SP1 + Cos[SP1th] SP2))) yL21 (1) CHIbar.ProjM.mu
+  - (-((Sin[SP1th] SP1 + Cos[SP1th] SP2))) yL31 (1) CHIbar.ProjM.ta
+
+  - ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])) yR11 (1) ebar.ProjM.CHI
+  - ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])) yR21 (1) mubar.ProjM.CHI
+  - ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])) yR31 (1) tabar.ProjM.CHI
+
+  - (1/2) MX (1) (1) CHIbar.ProjM.CHI
+ );
+LYukNew := (LYukNew0 + HC[LYukNew0]) /. feynmangaugerules;
+
+LNew := LKinSL + LKinSR + LKinF + LPotNew + LYukNew;
+LFull := LSM + LNew;

@@ -1,0 +1,20 @@
+{
+  "id": "quintuplet_dirac_y0",
+  "model": "VLL_Quintuplet_Dirac_Y0",
+  "version": "0.1",
+  "lagrangian": "LQ5A",
+  "source_sha256": "f34846707199d9a52226a5ad6398aba27727852286fd5f55daa8e654e55348de",
+  "distributed_sha256": "47a436bf6f94e6a7c264e0ad725f430e1e4aa5144e6f6fcb4fd1621baf82db5f",
+  "distributed_file": "quintuplet_dirac_y0.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": false,
+  "historical_summary_sha256": "a58470d49b02803a8e6d44bb78ecf5f47193f981214e234b77524e3e821ca4f5",
+  "archive_sha256": "e842d5dbd4d63e57976e513c884434045df469cc60ae8ed36973726755f42a98",
+  "historical_sha256_prefix": "f34846707199d9a5"
+}

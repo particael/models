@@ -1,0 +1,17 @@
+{
+  "id": "vlq_xt",
+  "model": "Particael_VLQ_XT",
+  "version": "1.0",
+  "lagrangian": "LVLQXT",
+  "source_sha256": "3af3e02ecd916392a4783435471158b71d3526888880c055e91fb299b0e634c3",
+  "distributed_sha256": "fbd9545576e6a9a93808245caf919fbe3e2cc54bffaccf6278b16e25151bf083",
+  "distributed_file": "vlq_xt.fr.in",
+  "requires_assembly": true,
+  "restrictions": [],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "d83f6946cfd05cd7ad9a8ac74334e3cb3dd2348ee0429f71f61f57907664be8e",
+  "archive_sha256": "e5e4139ebca4fdb107d086ee30a911ab24a2bc77e9cce715d390613666cc7599"
+}

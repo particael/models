@@ -1,0 +1,20 @@
+{
+  "id": "uretec_ahcm16_b_ic",
+  "model": "Particael_AHCM16_bIC",
+  "version": "2.3",
+  "lagrangian": "LFull",
+  "source_sha256": "f8f64e94b5ddee04a181a666b164e977ba36d2819f1534a0b5cad88489d2af67",
+  "distributed_sha256": "cc3bd8fe8d0abe1fa7ea7f18f14d5caf3b1224ee6b5f2bd199713c71fba0f541",
+  "distributed_file": "uretec_ahcm16_b_ic.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": true,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "0fd26d5c18567424b38de42090d6d34b2a8f0383616040a805a6be13deb47a87",
+  "archive_sha256": "af2a068d4636a4c0d7aae2728ffd1459697c60bdc5cfc1c511f987c3afd3793f"
+}

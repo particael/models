@@ -1,0 +1,71 @@
+{
+  "model": "triplet_ym1_min",
+  "measurements": [
+    {
+      "id": "triplet_ym1_min",
+      "channel": "nc",
+      "process": "u u~ > x3t3-- x3t3++",
+      "msq": [
+        0.017969943034278006,
+        0.017969943034278006
+      ],
+      "sigma_pb": 0.08352202756012855,
+      "diagrams": 2
+    },
+    {
+      "id": "triplet_ym1_min",
+      "channel": "cc",
+      "process": "u d~ > x3t2- x3t3++",
+      "msq": [
+        0.026257183522364263,
+        0.02625718352236426
+      ],
+      "sigma_pb": 0.12204007556523529,
+      "diagrams": 1
+    }
+  ],
+  "predictions": [
+    {
+      "id": "triplet_ym1_min",
+      "channel": "nc",
+      "process": "u u~ > x3t3-- x3t3++",
+      "msq": [
+        0.017969943034278024,
+        0.017969943034278024
+      ],
+      "sigma_pb": 0.08352202756012864
+    },
+    {
+      "id": "triplet_ym1_min",
+      "channel": "cc",
+      "process": "u d~ > x3t2- x3t3++",
+      "msq": [
+        0.02625718352236428,
+        0.02625718352236428
+      ],
+      "sigma_pb": 0.12204007556523536
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "triplet_ym1_min",
+      "channel": "nc",
+      "relative_errors": {
+        "msq_minus": 9.992007221626409e-16,
+        "msq_plus": 9.992007221626409e-16,
+        "sigma_pb": 9.992007221626409e-16
+      },
+      "passed": true
+    },
+    {
+      "id": "triplet_ym1_min",
+      "channel": "cc",
+      "relative_errors": {
+        "msq_minus": 6.661338147750939e-16,
+        "msq_plus": 7.771561172376096e-16,
+        "sigma_pb": 5.551115123125783e-16
+      },
+      "passed": true
+    }
+  ]
+}

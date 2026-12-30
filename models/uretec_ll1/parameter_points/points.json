@@ -1,0 +1,151 @@
+{
+  "model": "uretec_ll1",
+  "shared_inputs": {
+    "aEW": 0.007818608287724784,
+    "MW": 79.82435974619784,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "SW2": 0.23369913342182447,
+    "CW2": 0.7663008665781755,
+    "E2": 0.09825152943204982,
+    "vev": 246.2205690734859
+  },
+  "points": {
+    "LL1_e_NC_FM": {
+      "parameters": {
+        "MF": 300.0,
+        "MS2": 40000.0,
+        "kap": 0.0,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      },
+      "process": "u u~ > f- f+",
+      "seed": 7253001,
+      "sqrt_s_GeV": 1000
+    },
+    "LL1_e_NC_FN": {
+      "parameters": {
+        "MF": 300.0,
+        "MS2": 40000.0,
+        "kap": 0.0,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      },
+      "process": "u u~ > f0 f0~",
+      "seed": 7253002,
+      "sqrt_s_GeV": 1000
+    },
+    "LL1_e_CC": {
+      "parameters": {
+        "MF": 300.0,
+        "MS2": 40000.0,
+        "kap": 0.0,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      },
+      "process": "u d~ > f0 f+",
+      "seed": 7253003,
+      "sqrt_s_GeV": 1000
+    },
+    "LL1_f_mu": {
+      "parameters": {
+        "MF": 500.0,
+        "MS2": 40000.0,
+        "kap": 0.0,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 1.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      }
+    },
+    "LL1_f_e_tau": {
+      "parameters": {
+        "MF": 800.0,
+        "MS2": 90000.0,
+        "kap": 0.0,
+        "xi": 0.1,
+        "lamLabs11": 0.3,
+        "lamLph11": 0.7,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.5,
+        "lamLph31": -1.1
+      }
+    },
+    "LL1_f_closed": {
+      "parameters": {
+        "MF": 500.0,
+        "MS2": 40000.0,
+        "kap": 0.0,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      }
+    },
+    "LL1_f_portal": {
+      "parameters": {
+        "MF": 500.0,
+        "MS2": 1893.7543136512877,
+        "kap": 0.01,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      }
+    },
+    "LL1_f_portal_closed": {
+      "parameters": {
+        "MF": 500.0,
+        "MS2": 2500.0,
+        "kap": 0.0,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      }
+    },
+    "LL1_f_portal_amended": {
+      "parameters": {
+        "MF": 500.0,
+        "MS2": 1893.7543136512877,
+        "kap": 0.01,
+        "xi": 0.1,
+        "lamLabs11": 0.0,
+        "lamLph11": 0.0,
+        "lamLabs21": 0.0,
+        "lamLph21": 0.0,
+        "lamLabs31": 0.0,
+        "lamLph31": 0.0
+      }
+    }
+  }
+}

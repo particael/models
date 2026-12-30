@@ -1,0 +1,110 @@
+{
+  "model": "doublet_ym3h_mu",
+  "shared_inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "MW": 79.82435974619784,
+    "SW2": 0.23369913342182447,
+    "g": 0.6483971671950268,
+    "vev": 246.2205690734859,
+    "MH": 125.0,
+    "WZ": 2.4952,
+    "WW": 2.085
+  },
+  "points": {
+    "P1_default": {
+      "parameters": {
+        "MVX": 600.0,
+        "lamX": 0.001
+      }
+    },
+    "P2_m200": {
+      "parameters": {
+        "MVX": 200.0,
+        "lamX": 0.001
+      }
+    },
+    "P3_m400": {
+      "parameters": {
+        "MVX": 400.0,
+        "lamX": 0.005
+      }
+    },
+    "P4_m800_bound": {
+      "parameters": {
+        "MVX": 800.0,
+        "lamX": 0.0075
+      }
+    },
+    "P5_m1000": {
+      "parameters": {
+        "MVX": 1000.0,
+        "lamX": 0.0001
+      }
+    },
+    "SM_limit": {
+      "configuration": "OFF"
+    },
+    "L1_lib_min_uu_X2X2": {
+      "sets": [
+        "MX2D 600",
+        "WX2D1 0",
+        "WX2D2 0"
+      ],
+      "proc": "u u~ > x2d2++ x2d2-- QCD=0",
+      "seed": 7460004,
+      "M": 600.0,
+      "sqrt_s": 3000.0
+    },
+    "E1_uu_X2X2_off": {
+      "sets": [
+        "MVX 600",
+        "lamX 0",
+        "WX1 0",
+        "WX2 0"
+      ],
+      "proc": "u u~ > xd2++ xd2-- QCD=0",
+      "seed": 7460001,
+      "M": 600.0,
+      "sqrt_s": 3000.0
+    },
+    "E2_uu_X1X1_off": {
+      "sets": [
+        "MVX 600",
+        "lamX 0",
+        "WX1 0",
+        "WX2 0"
+      ],
+      "proc": "u u~ > xd1+ xd1- QCD=0",
+      "seed": 7460002,
+      "M": 600.0,
+      "sqrt_s": 3000.0
+    },
+    "EW2_udbar_X2X1_off_cabi0": {
+      "sets": [
+        "MVX 600",
+        "lamX 0",
+        "WX1 0",
+        "WX2 0",
+        "cabi 0"
+      ],
+      "proc": "u d~ > xd2++ xd1- QCD=0",
+      "seed": 7460005,
+      "M": 600.0,
+      "sqrt_s": 3000.0
+    },
+    "EW_udbar_X2X1_off": {
+      "sets": [
+        "MVX 600",
+        "lamX 0",
+        "WX1 0",
+        "WX2 0"
+      ],
+      "proc": "u d~ > xd2++ xd1- QCD=0",
+      "seed": 7460003,
+      "M": 600.0,
+      "sqrt_s": 3000.0
+    }
+  }
+}

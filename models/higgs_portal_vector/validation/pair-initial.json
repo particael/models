@@ -1,0 +1,38 @@
+{
+  "model": "higgs_portal_vector",
+  "version": "pair-1",
+  "process": "t t~ > vdm vdm",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 50.0,
+    "twice_spin": 2,
+    "charge": 0.0,
+    "colour_dimension": 1,
+    "initial": "top",
+    "MT": 172.0,
+    "ymt": 172.0,
+    "MH": 125.0,
+    "WH": 0.00407,
+    "lamV": 0.01
+  },
+  "diagrams": 1,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 500,
+      "expected_pb": 0.014850773336894031,
+      "observed_pb": 0.014850773336894031,
+      "relative_error": 0.0,
+      "passed": true
+    },
+    {
+      "energy_GeV": 1000,
+      "expected_pb": 0.01823034218510952,
+      "observed_pb": 0.018230342185109515,
+      "relative_error": 3.3306690738754696e-16,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,164 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_AHCM16_bIC";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version -> "2.3",
+  Date -> "25.11.2026",
+  References -> {"P. Arnan, L. Hofer, F. Mescia, A. Crivellin, Loop effects of heavy new scalars and fermions in b -> s mu+ mu-, arXiv:1608.07832v2, Eq. (3) (model class b), PDF p.3), SU(2) and SU(3) representation tables (PDF p.5: I and C) with hypercharge X = 0 and a real scalar Phi (PDF p.6)", "interaction terms printed: Eq. (3) (PDF p.3); the colour contraction of Qbar Psi_Q Phi (3bar x 3 x 8) is written by us with the generator T^a; masses, Higgs portal and self-coupling are not printed: forms written by us; completeness rests on the generator's own count = BasisGen (same selection rule)"}
+};
+
+M$ClassesDescription = {
+  S[601] == { ClassName -> S8R, SelfConjugate -> True, Indices -> {Index[Gluon]}, Mass -> {MS8R, Internal}, Width -> {WS8R, 0.0},
+    PropagatorLabel -> "S8R", PropagatorType -> D, PropagatorArrow -> None, PDG -> 9907921, ParticleName -> "s8",
+    FullName -> "scalar mass eigenstate (rxS8x0R)" },
+  F[602] == { ClassName -> QPU, SelfConjugate -> False, Indices -> {Index[Colour]}, Mass -> {MQPU, Internal}, Width -> {WQPU, 0.573177071376058},
+    QuantumNumbers -> {Q -> 2/3}, PropagatorLabel -> "QPU", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907922,
+    ParticleName -> "qpu", AntiParticleName -> "qpu~", FullName -> "Dirac fermion mass eigenstate" },
+  F[603] == { ClassName -> QPD, SelfConjugate -> False, Indices -> {Index[Colour]}, Mass -> {MQPD, Internal}, Width -> {WQPD, 0.7428838844694227},
+    QuantumNumbers -> {Q -> -1/3}, PropagatorLabel -> "QPD", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907923,
+    ParticleName -> "qpd", AntiParticleName -> "qpd~", FullName -> "Dirac fermion mass eigenstate" },
+  F[604] == { ClassName -> LO0, SelfConjugate -> False, Indices -> {Index[Gluon]}, Mass -> {MLO0, Internal}, Width -> {WLO0, 0.32957987370175545},
+    QuantumNumbers -> {Q -> 0, LeptonNumber -> 1}, PropagatorLabel -> "LO0", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907924,
+    ParticleName -> "lo0", AntiParticleName -> "lo0~", FullName -> "Dirac fermion mass eigenstate" },
+  F[605] == { ClassName -> LOM, SelfConjugate -> False, Indices -> {Index[Gluon]}, Mass -> {MLOM, Internal}, Width -> {WLOM, 0.32957987370175545},
+    QuantumNumbers -> {Q -> -1, LeptonNumber -> 1}, PropagatorLabel -> "LOM", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907925,
+    ParticleName -> "lo-", AntiParticleName -> "lo+", FullName -> "Dirac fermion mass eigenstate" }
+};
+
+M$Parameters = {
+  lH == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- 1/2 lH (H^dag H) Phi^a Phi^a our form (Eq. (3) prints only the interaction terms; masses, Higgs portal and self-coupling are not printed)" },
+  MS2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 2, Value -> 1000000.0,
+    Description -> "- 1/2 M_Phi^2 Phi^a Phi^a our form (Eq. (3) prints only the interaction terms; masses, Higgs portal and self-coupling are not printed)" },
+  lS == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 3, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- 1/4 lS (Phi^a Phi^a)^2 our form (Eq. (3) prints only the interaction terms; masses, Higgs portal and self-coupling are not printed)" },
+  GLabs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|GL| lepton flavour 1, generation 1 (1608.07832v2 Eq. (3) (PDF p.3), second term)" },
+  GLph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 1, Value -> 0.0,
+    Description -> "phase of GL lepton flavour 1, generation 1 (rad)" },
+  GLabs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 2, Value -> 1.0, InteractionOrder -> {QED, 1},
+    Description -> "|GL| lepton flavour 2, generation 1 (1608.07832v2 Eq. (3) (PDF p.3), second term)" },
+  GLph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 2, Value -> 0.0,
+    Description -> "phase of GL lepton flavour 2, generation 1 (rad)" },
+  GLabs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 3, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|GL| lepton flavour 3, generation 1 (1608.07832v2 Eq. (3) (PDF p.3), second term)" },
+  GLph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 3, Value -> 0.0,
+    Description -> "phase of GL lepton flavour 3, generation 1 (rad)" },
+  ML == { ParameterType -> External, BlockName -> MASSNEW, OrderBlock -> 1, Value -> 1100.0,
+    Description -> "- (M_Psil PL.PLc + H.c.)  [SU(2) epsilon, colour delta^ab] our form (Eq. (3) prints only the interaction terms; masses, Higgs portal and self-coupling are not printed); our default" },
+  MQ == { ParameterType -> External, BlockName -> MASSNEW, OrderBlock -> 2, Value -> 1200.0,
+    Description -> "- (M_PsiQ PQ.PQc + H.c.)  [SU(2) epsilon, colour delta] our form (Eq. (3) prints only the interaction terms; masses, Higgs portal and self-coupling are not printed); our default" },
+  GQabs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 4, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|GQ| lepton flavour 1, generation 1 (1608.07832v2 Eq. (3) (PDF p.3), first term (colour generator T^a = lambda^a/2 written by us))" },
+  GQph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 4, Value -> 0.0,
+    Description -> "phase of GQ lepton flavour 1, generation 1 (rad)" },
+  GQabs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 5, Value -> 0.5, InteractionOrder -> {QED, 1},
+    Description -> "|GQ| lepton flavour 2, generation 1 (1608.07832v2 Eq. (3) (PDF p.3), first term (colour generator T^a = lambda^a/2 written by us))" },
+  GQph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 5, Value -> 0.0,
+    Description -> "phase of GQ lepton flavour 2, generation 1 (rad)" },
+  GQabs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 6, Value -> 0.5, InteractionOrder -> {QED, 1},
+    Description -> "|GQ| lepton flavour 3, generation 1 (1608.07832v2 Eq. (3) (PDF p.3), first term (colour generator T^a = lambda^a/2 written by us))" },
+  GQph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 6, Value -> 0.0,
+    Description -> "phase of GQ lepton flavour 3, generation 1 (rad)" },
+  GL11 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GLabs11 Exp[I GLph11],
+    InteractionOrder -> {QED, 1}, Description -> "GL = modulus x exp(i phase)" },
+  GL21 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GLabs21 Exp[I GLph21],
+    InteractionOrder -> {QED, 1}, Description -> "GL = modulus x exp(i phase)" },
+  GL31 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GLabs31 Exp[I GLph31],
+    InteractionOrder -> {QED, 1}, Description -> "GL = modulus x exp(i phase)" },
+  GQ11 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GQabs11 Exp[I GQph11],
+    InteractionOrder -> {QED, 1}, Description -> "GQ = modulus x exp(i phase)" },
+  GQ21 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GQabs21 Exp[I GQph21],
+    InteractionOrder -> {QED, 1}, Description -> "GQ = modulus x exp(i phase)" },
+  GQ31 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GQabs31 Exp[I GQph31],
+    InteractionOrder -> {QED, 1}, Description -> "GQ = modulus x exp(i phase)" },
+  MS8R == { ParameterType -> Internal, Value -> Sqrt[MS2 + (1/2)*lH*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MQPU == { ParameterType -> Internal, Value -> MQ,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MQPD == { ParameterType -> Internal, Value -> MQ,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MLO0 == { ParameterType -> Internal, Value -> ML,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MLOM == { ParameterType -> Internal, Value -> ML,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" }
+};
+
+LKinS8 := Block[{mu, cc}, 1/2 DC[S8R[cc], mu] DC[S8R[cc], mu]];
+LKinF := Block[{mu},
+  + I QPUbar.Ga[mu].DC[QPU, mu]
+  + I QPDbar.Ga[mu].DC[QPD, mu]
+  + I LO0bar.Ga[mu].DC[LO0, mu]
+  + I LOMbar.Ga[mu].DC[LOM, mu]
+  + g1 (1/6) HC[1] (1) QPUbar.Ga[mu].ProjM.QPU B[mu]
+  + gw (1/2) HC[1] (1) QPUbar.Ga[mu].ProjM.QPU Wi[mu, 3]
+  + gw (1/2) HC[1] (1) QPUbar.Ga[mu].ProjM.QPD Wi[mu, 1]
+  + gw (-1/2*I) HC[1] (1) QPUbar.Ga[mu].ProjM.QPD Wi[mu, 2]
+  + gw (1/2) HC[1] (1) QPDbar.Ga[mu].ProjM.QPU Wi[mu, 1]
+  + gw ((1/2)*I) HC[1] (1) QPDbar.Ga[mu].ProjM.QPU Wi[mu, 2]
+  + g1 (1/6) HC[1] (1) QPDbar.Ga[mu].ProjM.QPD B[mu]
+  + gw (-1/2) HC[1] (1) QPDbar.Ga[mu].ProjM.QPD Wi[mu, 3]
+  + g1 (-1/6) HC[-1] (-1) (-QPDbar.Ga[mu].ProjP.QPD) B[mu]
+  + gw (1/2) HC[-1] (-1) (-QPDbar.Ga[mu].ProjP.QPD) Wi[mu, 3]
+  + gw (1/2) HC[-1] (1) (-QPUbar.Ga[mu].ProjP.QPD) Wi[mu, 1]
+  + gw (-1/2*I) HC[-1] (1) (-QPUbar.Ga[mu].ProjP.QPD) Wi[mu, 2]
+  + gw (1/2) HC[1] (-1) (-QPDbar.Ga[mu].ProjP.QPU) Wi[mu, 1]
+  + gw ((1/2)*I) HC[1] (-1) (-QPDbar.Ga[mu].ProjP.QPU) Wi[mu, 2]
+  + g1 (-1/6) HC[1] (1) (-QPUbar.Ga[mu].ProjP.QPU) B[mu]
+  + gw (-1/2) HC[1] (1) (-QPUbar.Ga[mu].ProjP.QPU) Wi[mu, 3]
+  + g1 (-1/2) HC[1] (1) LO0bar.Ga[mu].ProjM.LO0 B[mu]
+  + gw (1/2) HC[1] (1) LO0bar.Ga[mu].ProjM.LO0 Wi[mu, 3]
+  + gw (1/2) HC[1] (1) LO0bar.Ga[mu].ProjM.LOM Wi[mu, 1]
+  + gw (-1/2*I) HC[1] (1) LO0bar.Ga[mu].ProjM.LOM Wi[mu, 2]
+  + gw (1/2) HC[1] (1) LOMbar.Ga[mu].ProjM.LO0 Wi[mu, 1]
+  + gw ((1/2)*I) HC[1] (1) LOMbar.Ga[mu].ProjM.LO0 Wi[mu, 2]
+  + g1 (-1/2) HC[1] (1) LOMbar.Ga[mu].ProjM.LOM B[mu]
+  + gw (-1/2) HC[1] (1) LOMbar.Ga[mu].ProjM.LOM Wi[mu, 3]
+  + g1 (1/2) HC[-1] (-1) (-LOMbar.Ga[mu].ProjP.LOM) B[mu]
+  + gw (1/2) HC[-1] (-1) (-LOMbar.Ga[mu].ProjP.LOM) Wi[mu, 3]
+  + gw (1/2) HC[-1] (1) (-LO0bar.Ga[mu].ProjP.LOM) Wi[mu, 1]
+  + gw (-1/2*I) HC[-1] (1) (-LO0bar.Ga[mu].ProjP.LOM) Wi[mu, 2]
+  + gw (1/2) HC[1] (-1) (-LOMbar.Ga[mu].ProjP.LO0) Wi[mu, 1]
+  + gw ((1/2)*I) HC[1] (-1) (-LOMbar.Ga[mu].ProjP.LO0) Wi[mu, 2]
+  + g1 (1/2) HC[1] (1) (-LO0bar.Ga[mu].ProjP.LO0) B[mu]
+  + gw (-1/2) HC[1] (1) (-LO0bar.Ga[mu].ProjP.LO0) Wi[mu, 3]];
+
+feynmangaugerules := If[Not[FeynmanGauge], {G0|GP|GPbar -> 0}, {}];
+
+LPotNew := ( 0
+
+  - lH (((1/2)*(Phibar[1])*(Phi[1])*(S8R[ka2])*(S8R[ka2]) + (1/2)*(Phibar[2])*(Phi[2])*(S8R[ka2])*(S8R[ka2])) )
+
+  - MS2 (((1/2)*(S8R[ka0])*(S8R[ka0])) )
+
+  - lS (((1/4)*(S8R[ka0])*(S8R[ka0])*(S8R[ka2])*(S8R[ka2])) )
+ ) /. feynmangaugerules;
+
+LYukNew0 := ( 0
+
+  - ((S8R[ka1])) GL11 (1) ProjM[sp1, sp2] LO0bar[sp1, ka1].ve[sp2]
+  - ((S8R[ka1])) GL21 (1) ProjM[sp1, sp2] LO0bar[sp1, ka1].vm[sp2]
+  - ((S8R[ka1])) GL31 (1) ProjM[sp1, sp2] LO0bar[sp1, ka1].vt[sp2]
+  - (-(S8R[ka1])) GL11 (-1) ProjM[sp1, sp2] LOMbar[sp1, ka1].e[sp2]
+  - (-(S8R[ka1])) GL21 (-1) ProjM[sp1, sp2] LOMbar[sp1, ka1].mu[sp2]
+  - (-(S8R[ka1])) GL31 (-1) ProjM[sp1, sp2] LOMbar[sp1, ka1].ta[sp2]
+
+  - (1) ML (1) (1) LO0bar.ProjM.LO0
+  - (-1) ML (-1) (1) LOMbar.ProjM.LOM
+
+  - (1) MQ (1) (1) QPUbar.ProjM.QPU
+  - (-1) MQ (1) (-1) QPDbar.ProjM.QPD
+
+  - ((S8R[ka2])) GQ11 (1) ProjM[sp1, sp2] QPUbar[sp1, kc1].QL[sp2, 1, 1, kc0] T[ka2, kc1, kc0]
+  - ((S8R[ka2])) GQ21 (1) ProjM[sp1, sp2] QPUbar[sp1, kc1].QL[sp2, 1, 2, kc0] T[ka2, kc1, kc0]
+  - ((S8R[ka2])) GQ31 (1) ProjM[sp1, sp2] QPUbar[sp1, kc1].QL[sp2, 1, 3, kc0] T[ka2, kc1, kc0]
+  - (-(S8R[ka2])) GQ11 (-1) ProjM[sp1, sp2] QPDbar[sp1, kc1].QL[sp2, 2, 1, kc0] T[ka2, kc1, kc0]
+  - (-(S8R[ka2])) GQ21 (-1) ProjM[sp1, sp2] QPDbar[sp1, kc1].QL[sp2, 2, 2, kc0] T[ka2, kc1, kc0]
+  - (-(S8R[ka2])) GQ31 (-1) ProjM[sp1, sp2] QPDbar[sp1, kc1].QL[sp2, 2, 3, kc0] T[ka2, kc1, kc0]
+ );
+LYukNew := (LYukNew0 + HC[LYukNew0]) /. feynmangaugerules;
+
+LNew := LKinS8 + LKinF + LPotNew + LYukNew;
+LFull := LSM + LNew;

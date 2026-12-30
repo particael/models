@@ -1,0 +1,69 @@
+{
+  "model": "scalar_septuplet_y0",
+  "archived_verdict": "pass",
+  "date": "2026-11-23",
+  "identity": {
+    "tested_particle_table_sha256": "f88fdda78c81f7ff984df0d6b6f583d74fb7aaabb184ceeb471dcc95c845c822",
+    "archived_particle_table_sha256": "f88fdda78c81f7ff984df0d6b6f583d74fb7aaabb184ceeb471dcc95c845c822"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "s7y0_NC_s7a1",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.03739671223802378,
+      "observed": 0.037403,
+      "source": "verdict",
+      "relative_tolerance": 0.002107344330668663,
+      "decision": "pass",
+      "error_pb": 1.3806e-05,
+      "ratio": 1.0001681367585524
+    },
+    {
+      "point": "s7y0_NC_s7a3",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.0041551902486693095,
+      "observed": 0.0041553,
+      "source": "verdict",
+      "relative_tolerance": 0.0021661251895170024,
+      "decision": "pass",
+      "error_pb": 1.6152e-06,
+      "ratio": 1.0000264130699492
+    },
+    {
+      "point": "s7y0_CC_s7a2_s7a3",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.04160457121542109,
+      "observed": 0.041624,
+      "source": "verdict",
+      "relative_tolerance": 0.0022364261003267345,
+      "decision": "pass",
+      "error_pb": 1.7155e-05,
+      "ratio": 1.0004669867760039
+    },
+    {
+      "point": "s7y0_CC_s7a3_s7a",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.08418288582995737,
+      "observed": 0.08416,
+      "source": "verdict",
+      "relative_tolerance": 0.0021801806083650193,
+      "decision": "pass",
+      "error_pb": 3.3108e-05,
+      "ratio": 0.9997281415369438
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "e43ca5fcafdc0ab0b19345def31aab215d311f492591be676ea320f50c840383",
+    "acceptance_clarification_2026-11-24": "c2cf583a3b119d4c679de754bfdc3beb3a6cf18de427f68a4c5e72a839c07a14"
+  },
+  "records_sha256": {
+    "verdict": "aec2751c8b37379e53dbf9ed1f5a5900944c6c8ea42597c226b3100a439c5741",
+    "reference": "5f837f1ef38e48a54912fce9ad9a39980d7e74c8c107353f222013d2d77a0c24"
+  }
+}

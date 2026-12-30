@@ -1,0 +1,17 @@
+{
+  "id": "mw_octet",
+  "model": "Particael_MW_Octet",
+  "version": "1.0",
+  "lagrangian": "LMWOCT",
+  "source_sha256": "d0a5341edc6d511a5b0c548d9416531d3ca94e0e31c493b52306967a76195070",
+  "distributed_sha256": "70b30d72a50511709d6c67454a2f2a7348fdee687b9d7f4d9b516f691a91100c",
+  "distributed_file": "mw_octet.fr.in",
+  "requires_assembly": true,
+  "restrictions": [],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "20d13a0bcf08d189b8ce261f101988748148652ae5e6eee2f86aa3c0369f485e",
+  "archive_sha256": "9809063cd61010002e71c293dd59dd97aaf1d649f02b8ee758e0772e4e3670c6"
+}

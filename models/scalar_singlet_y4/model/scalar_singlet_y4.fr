@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_Singlet_Y4";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.1),(2.3)"}
+};
+
+YMULTS1Y4 = 4;
+
+M$ClassesDescription = {
+  S[414] == { ClassName -> S1Y4, SelfConjugate -> False, Mass -> {MS1Y4C, Internal}, Width -> {WS1Y4, 0.}, QuantumNumbers -> {Q -> 4},
+    PropagatorLabel -> "S1Y4", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905114,
+    ParticleName -> "s1y4++++", AntiParticleName -> "s1y4----", FullName -> "scalar_singlet_y4: Q = 4" }
+};
+
+M$Parameters = {
+  MS1Y4 == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_singlet_y4: mass m (GeV), 2204.03667 Eq.(2.1) mass term" },
+  MS1Y4C == { ParameterType -> Internal, Value -> MS1Y4, Description -> "S1Y4 mass = m" }
+};
+
+DS1Y4[mu_] := del[S1Y4, mu] - I g1 YMULTS1Y4 B[mu] S1Y4;
+
+LS1Y4Kin := Block[{mu}, HC[DS1Y4[mu]] DS1Y4[mu] - MS1Y4^2 HC[S1Y4] S1Y4 ];
+
+LS1Y4 := LSM + LS1Y4Kin;

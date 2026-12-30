@@ -1,0 +1,266 @@
+{
+  "uretec_czz18_slr2": {
+    "candidate": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "a392efa093740948c12603426aafcdb7320f312316986ad990cec2717fa58e90",
+        "couplings.py": "4603dae8f9198e2d8bc9fbd7e8d39d3ed061c05335f46ff34e8d6a5c8e6a6feb",
+        "vertices.py": "2b1a1cdecb8b69550deb4ac1425b81a18f78bc2b137e370132a98a80700d9391",
+        "input": "62b4f54e5a009677f6b1d2ce1d5cbd412c62d179fa50faffdff17e95eff51c50"
+      },
+      "source_orders": {
+        "Atri": 1,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          1
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 3,
+        "passed": true
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": true
+    },
+    "previous": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "08523464d301cd612572054eee2eb26989988b565ae46c4a5c2d240350e2d3c6",
+        "couplings.py": "764a0fe5267b5075d49e27a257f05669f4435cd2a91c246e573d5b4870ada94b",
+        "vertices.py": "02a71a96b1bf06fb925a82dfec9f2b03c7bd30ef781b86d190a5afb4fea9cd3f",
+        "input": "64b1e97b80dd64843b21dbabbf5c1ab9a6bbd69dc516b0bbf7e1d4dcedcbca12"
+      },
+      "source_orders": {
+        "Atri": 2,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 0,
+        "passed": false
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": false
+    }
+  },
+  "uretec_czz18_slr6": {
+    "candidate": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "a785fa9224a761361e4a258c3d57b2ae67209b4fe7561c3e9d5044eb63748590",
+        "couplings.py": "4eebb1a8a00c4617c855ca598cd6570ec28567036ec8617494ce6b55f01f3ccd",
+        "vertices.py": "71a7aedd2912d25867ea7ca41dfb5f34606683b8bfe1e9509e8166dd6e6e5aaa",
+        "input": "82e09fbc448a1dd670847ad7a81460f7c158fdc49e444ef5edb22c6d0050074d"
+      },
+      "source_orders": {
+        "Atri": 1,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          1
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 3,
+        "passed": true
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": true
+    },
+    "previous": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "15c0c5f55e4a0224a5ed3336d62af95e121163bc7f53401dfba246cf9820b9cb",
+        "couplings.py": "1350a41daa4bb8efc96da272c6dfaea751ab80b77000519719c3db686df12649",
+        "vertices.py": "c0e3d6c6b8cbe8bf1fd4f680b276fe0562d5f779c9652511c39e242110aeb480",
+        "input": "29de1ec8195aed325e313e9dcc579f4c47bd57803d18a452dac0d53a7273a7a3"
+      },
+      "source_orders": {
+        "Atri": 2,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 0,
+        "passed": false
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 4,
+        "conjugate_pairs": 3,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": false
+    }
+  },
+  "uretec_czz18_slr7": {
+    "candidate": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "79ff55406159baf85b898f49893b46bd50f99c5bec45dddfeb498512326a555a",
+        "couplings.py": "bbd58c14e10a48cb1b68dddcd9f2cac485836a24c2d937b8483c4dac36b1ed28",
+        "vertices.py": "97b418039d5e3fc71e694b66a7d0a777d5880400621249c79ea7d41151e9e1fc",
+        "input": "75a6d1423e0aa33fc4688e01ed3538c86e1ec0e3799e163677e164cc8daa3111"
+      },
+      "source_orders": {
+        "Atri": 1,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          1
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 6,
+        "passed": true
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": true
+    },
+    "previous": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "756dd4bc9f2fc330851f722128316945abfc17d9818c4d4d53d951bd20024b15",
+        "couplings.py": "e3a654a30ce02b5769308915f34d738d9b79766429ddbee246f13ce9f6d4f4bf",
+        "vertices.py": "01a459f9c2317b79ffa6b9b9689659e2ad53d39cd7f9a5ec73a945d5cfba9855",
+        "input": "5d9bc7f3a36c5fc5de7c963dac35f9f856e6fa6870db6aa7525dfdfe8a4e568e"
+      },
+      "source_orders": {
+        "Atri": 2,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 0,
+        "passed": false
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": false
+    }
+  },
+  "uretec_czz18_slr10": {
+    "candidate": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "33c9ef6f728e6001e3a7317e9025c62a21c41fa4a8988b5a3ef95eb78b734333",
+        "couplings.py": "47014ce14bd73d55a97504823b2df7ec82923d7e952e43a03180d6b06913661e",
+        "vertices.py": "c5e1af38f2d551902eef05f2d6e6a62b69aca02d2c46ada8e3535ec1e8a9a7b5",
+        "input": "92750e856a87fb1dca3e701a1f93d4aeed20755aaef45d6ad3442f4ffef15bc7"
+      },
+      "source_orders": {
+        "Atri": 1,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          1
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 6,
+        "passed": true
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": true
+    },
+    "previous": {
+      "criterion_sha256": "897d5b0107f1d9ebbe6891d9a87ecf43cacddc02ae88960402f3d047a8be521a",
+      "sha256": {
+        "particles.py": "4e49a5b41dc5fb110c42379768a3aa2243eeb87d2ea51143bb4478c44067516c",
+        "couplings.py": "75a471855587bc780c8c8b7c42c11ab133f8f28b6d4720ee1616ffbfe4a155d0",
+        "vertices.py": "090673cd67167bc78a6f47508e22fc823bf7f5d8ff3d65b8ee950a81c14c8f07",
+        "input": "ba62404e8f0988405633bb608905789a4da545bc802ebbbc0e41461aca0c6369"
+      },
+      "source_orders": {
+        "Atri": 2,
+        "l1SL": 2
+      },
+      "exported": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 0,
+        "passed": false
+      },
+      "synthetic_order_two": {
+        "orders": [
+          2
+        ],
+        "charged_vertices": 8,
+        "conjugate_pairs": 6,
+        "retained": 0,
+        "passed": false
+      },
+      "passed": false
+    }
+  }
+}

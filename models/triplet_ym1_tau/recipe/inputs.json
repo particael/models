@@ -1,0 +1,17 @@
+{
+  "id": "triplet_ym1_tau",
+  "model": "VLL_Triplet_Ym1_TauMix",
+  "version": "1.0",
+  "lagrangian": "LTripletTau",
+  "source_sha256": "e0e73aefad64237fb7ae7d4ef07b8f2be6b8e3d8a40bf073229b22ed4f0127ad",
+  "distributed_sha256": "ea7f048c9d17af48e674833134fd5dc8220bdcdb04ce58d05fbe9870b1b40d0b",
+  "distributed_file": "triplet_ym1_tau.fr.in",
+  "requires_assembly": true,
+  "restrictions": [],
+  "pdg_migrated": true,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "1a63c9f6ee9326673b21c0ad865b342b65d50066451c2f718a4c08ffbd4779c7",
+  "archive_sha256": "ca618d7ae50d95deb0de5a2778682888c432962436eeb42e977113fcd2c12d72"
+}

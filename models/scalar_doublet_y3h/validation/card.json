@@ -1,0 +1,79 @@
+{
+  "model": "scalar_doublet_y3h",
+  "mg5": "3.5.17",
+  "stage": "complete",
+  "passed": true,
+  "python_sha256": {
+    "CT_couplings.py": "fdc6af59ffcbf001b0aa832928efa9b3c8d1bf0d5664f4b605d104e7e598e6d8",
+    "__init__.py": "d45e53907ae3f642a7b0a17ebd5351fd6424cb0802e75ba82dd0cafb11981219",
+    "coupling_orders.py": "6de1fbe0be36f2c2e24ccb2137dad1fd0a455136972d0b44ad5c37d107aa450f",
+    "couplings.py": "1b77a3e9d66f38246d8f33611d569c8d3ef7112d4a36cc1e98cb577ec5262544",
+    "decays.py": "77ac4b93d29a731e628525ff88ae54c30ab9bf3c7b1c3bdf635e4bfbdc6527de",
+    "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+    "lorentz.py": "5bce848ab15450049d1f39e2b64179a234a573edd7fc1a15930a9bfeff9600f6",
+    "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+    "parameters.py": "937bf99c6e88c9e86ac8eb20dee3e2868e55aa768dc0376c3227eec595a967bf",
+    "particles.py": "a35d501f1954bb1d6256144bdb74440e58d23357d1eedeb8b986582711652540",
+    "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+    "vertices.py": "952352cfcbcfa7a30eecb3037f87ff015452bbfbf1e32bbc14ffc0028b429dd1"
+  },
+  "particles": [
+    {
+      "pdg": 9905211,
+      "ufo_qnumbers": [
+        6.0,
+        1,
+        1,
+        1
+      ],
+      "reader_mass": 1000.0,
+      "reader_width": 0.0,
+      "card_qnumbers": [
+        6.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "card_mass": 1000.0,
+      "card_width": 0.0,
+      "checks": {
+        "keys": true,
+        "charge": true,
+        "spin": true,
+        "color": true,
+        "antiparticle": true,
+        "mass": true,
+        "width": true
+      }
+    },
+    {
+      "pdg": 9905221,
+      "ufo_qnumbers": [
+        3.0,
+        1,
+        1,
+        1
+      ],
+      "reader_mass": 1000.0,
+      "reader_width": 0.0,
+      "card_qnumbers": [
+        3.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "card_mass": 1000.0,
+      "card_width": 0.0,
+      "checks": {
+        "keys": true,
+        "charge": true,
+        "spin": true,
+        "color": true,
+        "antiparticle": true,
+        "mass": true,
+        "width": true
+      }
+    }
+  ],
+  "card_sha256": "aa1b27871dafc04565531994c0067e0e05bd94a0edb3d58e5e6173e7388ded07"
+}

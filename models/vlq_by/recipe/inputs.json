@@ -1,0 +1,17 @@
+{
+  "id": "vlq_by",
+  "model": "Particael_VLQ_BY",
+  "version": "1.0",
+  "lagrangian": "LVLQBY",
+  "source_sha256": "27f0ed2b647fda00c7184a2e89e908e2d204a6631ba188d043114d9bcd847526",
+  "distributed_sha256": "2193a2f5f6572dbc9240fb7dbc5b519a17c0c8858127ebade3ad566e39ec4c0f",
+  "distributed_file": "vlq_by.fr.in",
+  "requires_assembly": true,
+  "restrictions": [],
+  "pdg_migrated": true,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "5fe3b40bdb0fe9e8ffd6e8cd9acaf782b38b9a89d9efce41375dc41daa830543",
+  "archive_sha256": "bc7b59802f22f18f66186123c69eb0fbf86d2f11c9338e275a9080fa9e63ab6e"
+}

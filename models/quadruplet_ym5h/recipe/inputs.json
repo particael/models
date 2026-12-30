@@ -1,0 +1,20 @@
+{
+  "id": "quadruplet_ym5h",
+  "model": "Particael_VLL_Quadruplet_Dirac_Ym5h",
+  "version": "1.0",
+  "lagrangian": "LQ4C",
+  "source_sha256": "d9a8fe51b50ebbc56fa40a83677961f389b00cc186f512e206497dab1f421a98",
+  "distributed_sha256": "d3c5bf8db9110b160db0faa2bc6017642852c97e4cfb4dc9f2a787275f79c822",
+  "distributed_file": "quadruplet_ym5h.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "9e60936d4462f0e093961a93b9fdb6a16a93e5904274310914eaeedd3de56c85",
+  "archive_sha256": "63d841de571f72788f4005a8a15c80db889d9683d798c16c9cf4f8550aab2662"
+}

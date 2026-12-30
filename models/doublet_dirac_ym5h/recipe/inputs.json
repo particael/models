@@ -1,0 +1,20 @@
+{
+  "id": "doublet_dirac_ym5h",
+  "model": "Particael_VLL_Doublet_Dirac_Ym5h",
+  "version": "1.0",
+  "lagrangian": "LD2E",
+  "source_sha256": "63c55e4703fd3561e173c8cf2781d3c916e9ddfae557115ff5497d9e25213b83",
+  "distributed_sha256": "742a79fc563fe146031fa6ccee55f53c000b9a5237297c7713bc4eec42e4da7b",
+  "distributed_file": "doublet_dirac_ym5h.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "ded10a6fd710381bd5ab3fbbfa6216ba3c13172765780611cdd43d8b324c0983",
+  "archive_sha256": "c8fcb2ff54e8a7dd2365c43f28a52e79fd937756f9fc4362a86468ac731f7edc"
+}

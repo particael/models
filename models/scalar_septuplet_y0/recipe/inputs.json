@@ -1,0 +1,20 @@
+{
+  "id": "scalar_septuplet_y0",
+  "model": "Particael_Scalar_7plet_Y0_Real",
+  "version": "1.0",
+  "lagrangian": "LS7A",
+  "source_sha256": "27e0e811fdf5922e836b0be31282ad0154d265ef7b4e157e27d9e7e5d3bb5edd",
+  "distributed_sha256": "defee518ca51215d5c373487344d089b695889a21efda29c59782696924b85de",
+  "distributed_file": "scalar_septuplet_y0.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "db6f40d6976b1655a5b87718568c25fa07f6719a94d73e0cbeb8ce2e06edd1a7",
+  "archive_sha256": "80971a6a88e910572ee8bc22a766717e24f97b4b2b1398452397fd1651d3a85f"
+}

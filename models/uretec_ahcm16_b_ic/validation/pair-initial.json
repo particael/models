@@ -1,0 +1,34 @@
+{
+  "model": "uretec_ahcm16_b_ic",
+  "version": "pair-1",
+  "process": "a a > qpu qpu~",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 1200.0,
+    "twice_spin": 1,
+    "charge": 0.6666666666666666,
+    "colour_dimension": 3,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 2,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 3000.0,
+      "expected_pb": 0.01980545649848231,
+      "observed_pb": 0.01980545542011687,
+      "relative_error": 5.444789619168944e-08,
+      "passed": true
+    },
+    {
+      "energy_GeV": 4000.000000000001,
+      "expected_pb": 0.01947415352530968,
+      "observed_pb": 0.019474152601298943,
+      "relative_error": 4.744805648382311e-08,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

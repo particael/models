@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_Singlet_Y6";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.1),(2.3)"}
+};
+
+YMULTS1Y6 = 6;
+
+M$ClassesDescription = {
+  S[416] == { ClassName -> S1Y6, SelfConjugate -> False, Mass -> {MS1Y6C, Internal}, Width -> {WS1Y6, 0.}, QuantumNumbers -> {Q -> 6},
+    PropagatorLabel -> "S1Y6", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905116,
+    ParticleName -> "s1y6++++++", AntiParticleName -> "s1y6------", FullName -> "scalar_singlet_y6: Q = 6" }
+};
+
+M$Parameters = {
+  MS1Y6 == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_singlet_y6: mass m (GeV), 2204.03667 Eq.(2.1) mass term" },
+  MS1Y6C == { ParameterType -> Internal, Value -> MS1Y6, Description -> "S1Y6 mass = m" }
+};
+
+DS1Y6[mu_] := del[S1Y6, mu] - I g1 YMULTS1Y6 B[mu] S1Y6;
+
+LS1Y6Kin := Block[{mu}, HC[DS1Y6[mu]] DS1Y6[mu] - MS1Y6^2 HC[S1Y6] S1Y6 ];
+
+LS1Y6 := LSM + LS1Y6Kin;

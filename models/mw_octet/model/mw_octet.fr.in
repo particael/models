@@ -1,0 +1,71 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_MW_Octet"@@SM_1@@"Particael"},
+  Version    -> "1.0",
+  Date       -> "25.11.2026",
+  References -> {"A. V. Manohar, M. B. Wise, arXiv:hep-ph/0606172 Eqs.(4)-(6),(12)-(15),(38)-(40)"}
+};
+
+M$ClassesDescription = {
+
+  @@SM_2@@ 0}, {MC, 0@@SM_3@@ 0}, {MS, 0@@SM_4@@ {0, 0, 0@@SM_5@@ @@SM_6@@@@SM_7@@@@SM_8@@ @@SM_9@@
+  @@SM_10@@910] == { ClassName -> S8P@@SM_11@@ Mass -> {MS8P@@SM_12@@WS8P, 0.6257767030020984@@SM_13@@ PropagatorLabel -> "s8p", PropagatorType -> ScalarDash@@SM_14@@ 9908001, ParticleName -> "s8p", AntiParticleName -> "s8m",
+    FullName -> "charged colour-octet scalar S+" },
+  S[911] == { ClassName -> S8R@@SM_15@@ {MS8R@@SM_16@@WS8R, 0.5334177001663837@@SM_17@@ 0}, PropagatorLabel -> "s8r", PropagatorType -> ScalarDash@@SM_18@@ 9908002, ParticleName -> "s8r", FullName -> "neutral colour-octet scalar S_R" },
+  S[912] == { ClassName -> S8I@@SM_19@@ {MS8I@@SM_20@@WS8I, 0.6113866794298026@@SM_21@@ 0}, PropagatorLabel -> "s8i", PropagatorType -> ScalarDash@@SM_22@@ 9908003, ParticleName -> "s8i", FullName -> "neutral colour-octet scalar S_I" },
+
+  S[913] == {
+    ClassName      -> S8D@@SM_23@@Gluon@@SM_24@@ S8D[1,aa_] :> S8P[aa], S8D[2,aa_] :> (S8R[aa] + I S8I[aa]@@SM_25@@
+
+M$Parameters = {
+  MS8 @@SM_26@@ ComplexParameter -> False, BlockName -> MWOCT@@SM_27@@ 750.,
+    Description -> "m_S, octet mass parameter of [MW] Eq.(6),(13)" },
+  lam1 @@SM_28@@ ComplexParameter -> False, BlockName -> MWOCT@@SM_29@@ 4.@@SM_30@@ "lambda1 of [MW] Eq.(6)" },
+  lam2 @@SM_31@@ ComplexParameter -> False, BlockName -> MWOCT@@SM_32@@ 1.@@SM_33@@ "lambda2 of [MW] Eq.(6)" },
+  lam3 @@SM_34@@ ComplexParameter -> False, BlockName -> MWOCT@@SM_35@@@@SM_36@@ "lambda3 of [MW] Eq.(6) (real)" },
+  etaUr @@SM_37@@ ComplexParameter -> False, BlockName -> MWOCT@@SM_38@@ 0.3,
+    Description -> "Re eta_U of [MW] Eq.(4)" },
+  etaUi @@SM_39@@ ComplexParameter -> False, BlockName -> MWOCT@@SM_40@@ 0.,
+    Description -> "Im eta_U of [MW] Eq.(4)" },
+  etaDr @@SM_41@@ ComplexParameter -> False, BlockName -> MWOCT, OrderBlock -> 7, Value -> 0.,
+    Description -> "Re eta_D of [MW] Eq.(4)" },
+  etaDi @@SM_42@@ ComplexParameter -> False, BlockName -> MWOCT, OrderBlock -> 8, Value -> 0.,
+    Description -> "Im eta_D of [MW] Eq.(4)" },
+  etaU @@SM_43@@ ComplexParameter -> True, Value -> etaUr + I etaUi,
+    Description -> "eta_U" },
+  etaD @@SM_44@@ ComplexParameter -> True, Value -> etaDr + I etaDi,
+    Description -> "eta_D" },
+  MS8P @@SM_45@@ ComplexParameter -> False, Value -> Sqrt[MS8^2 + lam1 vev^2/4],
+    Description -> "S+ mass, [MW] Eq.(13)" },
+  MS8R @@SM_46@@ ComplexParameter -> False, Value -> Sqrt[MS8^2 + (lam1 + lam2 + 2 lam3) vev^2/4],
+    Description -> "S_R mass, [MW] Eq.(13)" },
+  MS8I @@SM_47@@ ComplexParameter -> False, Value -> Sqrt[MS8^2 + (lam1 + lam2 - 2 lam3) vev^2/4],
+    Description -> "S_I mass, [MW] Eq.(13)" },
+  yuq @@SM_48@@ ComplexParameter @@SM_49@@Generation]}, AllowSummation -> True@@SM_50@@ Value -> {yuq[1] -> 0, yuq[2] -> 0, yuq[@@SM_51@@ MT/vev},
+    Description -> "up Yukawas g^U (u, c massless)" },
+  ydq @@SM_52@@ ComplexParameter @@SM_53@@Generation]}, AllowSummation -> True@@SM_54@@ Value -> {ydq[1] -> 0, ydq[2] -> 0, ydq[@@SM_55@@ MB/vev},
+    Description -> "down Yukawas g^D (d, s massless)" }
+};
+
+LQKin @@SM_56@@ @@SM_57@@ @@SM_58@@];
+
+LQYuk @@SM_59@@ ff@@SM_60@@ ydq[ff] QLbar[sp,ii,ff@@SM_61@@ff@@SM_62@@ yuq[ff] QLbar[sp,ii,ff@@SM_63@@ff@@SM_64@@
+  (yuk + HC[yuk]) /. feynmangaugerules];
+
+LS8Kin := Block[{mu@@SM_65@@ DC[S8Dbar[ii,aa], mu] DC[S8D[ii,aa], mu]@@SM_66@@];
+
+LS8Pot := Block[{ii, jj, kk, aa, pot@@SM_67@@
+  pot = ExpandIndices[
+       MS8^2 S8Dbar[ii,aa] S8D[ii,aa]
+     + lam1/2 Phibar[kk] Phi[kk] S8Dbar[ii,aa] S8D[ii,aa]
+     + lam2/2 Phibar[ii] Phi[jj] S8Dbar[jj,aa] S8D[ii,aa]
+     + lam3/2 ( Phibar[ii] Phibar[jj] S8D[ii,aa] S8D[jj,aa] + Phi[ii] Phi[jj] S8Dbar[ii,aa] S8Dbar[jj,aa] ), FlavorExpand -> SU2D];
+  (- pot) /. feynmangaugerules];
+
+LS8Yuk @@SM_68@@ ff, c1, c2, aa@@SM_69@@ etaU yuq[ff] uRbar[sp,ff,c1].QL[sp,ii,ff,c2] T[aa,c1,c2] S8D[jj,aa] Eps[ii,jj]
+     - etaD ydq[ff] dRbar[sp,ff,c1].QL[sp,ii,ff,c2] T[aa,c1,c2] S8Dbar[ii,aa@@SM_70@@
+  (yuk + HC[yuk]) /. feynmangaugerules];
+
+LNuR @@SM_71@@ I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LMWOCT := LSM + LQKin + LQYuk + LS8Kin + LS8Pot + LS8Yuk + LNuR;

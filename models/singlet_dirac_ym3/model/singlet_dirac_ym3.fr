@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Singlet_Dirac_Ym3";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.2)-(2.3)", "Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+YMULTS1D = -3;
+
+M$ClassesDescription = {
+  F[303] == { ClassName -> S1D, SelfConjugate -> False, Mass -> {MS1D1, Internal}, Width -> {WS1D1, 0.}, QuantumNumbers -> {Q -> -3},
+    PropagatorLabel -> "S1D", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904113,
+    ParticleName -> "s1d---", AntiParticleName -> "s1d+++", FullName -> "singlet_dirac_ym3: T3 = 0, Q = -3" }
+};
+
+M$Parameters = {
+  MS1D == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "singlet_dirac_ym3: tree-level mass M (GeV), 2204.03667 Eq.(2.2) mass term" },
+  MS1D1 == { ParameterType -> Internal, Value -> MS1D, Description -> "S1D mass = M" }
+};
+
+LS1DKin := Block[{mu}, I S1Dbar.Ga[mu].del[S1D, mu] - MS1D S1Dbar.S1D ];
+
+LS1DGauge := Block[{mu}, g1 YMULTS1D S1Dbar.Ga[mu].S1D B[mu] ];
+
+LS1D := LSM + LS1DKin + LS1DGauge;

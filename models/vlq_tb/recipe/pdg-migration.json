@@ -1,0 +1,107 @@
+{
+  "diagrams": {
+    "diagrams_per_version": 21,
+    "direct_check_for_this_model": false,
+    "processes_per_version": 9,
+    "representative": "vlq_tby",
+    "scope": "Historical process and diagram counts only."
+  },
+  "model": "vlq_tb",
+  "numerical_validation": {
+    "rerun_after_renumbering": false,
+    "reuse": "Translate PDG identifiers in particle selections, mass and decay cards, and event analysis before comparison. Keep the original measurements and their verdict tied to the original particle table.",
+    "scope": "Earlier benchmark campaign only. See validation/pair.json and validation/tree.json for separate checks of the renumbered model."
+  },
+  "old_to_new_pdg": {
+    "9907001": 9907201,
+    "9907003": 9907203
+  },
+  "original_verdict": {
+    "matches_original_raw_table": true,
+    "particles_sha256": "3c7865cc15290486aa7d9040ce4544a67e216e63e03e0747cacaa80ffb670026"
+  },
+  "python3": {
+    "archived_comparison_passed": true,
+    "archived_comparison_sha256": "32fc787ea25e3426b9019114ff36b69831b2fc6e299679141b04231e5323e400",
+    "archived_mapped_integer_count": 5,
+    "current_sha256": {
+      "CT_couplings.py": "6c8cb2c7087d56b76e6f655761dfe46c58e989f27341f299fe5b9bac08db4eea",
+      "__init__.py": "d84d8c9a2d6c0e427d9f13d899ecf0713c6b69afadc7d3f0176eed948df8415a",
+      "coupling_orders.py": "eb42ab90695c12bb8d4c16ae8f1795327f63fd468116fa81c03ece90c717d20a",
+      "couplings.py": "d8a8d8b6edb159ae2a6fc67782f8730bdbabea16fc374912ec1bfa9bd17840f5",
+      "decays.py": "81d3c10640a964a5e4fd1f9ee258bb4e7d9ada6804182ce82c9e76a128ace2f2",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "c8a3fc9f9c271d6bd627ec1019ebb4bc8137608b6e39aff3e65a35e9c2f9a8bb",
+      "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+      "parameters.py": "c91f01b2893b0cafc60b9b63e21d67ba3d2c79dc17ea260ba9831be48d4b37ee",
+      "particles.py": "6014343177940d8f80887770621f8b8b7ed7bb5bc906b90a6d4a47c10dfd594c",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "beea1ea8b82fd199e2c19f95d4e7e22b8017d54c8c66274b3b4dc4ac3ba5dcec",
+      "write_param_card.py": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+    },
+    "limitation": "The location recorded for the earlier Python 3 copy now holds the renumbered version. The historical comparison is retained separately from the direct raw file comparison.",
+    "local_archive_matches_renumbered_files": true,
+    "original_python3_files_rechecked": false
+  },
+  "raw_ufo": {
+    "comparison": "Equal byte for byte after substituting the listed PDG integers and removing only the generated date comment.",
+    "files_with_changed_generation_date": [
+      "CT_couplings.py",
+      "coupling_orders.py",
+      "couplings.py",
+      "decays.py",
+      "lorentz.py",
+      "parameters.py",
+      "particles.py",
+      "vertices.py"
+    ],
+    "mapped_integer_counts": {
+      "parameters.py": 3,
+      "particles.py": 2
+    },
+    "original_sha256": {
+      "CT_couplings.py": "2df010ec65df56ac7e704ecc8370fed0cd8afd83ea5bb8b6df65e403eaced13a",
+      "__init__.py": "d84d8c9a2d6c0e427d9f13d899ecf0713c6b69afadc7d3f0176eed948df8415a",
+      "coupling_orders.py": "715a0beb82430a93ab74e82f6c23a6d055495d0ee6c367d6af211726334fef15",
+      "couplings.py": "cdbecfd9e6b4ea146ab7f306f440fe9a3acf62b2bd52dbf70615f5c5d657becf",
+      "decays.py": "caaec35e088fb8c253714aa7b7a08fc0c9be5cc78f3b735115af0fb031d50d69",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "f12e0485ee97955228c01e506537e48a4fb535b6e7baf7caab8768ed7471e2c2",
+      "object_library.py": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+      "parameters.py": "1567f7fcfb60803fad94a260b888f2ec260a77039503809d7fe77981063d3e17",
+      "particles.py": "3c7865cc15290486aa7d9040ce4544a67e216e63e03e0747cacaa80ffb670026",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "515dd36d71006f17e238efc7d08317d03317f26f161dee7278664e8d989acc50",
+      "write_param_card.py": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10"
+    },
+    "renumbered_sha256": {
+      "CT_couplings.py": "6c8cb2c7087d56b76e6f655761dfe46c58e989f27341f299fe5b9bac08db4eea",
+      "__init__.py": "d84d8c9a2d6c0e427d9f13d899ecf0713c6b69afadc7d3f0176eed948df8415a",
+      "coupling_orders.py": "eb42ab90695c12bb8d4c16ae8f1795327f63fd468116fa81c03ece90c717d20a",
+      "couplings.py": "d8a8d8b6edb159ae2a6fc67782f8730bdbabea16fc374912ec1bfa9bd17840f5",
+      "decays.py": "81d3c10640a964a5e4fd1f9ee258bb4e7d9ada6804182ce82c9e76a128ace2f2",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "c8a3fc9f9c271d6bd627ec1019ebb4bc8137608b6e39aff3e65a35e9c2f9a8bb",
+      "object_library.py": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+      "parameters.py": "c91f01b2893b0cafc60b9b63e21d67ba3d2c79dc17ea260ba9831be48d4b37ee",
+      "particles.py": "6014343177940d8f80887770621f8b8b7ed7bb5bc906b90a6d4a47c10dfd594c",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "beea1ea8b82fd199e2c19f95d4e7e22b8017d54c8c66274b3b4dc4ac3ba5dcec",
+      "write_param_card.py": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10"
+    }
+  },
+  "source": {
+    "changed_integer_tokens": 4,
+    "current_cleaned_input_sha256": "1c731fd95527f28851a0ea7dce4b867064b11a8fa89115bf52afead509452d96",
+    "feynrules": "2.3.49",
+    "lagrangians": [
+      "LVLQTB"
+    ],
+    "only_mapped_codes_changed": true,
+    "only_mapped_codes_changed_after_cleanup": true,
+    "original_sha256": "f7bec88db58011f0674d19abeaf65a3a5787751acb33ea0bc53e4cc9ff9ebdbf",
+    "other_input_checksums_unchanged": true,
+    "previous_cleaned_input_sha256": "2800ed92c6d0187013edb75211dfc0e2f0000ef87d401562f5584af1a21f7de1",
+    "renumbered_sha256": "1be877bea4a0dd16e5ad04c3336ca69b6f1403315e8b0e17e7607ad8871f5594"
+  }
+}

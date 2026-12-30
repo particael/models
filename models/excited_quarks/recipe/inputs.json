@@ -1,0 +1,17 @@
+{
+  "id": "excited_quarks",
+  "model": "Excited_Quark_Doublet",
+  "version": "1.0",
+  "lagrangian": "LExcited",
+  "source_sha256": "0628314b058a50c8eaa333290162d35e190c1758e660bf0d3a35bd18b915f36c",
+  "distributed_sha256": "1819700ff0fedebb5beeba36264bee5059787faae7aa49bf08cd516b52e1a75d",
+  "distributed_file": "qs_excited_v2.fr",
+  "requires_assembly": false,
+  "restrictions": [],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "309eded7ddca69bd34556489e236094bfbb506036c7b4b4f4dc54ccbaa34d18e",
+  "archive_sha256": "1efb8ca83bd2fa466eed6d16088e029c70d7d28b5cb7010a1d112380db712508"
+}

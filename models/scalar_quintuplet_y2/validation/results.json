@@ -1,0 +1,57 @@
+{
+  "model": "scalar_quintuplet_y2",
+  "archived_verdict": "pass",
+  "date": "2026-11-23",
+  "identity": {
+    "tested_particle_table_sha256": "81ac57516c0caf62101ef9b8213b0eed1377389d0abda7cf30e799d79346194f",
+    "archived_particle_table_sha256": "81ac57516c0caf62101ef9b8213b0eed1377389d0abda7cf30e799d79346194f"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "s5y2_NC_s5a1",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.022778734789125978,
+      "observed": 0.022782,
+      "source": "verdict",
+      "relative_tolerance": 0.002328548854358704,
+      "decision": "pass",
+      "error_pb": 1.0089e-05,
+      "ratio": 1.000143344698652
+    },
+    {
+      "point": "s5y2_NC_s5a5",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.016245432044409477,
+      "observed": 0.01625,
+      "source": "verdict",
+      "relative_tolerance": 0.002307796923076923,
+      "decision": "pass",
+      "error_pb": 7.0839e-06,
+      "ratio": 1.0002811840016341
+    },
+    {
+      "point": "s5y2_CC_s5a3_s5a4",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.024962742729252654,
+      "observed": 0.024952,
+      "source": "verdict",
+      "relative_tolerance": 0.0020533063481885223,
+      "decision": "pass",
+      "error_pb": 8.7607e-06,
+      "ratio": 0.9995696494824639
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "e43ca5fcafdc0ab0b19345def31aab215d311f492591be676ea320f50c840383",
+    "acceptance_clarification_2026-11-24": "c2cf583a3b119d4c679de754bfdc3beb3a6cf18de427f68a4c5e72a839c07a14"
+  },
+  "records_sha256": {
+    "verdict": "df2285a196613eddc452bc50ff78e123f9bea42f138b3c379c3c2274ebedb4b4",
+    "reference": "5f837f1ef38e48a54912fce9ad9a39980d7e74c8c107353f222013d2d77a0c24"
+  }
+}

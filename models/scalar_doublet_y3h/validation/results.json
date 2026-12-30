@@ -1,0 +1,70 @@
+{
+  "model": "scalar_doublet_y3h",
+  "archived_verdict": "pass",
+  "date": "2026-11-23",
+  "identity": {
+    "tested_particle_table_sha256": "a35d501f1954bb1d6256144bdb74440e58d23357d1eedeb8b986582711652540",
+    "archived_particle_table_sha256": "a35d501f1954bb1d6256144bdb74440e58d23357d1eedeb8b986582711652540"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "NC@400",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.003277663556910402,
+      "observed": 0.0032771,
+      "source": "verdict",
+      "relative_tolerance": 0.002174239418998505,
+      "decision": "pass",
+      "error_pb": 1.2827e-06,
+      "ratio": 0.9998280613917149
+    },
+    {
+      "point": "NC@300",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.007769276579343175,
+      "observed": 0.0077659,
+      "source": "verdict",
+      "relative_tolerance": 0.0020621048429673317,
+      "decision": "pass",
+      "error_pb": 2.7494e-06,
+      "ratio": 0.9995653933402046
+    },
+    {
+      "point": "CC@400",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.004160457121542113,
+      "observed": 0.0041597,
+      "source": "verdict",
+      "relative_tolerance": 0.0021820563982979544,
+      "decision": "pass",
+      "error_pb": 1.639e-06,
+      "ratio": 0.9998180196262104
+    },
+    {
+      "point": "scalar_doublet_y3h__NC_Phi+",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.002052669292276058,
+      "observed": 0.0020524,
+      "source": "electroweak_verdict",
+      "relative_tolerance": 0.002157186708244007,
+      "decision": "pass",
+      "error_pb": 7.9167e-07,
+      "ratio": 0.9998688087374467
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "a738f24b68c5eb41115aa35fd22ece49ef1d97139fcf5dadf660491f489602c5",
+    "acceptance_amendment_1_ZW": "28f8b56b3c92f40dba406373496a6d491cb47f53d428d2e00634192a363c5a1e"
+  },
+  "records_sha256": {
+    "verdict": "58987c844a6a742cba82d6a288bbe36a61934ef7c783c9af5d6b37e6d3bbce9b",
+    "reference": "966331a74dc472e507564043582aa5d120fcff3869ca6cd1e9282d5b23e40443",
+    "electroweak_verdict": "e76b4da6a43bc4ec415986fbb7f844aac355cc99adc17398cc514e7894b663ad"
+  }
+}

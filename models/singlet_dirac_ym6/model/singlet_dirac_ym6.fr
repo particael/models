@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Singlet_Dirac_Ym6";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.2)-(2.3)", "Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+YMULTS1G = -6;
+
+M$ClassesDescription = {
+  F[306] == { ClassName -> S1G, SelfConjugate -> False, Mass -> {MS1G1, Internal}, Width -> {WS1G1, 0.}, QuantumNumbers -> {Q -> -6},
+    PropagatorLabel -> "S1G", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904116,
+    ParticleName -> "s1g------", AntiParticleName -> "s1g++++++", FullName -> "singlet_dirac_ym6: T3 = 0, Q = -6" }
+};
+
+M$Parameters = {
+  MS1G == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "singlet_dirac_ym6: tree-level mass M (GeV), 2204.03667 Eq.(2.2) mass term" },
+  MS1G1 == { ParameterType -> Internal, Value -> MS1G, Description -> "S1G mass = M" }
+};
+
+LS1GKin := Block[{mu}, I S1Gbar.Ga[mu].del[S1G, mu] - MS1G S1Gbar.S1G ];
+
+LS1GGauge := Block[{mu}, g1 YMULTS1G S1Gbar.Ga[mu].S1G B[mu] ];
+
+LS1G := LSM + LS1GKin + LS1GGauge;

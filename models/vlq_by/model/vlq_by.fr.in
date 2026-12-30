@@ -1,0 +1,81 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLQ_BY"@@SM_1@@"Particael"},
+  Version    -> "1.0",
+  Date       -> "25.11.2026",
+  References -> {"J. A. Aguilar-Saavedra, R. Benbrik, S. Heinemeyer, M. Perez-Victoria, arXiv:1306.0572 Eqs.(1),(3)-(7), Table 1, App. A, B"}
+};
+
+IndexRange[Index[DGen]] = Range[4];  IndexStyle[DGen, f];
+
+M$ClassesDescription = {
+
+  @@SM_2@@ 0}, {MC, 0@@SM_3@@, VLB@@SM_4@@DGen@@SM_5@@ DGen@@SM_6@@ 0}, {MS, 0@@SM_7@@, {MVB, 1000.@@SM_8@@ 0, {WVB, 4.585122899491268@@SM_9@@ @@SM_10@@, "B"@@SM_11@@, 9907101@@SM_12@@, "vlb" @@SM_13@@, "vlb~"@@SM_14@@, "vector-like B (charge -1/3)"}
+  },
+
+  F[100] == {
+    ClassName        -> VLY,
+    Indices          -> {Index[Colour]}@@SM_15@@MVY@@SM_16@@WVY, 4.6229668575819804@@SM_17@@ -4/3},
+    PropagatorLabel  -> "Y"@@SM_18@@ 9907002,
+    ParticleName     -> "vly",
+    AntiParticleName -> "vly~",
+    FullName         -> "vector-like Y (charge -4/3)"
+  @@SM_19@@ ProjM[sp1,sp2] UDL3[ff,ff2@@SM_20@@,ff2@@SM_21@@ UDR3[ff,ff2@@SM_22@@101] == {
+    ClassName      -> QBY@@SM_23@@@@SM_24@@ -5@@SM_25@@
+      QBY[sp1_,1@@SM_26@@ (ProjM[sp1,sp2] UDL4[ff2] + ProjP[sp1,sp2] UDR4[ff2]) @@SM_27@@,
+      QBY[sp1_,2,cc_] :> VLY[sp1,cc] }
+  }
+};
+
+M$Parameters = {
+  sRd @@SM_28@@ ComplexParameter -> False, BlockName -> VLQBY@@SM_29@@12,
+    Description   -> "sin thetaR^d, dominant b-B mixing of the (B Y) doublet ([AS] Eq.(3),(7))" },
+  cRd @@SM_30@@ ComplexParameter -> False@@SM_31@@ sRd^2],
+    Description -> "cos thetaR^d" },
+  tLd @@SM_32@@ ComplexParameter -> False, Value -> MB sRd/(MVB cRd),
+    Description -> "tan thetaL^d = (m_b/m_B) tan thetaR^d ([AS] Eq.(7), doublets)" },
+  cLd @@SM_33@@ ComplexParameter -> False, Value -> 1/Sqrt[1 + tLd^2],
+    Description -> "cos thetaL^d" },
+  sLd @@SM_34@@ ComplexParameter -> False, Value -> tLd cLd,
+    Description -> "sin thetaL^d" },
+  MVY @@SM_35@@ ComplexParameter -> False, Value -> Sqrt[MVB^2 cRd^2 + MB^2 sRd^2],
+    Description -> "Y mass = bare mass M0 ([AS] Table 1, (B Y))" },
+  m33d @@SM_36@@ ComplexParameter -> False, Value -> cLd cRd MB + sLd sRd MVB,
+    Description -> "gauge-basis entry y33 v/Sqrt2 ([AS] Eq.(4),(5))" },
+  m43d @@SM_37@@ ComplexParameter -> False, Value -> -sLd cRd MB + cLd sRd MVB,
+    Description -> "gauge-basis entry y43 v/Sqrt2 ([AS] Eq.(4),(5))" },
+  y43d @@SM_38@@ ComplexParameter -> False, Value -> Sqrt[2] m43d/vev@@SM_39@@ Description -> "mixing Yukawa y43 ([AS] Eq.(4))" },
+  yuq @@SM_40@@ ComplexParameter @@SM_41@@Generation]}, AllowSummation -> True@@SM_42@@ Value -> {yuq[1] -> 0, yuq[2] -> 0, yuq[@@SM_43@@ MT/vev},
+    Description -> "gauge-basis up Yukawas (u, c massless; top as SM.fr)" },
+  ydq @@SM_44@@ ComplexParameter @@SM_45@@Generation]}, AllowSummation -> True@@SM_46@@ Value -> {ydq[1] -> 0, ydq[2] -> 0, ydq[@@SM_47@@ m33d/vev},
+    Description -> "gauge-basis down Yukawas (d, s massless; y33 from [AS] Eq.(4),(5))" },
+  UDL3 @@SM_48@@ ComplexParameter @@SM_49@@Generation], Index[DGen]},
+    Value -> {UDL3[1,1] -> 1, UDL3[1,2] -> 0, UDL3@@SM_50@@ UDL3[1,4] -> 0,
+              UDL3[2,1] -> 0, UDL3[2,2] -> 1, UDL3@@SM_51@@ UDL3[2,4] -> 0,
+              UDL3@@SM_52@@ UDL3@@SM_53@@ UDL3[3,3] -> cLd, UDL3[3,4] -> sLd},
+    Description -> "left mixing: gauge d_L, s_L, b0_L rows ([AS] Eq.(3) inverted, phi = 0)" },
+  UDL4 @@SM_54@@ ComplexParameter @@SM_55@@DGen]},
+    Value -> {UDL4[1] -> 0, UDL4[2] -> 0, UDL4[3] -> -sLd, UDL4[4] -> cLd},
+    Description -> "left mixing: gauge B0_L row" },
+  UDR3 @@SM_56@@ ComplexParameter @@SM_57@@Generation], Index[DGen]},
+    Value -> {UDR3[1,1] -> 1, UDR3[1,2] -> 0, UDR3@@SM_58@@ UDR3[1,4] -> 0,
+              UDR3[2,1] -> 0, UDR3[2,2] -> 1, UDR3@@SM_59@@ UDR3[2,4] -> 0,
+              UDR3@@SM_60@@ UDR3@@SM_61@@ UDR3[3,3] -> cRd, UDR3[3,4] -> sRd},
+    Description -> "right mixing: gauge d_R, s_R, b0_R rows" },
+  UDR4 @@SM_62@@ ComplexParameter @@SM_63@@DGen]},
+    Value -> {UDR4[1] -> 0, UDR4[2] -> 0, UDR4[3] -> -sRd, UDR4[4] -> cRd},
+    Description -> "right mixing: gauge B0_R row" }
+};
+
+LQKin @@SM_64@@ @@SM_65@@ QBYbar@@SM_66@@QBY@@SM_67@@];
+
+LBYMass @@SM_68@@ cc},
+  ExpandIndices[ -MVY QBYbar[sp,ii,cc].QBY[sp,ii,cc], FlavorExpand -> SU2D]];
+
+LQYuk @@SM_69@@ ff@@SM_70@@ ydq[ff] QLbar[sp,ii,ff@@SM_71@@ff@@SM_72@@ yuq[ff] QLbar[sp,ii,ff@@SM_73@@ff@@SM_74@@
+     - y43d QBYbar[sp,ii@@SM_75@@3@@SM_76@@
+  (yuk + HC[yuk]) /. feynmangaugerules];
+
+LNuR @@SM_77@@ I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LVLQBY := LSM + LQKin + LBYMass + LQYuk + LNuR;

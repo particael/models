@@ -1,0 +1,20 @@
+{
+  "id": "quintuplet_dirac_ym2",
+  "model": "Particael_VLL_Quintuplet_Dirac_Ym2",
+  "version": "1.0",
+  "lagrangian": "LQ5C",
+  "source_sha256": "d778d29157f04541208d77b82fecad9fb242c744e14125e0247d941192ce4239",
+  "distributed_sha256": "13e5f6c383d8d36df7295e0b53b4e8664bc282029c2f28babc5a375b6af39cb6",
+  "distributed_file": "quintuplet_dirac_ym2.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "4d22e12f205f2bae5685271a3193048913e10989aaa013f8ad743a6bb900dc44",
+  "archive_sha256": "1fa8b5b6bc21815cf80f2ab89558d8d999b2632b75c596e219353e15516c7506"
+}

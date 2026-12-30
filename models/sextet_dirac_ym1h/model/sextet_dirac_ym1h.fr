@@ -1,0 +1,60 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Sextet_Dirac_Ym1h";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "27.11.2026",
+  References -> {"Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Cirelli, Strumia, arXiv:0903.3381v1 Table 1", "Liu, Cai, Yu, Zeng, Zhang, arXiv:2008.06821v2 Eq.(A1)"}
+};
+
+TGEN = {
+  {{0, Sqrt[5]/2, 0, 0, 0, 0}, {Sqrt[5]/2, 0, Sqrt[8]/2, 0, 0, 0}, {0, Sqrt[8]/2, 0, 3/2, 0, 0}, {0, 0, 3/2, 0, Sqrt[8]/2, 0}, {0, 0, 0, Sqrt[8]/2, 0, Sqrt[5]/2}, {0, 0, 0, 0, Sqrt[5]/2, 0}},
+  {{0, -I Sqrt[5]/2, 0, 0, 0, 0}, {I Sqrt[5]/2, 0, -I Sqrt[8]/2, 0, 0, 0}, {0, I Sqrt[8]/2, 0, -I 3/2, 0, 0}, {0, 0, I 3/2, 0, -I Sqrt[8]/2, 0}, {0, 0, 0, I Sqrt[8]/2, 0, -I Sqrt[5]/2}, {0, 0, 0, 0, I Sqrt[5]/2, 0}},
+  DiagonalMatrix[{5/2, 3/2, 1/2, -1/2, -3/2, -5/2}] };
+YMULTX6C = -1/2;
+X6CF = {X6C1, X6C2, X6C3, X6C4, X6C5, X6C6};
+X6CFbar = {X6C1bar, X6C2bar, X6C3bar, X6C4bar, X6C5bar, X6C6bar};
+
+M$ClassesDescription = {
+  F[251] == { ClassName -> X6C1, SelfConjugate -> False, Mass -> {MX6C1, Internal}, Width -> {WX6C1, 0.}, QuantumNumbers -> {Q -> 2},
+    PropagatorLabel -> "X6C1", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9908351,
+    ParticleName -> "x6c1++", AntiParticleName -> "x6c1--", FullName -> "sextet_dirac_ym1h: T3 = 5/2, Q = 2" },
+  F[252] == { ClassName -> X6C2, SelfConjugate -> False, Mass -> {MX6C2, Internal}, Width -> {WX6C2, 0.}, QuantumNumbers -> {Q -> 1},
+    PropagatorLabel -> "X6C2", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9908352,
+    ParticleName -> "x6c2+", AntiParticleName -> "x6c2-", FullName -> "sextet_dirac_ym1h: T3 = 3/2, Q = 1" },
+  F[253] == { ClassName -> X6C3, SelfConjugate -> False, Mass -> {MX6C3, Internal}, Width -> {WX6C3, 0.}, QuantumNumbers -> {Q -> 0},
+    PropagatorLabel -> "X6C3", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9908353,
+    ParticleName -> "x6c30", AntiParticleName -> "x6c30~", FullName -> "sextet_dirac_ym1h: T3 = 1/2, Q = 0" },
+  F[254] == { ClassName -> X6C4, SelfConjugate -> False, Mass -> {MX6C4, Internal}, Width -> {WX6C4, 0.}, QuantumNumbers -> {Q -> -1},
+    PropagatorLabel -> "X6C4", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9908354,
+    ParticleName -> "x6c4-", AntiParticleName -> "x6c4+", FullName -> "sextet_dirac_ym1h: T3 = -1/2, Q = -1" },
+  F[255] == { ClassName -> X6C5, SelfConjugate -> False, Mass -> {MX6C5, Internal}, Width -> {WX6C5, 0.}, QuantumNumbers -> {Q -> -2},
+    PropagatorLabel -> "X6C5", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9908355,
+    ParticleName -> "x6c5--", AntiParticleName -> "x6c5++", FullName -> "sextet_dirac_ym1h: T3 = -3/2, Q = -2" },
+  F[256] == { ClassName -> X6C6, SelfConjugate -> False, Mass -> {MX6C6, Internal}, Width -> {WX6C6, 0.}, QuantumNumbers -> {Q -> -3},
+    PropagatorLabel -> "X6C6", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9908356,
+    ParticleName -> "x6c6---", AntiParticleName -> "x6c6+++", FullName -> "sextet_dirac_ym1h: T3 = -5/2, Q = -3" }
+};
+
+M$Parameters = {
+  MX6C == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "sextet_dirac_ym1h: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MX6C1 == { ParameterType -> Internal, Value -> MX6C, Description -> "X6C1 mass = M (tree-level degenerate)" },
+  MX6C2 == { ParameterType -> Internal, Value -> MX6C, Description -> "X6C2 mass = M (tree-level degenerate)" },
+  MX6C3 == { ParameterType -> Internal, Value -> MX6C, Description -> "X6C3 mass = M (tree-level degenerate)" },
+  MX6C4 == { ParameterType -> Internal, Value -> MX6C, Description -> "X6C4 mass = M (tree-level degenerate)" },
+  MX6C5 == { ParameterType -> Internal, Value -> MX6C, Description -> "X6C5 mass = M (tree-level degenerate)" },
+  MX6C6 == { ParameterType -> Internal, Value -> MX6C, Description -> "X6C6 mass = M (tree-level degenerate)" }
+};
+
+LX6CKin := Block[{mu}, Sum[ I X6CFbar[[i]].Ga[mu].del[X6CF[[i]], mu] - MX6C X6CFbar[[i]].X6CF[[i]], {i, 1, 6}] ];
+
+LX6CGauge := Block[{mu},
+   Sum[ gw TGEN[[aa, i, j]] X6CFbar[[i]].Ga[mu].X6CF[[j]] Wi[mu, aa], {aa, 1, 3}, {i, 1, 6}, {j, 1, 6}]
+ + Sum[ g1 YMULTX6C X6CFbar[[i]].Ga[mu].X6CF[[i]] B[mu], {i, 1, 6}] ];
+
+LX6C := LSM + LX6CKin + LX6CGauge;
+LFull := LX6C;

@@ -1,0 +1,34 @@
+{
+  "model": "uretec_ll1",
+  "version": "pair-1",
+  "process": "a a > f- f+",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 500.0,
+    "twice_spin": 1,
+    "charge": 1.0,
+    "colour_dimension": 1,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 2,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 1250.0,
+      "expected_pb": 0.19250903716524806,
+      "observed_pb": 0.19250677394357538,
+      "relative_error": 1.1756443780597259e-05,
+      "passed": false
+    },
+    {
+      "energy_GeV": 1666.666666666667,
+      "expected_pb": 0.1892887722660101,
+      "observed_pb": 0.18928683300189636,
+      "relative_error": 1.0245003390974006e-05,
+      "passed": false
+    }
+  ],
+  "passed": false
+}

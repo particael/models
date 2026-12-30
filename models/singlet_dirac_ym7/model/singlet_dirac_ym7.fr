@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Singlet_Dirac_Ym7";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.2)-(2.3)", "Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+YMULTS1H = -7;
+
+M$ClassesDescription = {
+  F[307] == { ClassName -> S1H, SelfConjugate -> False, Mass -> {MS1H1, Internal}, Width -> {WS1H1, 0.}, QuantumNumbers -> {Q -> -7},
+    PropagatorLabel -> "S1H", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904117,
+    ParticleName -> "s1h-------", AntiParticleName -> "s1h+++++++", FullName -> "singlet_dirac_ym7: T3 = 0, Q = -7" }
+};
+
+M$Parameters = {
+  MS1H == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "singlet_dirac_ym7: tree-level mass M (GeV), 2204.03667 Eq.(2.2) mass term" },
+  MS1H1 == { ParameterType -> Internal, Value -> MS1H, Description -> "S1H mass = M" }
+};
+
+LS1HKin := Block[{mu}, I S1Hbar.Ga[mu].del[S1H, mu] - MS1H S1Hbar.S1H ];
+
+LS1HGauge := Block[{mu}, g1 YMULTS1H S1Hbar.Ga[mu].S1H B[mu] ];
+
+LS1H := LSM + LS1HKin + LS1HGauge;

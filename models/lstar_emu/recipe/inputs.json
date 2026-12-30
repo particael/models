@@ -1,0 +1,20 @@
+{
+  "id": "lstar_emu",
+  "model": "Excited_Leptons_emu_CI_GM",
+  "version": "0.1",
+  "lagrangian": "LLSTAR",
+  "source_sha256": "f2c5e203d01ae42a385c5288f7410ec908cdae73f215c4c0f18e9e2a8c19847b",
+  "distributed_sha256": "382c2c57b0166866c4b9431cd3b9f93c2eaf0d9036167f902a0dab5653417c62",
+  "distributed_file": "lstar_emu.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": false,
+  "historical_summary_sha256": "1d2ceedf25336ffdeea76ed12eb447aa5790bb64d3bda2a9cf517a1250256f44",
+  "archive_sha256": "cce4d62349c9b365d0158e808872cf5c4f182b6a5f198688fe43e748da205802",
+  "historical_sha256_prefix": "f2c5e203d01ae42a"
+}

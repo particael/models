@@ -1,0 +1,42 @@
+{
+  "model": "quadruplet_ym5h",
+  "shared_inputs": {},
+  "points": {
+    "photon-1": {
+      "process": "u u~ > X X~ / z",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "Q": 4
+    },
+    "photon-2": {
+      "process": "u u~ > X X~ / z",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "Q": 3
+    },
+    "ratio": {
+      "points": [
+        "photon-1",
+        "photon-2"
+      ]
+    },
+    "vll_quadruplet_ym5h__NC0": {
+      "process": "u u~ > q4c1- q4c1+",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7231019
+    },
+    "vll_quadruplet_ym5h__NC1": {
+      "process": "u u~ > q4c4---- q4c4++++",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7231020
+    },
+    "vll_quadruplet_ym5h__CC2": {
+      "process": "u d~ > q4c4++++ q4c3---",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7231021
+    }
+  }
+}

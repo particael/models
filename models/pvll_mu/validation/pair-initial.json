@@ -1,0 +1,34 @@
+{
+  "model": "pvll_mu",
+  "version": "pair-1",
+  "process": "a a > mup mup~",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 1000.0,
+    "twice_spin": 1,
+    "charge": 1.0,
+    "colour_dimension": 1,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 8,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 2500.0,
+      "expected_pb": 0.048127259291312015,
+      "observed_pb": 0.04809714354606375,
+      "relative_error": 0.0006257523426791423,
+      "passed": false
+    },
+    {
+      "energy_GeV": 3333.333333333334,
+      "expected_pb": 0.047322193066502524,
+      "observed_pb": 0.04729639249029799,
+      "relative_error": 0.0005452109154847617,
+      "passed": false
+    }
+  ],
+  "passed": false
+}

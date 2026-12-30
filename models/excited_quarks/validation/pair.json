@@ -1,0 +1,39 @@
+{
+  "model": "excited_quarks",
+  "version": "pair-2",
+  "process": "a a > uex uex~",
+  "overrides": {
+    "fS": 0,
+    "fW": 0,
+    "fB": 0
+  },
+  "inputs": {
+    "mass_GeV": 5000.0,
+    "twice_spin": 1,
+    "charge": 0.6666666666666666,
+    "colour_dimension": 3,
+    "external_widths_GeV": 0,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 4,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 12500.0,
+      "expected_pb": 0.0011407942943125807,
+      "observed_pb": 0.0011407942943125798,
+      "relative_error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 16666.66666666667,
+      "expected_pb": 0.0011217112430578376,
+      "observed_pb": 0.0011217112430578638,
+      "relative_error": 2.3314683517128287e-14,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

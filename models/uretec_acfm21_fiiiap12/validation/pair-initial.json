@@ -1,0 +1,34 @@
+{
+  "model": "uretec_acfm21_fiiiap12",
+  "version": "pair-1",
+  "process": "a a > pqa pqa~",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 1400.0,
+    "twice_spin": 0,
+    "charge": 0.6666666666666666,
+    "colour_dimension": 3,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 3,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 3500.0,
+      "expected_pb": 0.002754211315013419,
+      "observed_pb": 0.0027542117830664068,
+      "relative_error": 1.69940841177052e-07,
+      "passed": false
+    },
+    {
+      "energy_GeV": 4666.666666666668,
+      "expected_pb": 0.0017881089070442048,
+      "observed_pb": 0.0017881091819564436,
+      "relative_error": 1.5374468387285845e-07,
+      "passed": false
+    }
+  ],
+  "passed": false
+}

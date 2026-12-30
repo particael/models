@@ -1,0 +1,20 @@
+{
+  "id": "triplet_ym1_min",
+  "model": "VLL_Triplet_Ym1_Min",
+  "version": "0.1",
+  "lagrangian": "LX3T",
+  "source_sha256": "28165d06816ace8e8a9e96791f69a3ba1a16d8f6549fb424d8c1f7ef674ab28a",
+  "distributed_sha256": "9f6274953b69cb802286c56d2f309cf0dcf2f902d3c8eefbdae22c301aaf9052",
+  "distributed_file": "triplet_ym1_min.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": false,
+  "historical_summary_sha256": "b2392075a62e66ad16b28ca60f5d541732866e65ff066f80799f9214a476321f",
+  "archive_sha256": "c9844bb0c9a4e20b64179571117000288269806c50cab9e6605ac79ef363b6c0",
+  "historical_sha256_prefix": "28165d06816ace8e8a9e96791f69a3ba1a16d8f6549fb424d8c1f7ef674ab28a"
+}

@@ -1,0 +1,61 @@
+{
+  "tool": "particael-check",
+  "version": "0.1.0",
+  "model": "scalar_doublet_y3h",
+  "summary": {
+    "particles": 47,
+    "vertices": 137,
+    "pairs_checked": 94,
+    "pairs_nonzero": 94,
+    "self_conjugate_pairs": 75,
+    "reversed_order_pairs": 0,
+    "vertices_without_partner": 0,
+    "ghost_vertices_skipped": 24,
+    "other_vertices_skipped": 0,
+    "pairs_within_rounding": 0,
+    "largest_deviation": 3.09330834073424e-17,
+    "findings": 0,
+    "notes": 0
+  },
+  "points": [
+    {
+      "label": "N0",
+      "kind": "default",
+      "built": true,
+      "real_parameters_complex": [],
+      "failed": null
+    },
+    {
+      "label": "N1",
+      "kind": "general",
+      "built": true,
+      "real_parameters_complex": [],
+      "failed": null
+    },
+    {
+      "label": "N2",
+      "kind": "general",
+      "built": true,
+      "real_parameters_complex": [],
+      "failed": null
+    }
+  ],
+  "constraints": {
+    "k1_held_at_zero": {},
+    "k2_hermitian_families": []
+  },
+  "gauge_reference": {
+    "photon_reference": {
+      "e": 0.31345100004952897,
+      "from": "ee"
+    },
+    "gluon_reference": {
+      "g_s": 1.219777963704922,
+      "from": "G"
+    }
+  },
+  "renamed_keywords": [],
+  "findings": [],
+  "notes": [],
+  "skipped": []
+}

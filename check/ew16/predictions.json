@@ -1,0 +1,164 @@
+{
+  "predictions": [
+    {
+      "id": "doublet_ym3h_min",
+      "channel": "nc",
+      "process": "u u~ > x2d2-- x2d2++",
+      "msq": [
+        0.010342879523111383,
+        0.010342879523111383
+      ],
+      "sigma_pb": 0.048072398834685906
+    },
+    {
+      "id": "doublet_ym3h_min",
+      "channel": "cc",
+      "process": "u d~ > x2d1- x2d2++",
+      "msq": [
+        0.013128591761182142,
+        0.013128591761182142
+      ],
+      "sigma_pb": 0.06102003778261769
+    },
+    {
+      "id": "triplet_ym1_min",
+      "channel": "nc",
+      "process": "u u~ > x3t3-- x3t3++",
+      "msq": [
+        0.017969943034278024,
+        0.017969943034278024
+      ],
+      "sigma_pb": 0.08352202756012864
+    },
+    {
+      "id": "triplet_ym1_min",
+      "channel": "cc",
+      "process": "u d~ > x3t2- x3t3++",
+      "msq": [
+        0.02625718352236428,
+        0.02625718352236428
+      ],
+      "sigma_pb": 0.12204007556523536
+    },
+    {
+      "id": "quadruplet_ym1h",
+      "channel": "nc",
+      "process": "u u~ > q4a4-- q4a4++",
+      "msq": [
+        0.03200494559710423,
+        0.03200494559710423
+      ],
+      "sigma_pb": 0.14875494836698877
+    },
+    {
+      "id": "quadruplet_ym1h",
+      "channel": "cc",
+      "process": "u d~ > q4a1+ q4a20~",
+      "msq": [
+        0.03938577528354641,
+        0.03938577528354641
+      ],
+      "sigma_pb": 0.18306011334785302
+    },
+    {
+      "id": "quadruplet_ym3h",
+      "channel": "nc",
+      "process": "u u~ > q4b4--- q4b4+++",
+      "msq": [
+        0.04043237182712556,
+        0.04043237182712556
+      ],
+      "sigma_pb": 0.18792456201028943
+    },
+    {
+      "id": "quadruplet_ym3h",
+      "channel": "cc",
+      "process": "u d~ > q4b3-- q4b4+++",
+      "msq": [
+        0.03938577528354641,
+        0.03938577528354641
+      ],
+      "sigma_pb": 0.18306011334785302
+    },
+    {
+      "id": "quintuplet_dirac_y0",
+      "channel": "nc",
+      "process": "u u~ > q5a1++ q5a1--",
+      "msq": [
+        0.05244788721159,
+        0.05244788721159
+      ],
+      "sigma_pb": 0.24377116125526632
+    },
+    {
+      "id": "quintuplet_dirac_y0",
+      "channel": "cc",
+      "process": "u d~ > q5a1++ q5a2-",
+      "msq": [
+        0.05251436704472857,
+        0.05251436704472857
+      ],
+      "sigma_pb": 0.24408015113047077
+    },
+    {
+      "id": "quintuplet_dirac_ym1",
+      "channel": "nc",
+      "process": "u u~ > q5b5--- q5b5+++",
+      "msq": [
+        0.059882890908449976,
+        0.059882890908449976
+      ],
+      "sigma_pb": 0.27832812020022535
+    },
+    {
+      "id": "quintuplet_dirac_ym1",
+      "channel": "cc",
+      "process": "u d~ > q5b1+ q5b20~",
+      "msq": [
+        0.05251436704472857,
+        0.05251436704472857
+      ],
+      "sigma_pb": 0.24408015113047077
+    },
+    {
+      "id": "quintuplet_majorana_y0",
+      "channel": "nc",
+      "process": "u u~ > q5m++ q5m--",
+      "msq": [
+        0.05244788721159,
+        0.05244788721159
+      ],
+      "sigma_pb": 0.24377116125526632
+    },
+    {
+      "id": "quintuplet_majorana_y0",
+      "channel": "cc",
+      "process": "u d~ > q5m++ q5m-",
+      "msq": [
+        0.05251436704472857,
+        0.05251436704472857
+      ],
+      "sigma_pb": 0.24408015113047077
+    },
+    {
+      "id": "lstar_emu",
+      "channel": "nc",
+      "process": "u u~ > ex- ex+ QED=2 NPM=0 NPC=0",
+      "msq": [
+        0.004492485758569506,
+        0.004492485758569506
+      ],
+      "sigma_pb": 0.02088050689003216
+    },
+    {
+      "id": "lstar_emu",
+      "channel": "cc",
+      "process": "u d~ > vex ex+ QED=2 NPM=0 NPC=0",
+      "msq": [
+        0.013128591761182142,
+        0.013128591761182142
+      ],
+      "sigma_pb": 0.06102003778261769
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "VLL_Triplet_Ym1_Min";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "0.1",
+  Date       -> "30.10.2026",
+  References -> {"Ma, Zhang, Cacciapaglia, arXiv:1309.7396v3 Eqs.(1)-(3) (lambda3 = 0 limit)", "Bandyopadhyay, Frank, Parashar, Sen, arXiv:2310.08883v2 Eq.(5.1), Tables 2 and 5", "Baumgart et al., arXiv:2309.11562v2 Eqs.(A.3),(A.5),(A.6),(A.8)"}
+};
+
+T3PLUS = {{0, 1, 0}, {0, 0, 1}, {0, 0, 0}};
+T3MINUS = Transpose[T3PLUS];
+TGEN = { (T3PLUS + T3MINUS)/Sqrt[2], (T3PLUS - T3MINUS)/(I Sqrt[2]), DiagonalMatrix[{1, 0, -1}] };
+YMULTX3T = -1;
+X3TF = {X3T1, X3T2, X3T3};
+X3TFbar = {X3T1bar, X3T2bar, X3T3bar};
+
+M$ClassesDescription = {
+  F[261] == {
+    ClassName        -> X3T1,
+    SelfConjugate    -> False,
+    Mass             -> {MX3T1, Internal},
+    Width            -> {WX3T1, 0.},
+    QuantumNumbers   -> {Q -> 0},
+    PropagatorLabel  -> "X3T1",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904312,
+    ParticleName     -> "x3t10",
+    AntiParticleName -> "x3t10~",
+    FullName         -> "triplet_ym1_min: T3 = 1, Q = 0"
+  },
+  F[262] == {
+    ClassName        -> X3T2,
+    SelfConjugate    -> False,
+    Mass             -> {MX3T2, Internal},
+    Width            -> {WX3T2, 0.},
+    QuantumNumbers   -> {Q -> -1},
+    PropagatorLabel  -> "X3T2",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904322,
+    ParticleName     -> "x3t2-",
+    AntiParticleName -> "x3t2+",
+    FullName         -> "triplet_ym1_min: T3 = 0, Q = -1"
+  },
+  F[263] == {
+    ClassName        -> X3T3,
+    SelfConjugate    -> False,
+    Mass             -> {MX3T3, Internal},
+    Width            -> {WX3T3, 0.},
+    QuantumNumbers   -> {Q -> -2},
+    PropagatorLabel  -> "X3T3",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904332,
+    ParticleName     -> "x3t3--",
+    AntiParticleName -> "x3t3++",
+    FullName         -> "triplet_ym1_min: T3 = -1, Q = -2"
+  }
+};
+
+M$Parameters = {
+  MX3T == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 596.8,
+    Description   -> "triplet_ym1_min: vector-like mass M1 (GeV) [MZC13] Eq. (2)" },
+  MX3T1 == { ParameterType -> Internal, Value -> MX3T, Description -> "X3T1 (X0) mass = M1 (lambda3 = 0)" },
+  MX3T2 == { ParameterType -> Internal, Value -> MX3T, Description -> "X3T2 (X-) mass = M1 (lambda3 = 0)" },
+  MX3T3 == { ParameterType -> Internal, Value -> MX3T, Description -> "X3T3 (X--) mass = M1 ([MZC13] Eq. (3))" }
+};
+
+LX3TKin := Block[{mu}, Sum[ I X3TFbar[[i]].Ga[mu].del[X3TF[[i]], mu] - MX3T X3TFbar[[i]].X3TF[[i]], {i, 1, 3}] ];
+
+LX3TGauge := Block[{mu},
+   Sum[ gw TGEN[[aa, i, j]] X3TFbar[[i]].Ga[mu].X3TF[[j]] Wi[mu, aa], {aa, 1, 3}, {i, 1, 3}, {j, 1, 3}]
+ + Sum[ g1 YMULTX3T X3TFbar[[i]].Ga[mu].X3TF[[i]] B[mu], {i, 1, 3}] ];
+
+LNuR := Block[{mu}, I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LX3T := LSM + LX3TKin + LX3TGauge + LNuR;

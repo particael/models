@@ -1,0 +1,48 @@
+{
+  "model": "higgs_portal_vector",
+  "shared_inputs": {},
+  "points": {
+    "1": {
+      "mh": 125.0,
+      "v": 246.22056907348588,
+      "mV": 30.0,
+      "lam": 0.01
+    },
+    "2": {
+      "mh": 125.0,
+      "v": 246.22056907348588,
+      "mV": 50.0,
+      "lam": 0.01
+    },
+    "3": {
+      "mh": 125.0,
+      "v": 246.22056907348588,
+      "mV": 50.0,
+      "lam": 0.05
+    },
+    "scaling": {
+      "numerator": "3",
+      "denominator": "2"
+    },
+    "D2-A0": {
+      "mass_GeV": 50,
+      "coupling": 0.01,
+      "sqrt_s_TeV": 13,
+      "events": 10000,
+      "process": "p p > z vdm vdm",
+      "denominator": "p p > z h",
+      "Higgs_width_GeV": 0.00407,
+      "control": true
+    },
+    "D2-A1": {
+      "mass_GeV": 50,
+      "coupling": 0.01,
+      "sqrt_s_TeV": 13,
+      "events": 10000,
+      "process": "p p > z vdm vdm",
+      "denominator": "p p > z h",
+      "Higgs_width_GeV": 0.004541505,
+      "control": false
+    }
+  }
+}

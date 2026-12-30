@@ -1,0 +1,35 @@
+{
+  "model": "quadruplet_ym1h",
+  "version": "pair-2",
+  "process": "a a > q4a4-- q4a4++",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 300.0,
+    "twice_spin": 1,
+    "charge": 2.0,
+    "colour_dimension": 1,
+    "external_widths_GeV": 0,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 2,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 750.0,
+      "expected_pb": 8.555957207344358,
+      "observed_pb": 8.555957207344349,
+      "relative_error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 1000.0000000000002,
+      "expected_pb": 8.412834322933781,
+      "observed_pb": 8.41283432293398,
+      "relative_error": 2.375877272697835e-14,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

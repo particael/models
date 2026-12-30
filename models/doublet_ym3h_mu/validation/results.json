@@ -1,0 +1,272 @@
+{
+  "model": "doublet_ym3h_mu",
+  "archived_verdict": "pass",
+  "date": "2026-11-25T09:12:51",
+  "identity": {
+    "tested_particle_table_sha256": "0d152e28af3cb4af37d82d305ba80d9a299302b938702e6041aed0845eccdc17",
+    "archived_particle_table_sha256": "0d152e28af3cb4af37d82d305ba80d9a299302b938702e6041aed0845eccdc17"
+  },
+  "previous_attempts": [
+    {
+      "point": "EW_udbar_X2X1_off",
+      "decision": "fail",
+      "reason": "Initial CKM factor. EW2 sets the Cabibbo angle to zero."
+    }
+  ],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "P1_default",
+      "quantity": "X2_muW",
+      "unit": "GeV",
+      "expected": 0.0708160488931547,
+      "observed": 0.07081604889315465,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "decision": "pass"
+    },
+    {
+      "point": "P1_default",
+      "quantity": "X1_muZ",
+      "unit": "GeV",
+      "expected": 0.03543834527891225,
+      "observed": 0.035402906933633335,
+      "source": "verdict",
+      "relative_tolerance": 0.001001,
+      "decision": "pass"
+    },
+    {
+      "point": "P1_default",
+      "quantity": "X1_muH",
+      "unit": "GeV",
+      "expected": 0.03248288884282086,
+      "observed": 0.03245040595397804,
+      "source": "verdict",
+      "relative_tolerance": 0.001001,
+      "decision": "pass"
+    },
+    {
+      "point": "P2_m200",
+      "quantity": "X2_muW",
+      "unit": "GeV",
+      "expected": 0.002446624422527604,
+      "observed": 0.002446624422527603,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "decision": "pass"
+    },
+    {
+      "point": "P2_m200",
+      "quantity": "X1_muZ",
+      "unit": "GeV",
+      "expected": 0.0011680608293150887,
+      "observed": 0.001166892768485773,
+      "source": "verdict",
+      "relative_tolerance": 0.001001,
+      "decision": "pass"
+    },
+    {
+      "point": "P2_m200",
+      "quantity": "X1_muH",
+      "unit": "GeV",
+      "expected": 0.0004887864046034116,
+      "observed": 0.0004882976181988082,
+      "source": "verdict",
+      "relative_tolerance": 0.001001,
+      "decision": "pass"
+    },
+    {
+      "point": "P3_m400",
+      "quantity": "X2_muW",
+      "unit": "GeV",
+      "expected": 0.1045238224545532,
+      "observed": 0.1045238224545532,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "decision": "pass"
+    },
+    {
+      "point": "P3_m400",
+      "quantity": "X1_muZ",
+      "unit": "GeV",
+      "expected": 0.05249162720718437,
+      "observed": 0.052229169071148426,
+      "source": "verdict",
+      "relative_tolerance": 0.005001,
+      "decision": "pass"
+    },
+    {
+      "point": "P3_m400",
+      "quantity": "X1_muH",
+      "unit": "GeV",
+      "expected": 0.043120199593695716,
+      "observed": 0.042904598595727234,
+      "source": "verdict",
+      "relative_tolerance": 0.005001,
+      "decision": "pass"
+    },
+    {
+      "point": "P4_m800_bound",
+      "quantity": "X2_muW",
+      "unit": "GeV",
+      "expected": 1.2597500895452416,
+      "observed": 1.2597500895452416,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "decision": "pass"
+    },
+    {
+      "point": "P4_m800_bound",
+      "quantity": "X1_muZ",
+      "unit": "GeV",
+      "expected": 0.6369012518152571,
+      "observed": 0.6321244924266428,
+      "source": "verdict",
+      "relative_tolerance": 0.007501,
+      "decision": "pass"
+    },
+    {
+      "point": "P4_m800_bound",
+      "quantity": "X1_muH",
+      "unit": "GeV",
+      "expected": 0.6067098000543745,
+      "observed": 0.6021594765539667,
+      "source": "verdict",
+      "relative_tolerance": 0.007501,
+      "decision": "pass"
+    },
+    {
+      "point": "P5_m1000",
+      "quantity": "X2_muW",
+      "unit": "GeV",
+      "expected": 0.03281170556145566,
+      "observed": 0.032811705561455656,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "decision": "pass"
+    },
+    {
+      "point": "P5_m1000",
+      "quantity": "X1_muZ",
+      "unit": "GeV",
+      "expected": 0.016406919934209434,
+      "observed": 0.016405279242216006,
+      "source": "verdict",
+      "relative_tolerance": 0.000101,
+      "decision": "pass"
+    },
+    {
+      "point": "P5_m1000",
+      "quantity": "X1_muH",
+      "unit": "GeV",
+      "expected": 0.015901539215621843,
+      "observed": 0.015899949061700273,
+      "source": "verdict",
+      "relative_tolerance": 0.000101,
+      "decision": "pass"
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "Z_mumu",
+      "unit": "GeV",
+      "expected": 0.08329330035643646,
+      "observed": 0.08329330035643646,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "ratio": 1.0
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "W_munu",
+      "unit": "GeV",
+      "expected": 0.22254946332621656,
+      "observed": 0.22254946332621656,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "ratio": 1.0
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "Z_tautau",
+      "unit": "GeV",
+      "expected": 0.0831043891057712,
+      "observed": 0.0831043891057712,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "ratio": 1.0
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "W_taunu",
+      "unit": "GeV",
+      "expected": 0.22238403047959907,
+      "observed": 0.22238403047959907,
+      "source": "verdict",
+      "relative_tolerance": 1e-06,
+      "ratio": 1.0
+    },
+    {
+      "point": "L1_lib_min_uu_X2X2",
+      "quantity": "comparison ratio",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.999865152377813,
+      "source": "verdict",
+      "relative_tolerance": 0.001702863496421005,
+      "decision": "pass"
+    },
+    {
+      "point": "E1_uu_X2X2_off",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.006674241763076187,
+      "observed": 0.0066742,
+      "source": "verdict",
+      "relative_tolerance": 0.001498352311887567,
+      "decision": "pass",
+      "error_pb": 1.108701e-06
+    },
+    {
+      "point": "E2_uu_X1X1_off",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.00412906331284051,
+      "observed": 0.0041291,
+      "source": "verdict",
+      "relative_tolerance": 0.0015611933351093459,
+      "decision": "pass",
+      "error_pb": 7.724078e-07
+    },
+    {
+      "point": "EW2_udbar_X2X1_off_cabi0",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.008377820838773977,
+      "observed": 0.0083776,
+      "source": "verdict",
+      "relative_tolerance": 0.0015205309396485868,
+      "decision": "pass",
+      "error_pb": 1.4536e-06
+    },
+    {
+      "point": "EW_udbar_X2X1_off",
+      "quantity": "original charged current cross section",
+      "unit": "pb",
+      "expected": 0.008377820838773977,
+      "observed": 0.0079496,
+      "source": "verdict",
+      "decision": "fail",
+      "error_pb": 1.3753e-06,
+      "ratio": 0.9488863694969343
+    }
+  ],
+  "criteria_sha256": {
+    "additional_criteria_K9": "cb9290cdd6c12d0b70625a1fffb1d2eddc178362501e8250f0fa5fd714516d07",
+    "acceptance_criteria": "152dd5fe53b660a663b7e9668bd88889f586cf90764d7e740e23873e1ea4007b"
+  },
+  "records_sha256": {
+    "verdict": "7720d681589dcd7c04b454410a7a7508699996ed03cd4a172217a979ca82e97e",
+    "reference": "fc49a16d73826e9cfc0c5885529af9b6fd22e2bec838397670af5590ff24bc85",
+    "partonic_points": "77e17145376b49f7cb00edb97f69ec681f3a1ef58029727c0787d2292ac57d49"
+  }
+}

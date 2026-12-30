@@ -1,0 +1,43 @@
+{
+  "version": "EW16-1",
+  "inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "Vud": 1
+  },
+  "sqrt_s_GeV": 1000,
+  "mass_GeV": 400,
+  "cos_theta": [
+    -0.5773502691896258,
+    0.5773502691896258
+  ],
+  "weights": [
+    1,
+    1
+  ],
+  "relative_tolerance": 1e-06,
+  "id": "quadruplet_ym1h",
+  "dimension": 4,
+  "Y": -0.5,
+  "block": "MULTIPLET",
+  "parameter_order": [
+    "MQ4A"
+  ],
+  "defaults": [
+    300
+  ],
+  "point": [
+    400
+  ],
+  "nc": {
+    "process": "u u~ > q4a4-- q4a4++",
+    "T3": -1.5
+  },
+  "cc": {
+    "process": "u d~ > q4a1+ q4a20~",
+    "lower_T3": 0.5
+  }
+}

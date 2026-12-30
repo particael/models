@@ -1,0 +1,27 @@
+{
+  "model": "scalar_doublet_y3h",
+  "shared_inputs": {},
+  "points": {
+    "NC@400": {
+      "process": "u u~ > s2d1++ s2d1--",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0
+    },
+    "NC@300": {
+      "process": "u u~ > s2d1++ s2d1--",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 300.0
+    },
+    "CC@400": {
+      "process": "u d~ > s2d1++ s2d2-",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0
+    },
+    "scalar_doublet_y3h__NC_Phi+": {
+      "process": "u u~ > s2d2+ s2d2-",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7233001
+    }
+  }
+}

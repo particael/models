@@ -1,0 +1,137 @@
+{
+  "model": "pvll_mu",
+  "shared_inputs": {
+    "Gf": 1.16637e-05,
+    "aEWM1": 127.9,
+    "MZ": 91.1876,
+    "MH": 125.0,
+    "MMU": 0.10566,
+    "MW": 79.82435974619784,
+    "sw2": 0.23369913342182447,
+    "ee": 0.31345100004952897,
+    "vev": 246.2205690734859,
+    "gz": 0.7406984748929287
+  },
+  "points": {
+    "BP1_3": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 3,
+      "parameters": {
+        "m_mup": 1000.0,
+        "sin_thL": 4e-05,
+        "gd": 0.45,
+        "sin_ths": 0.05,
+        "m_gd": 90.0,
+        "vd": 200.0,
+        "sin_thR": 0.3540511327684026
+      }
+    },
+    "BP1_10": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 10,
+      "parameters": {
+        "m_mup": 1000.0,
+        "sin_thL": 4e-05,
+        "gd": 0.45,
+        "sin_ths": 0.05,
+        "m_gd": 90.0,
+        "vd": 200.0,
+        "sin_thR": 0.3540511327684026
+      }
+    },
+    "BP2_3": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 3,
+      "parameters": {
+        "m_mup": 2000.0,
+        "sin_thL": 2e-05,
+        "gd": 0.36,
+        "sin_ths": 0.05,
+        "m_gd": 90.0,
+        "vd": 250.0,
+        "sin_thR": 0.35405113258260057
+      }
+    },
+    "BP2_10": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 10,
+      "parameters": {
+        "m_mup": 2000.0,
+        "sin_thL": 2e-05,
+        "gd": 0.36,
+        "sin_ths": 0.05,
+        "m_gd": 90.0,
+        "vd": 250.0,
+        "sin_thR": 0.35405113258260057
+      }
+    },
+    "BP4_3": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 3,
+      "parameters": {
+        "m_mup": 1000.0,
+        "sin_thL": 4e-05,
+        "gd": 0.36,
+        "sin_ths": 0.05,
+        "m_gd": 50.0,
+        "vd": 138.88888888888889,
+        "sin_thR": 0.3540511327684026
+      }
+    },
+    "BP4_10": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 10,
+      "parameters": {
+        "m_mup": 1000.0,
+        "sin_thL": 4e-05,
+        "gd": 0.36,
+        "sin_ths": 0.05,
+        "m_gd": 50.0,
+        "vd": 138.88888888888889,
+        "sin_thR": 0.3540511327684026
+      }
+    },
+    "BP5_3": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 3,
+      "parameters": {
+        "m_mup": 2000.0,
+        "sin_thL": 2e-05,
+        "gd": 0.3,
+        "sin_ths": 0.05,
+        "m_gd": 50.0,
+        "vd": 166.66666666666669,
+        "sin_thR": 0.35405113258260057
+      }
+    },
+    "BP5_10": {
+      "process": "mu+ mu- > h ad",
+      "sqrt_s_TeV": 10,
+      "parameters": {
+        "m_mup": 2000.0,
+        "sin_thL": 2e-05,
+        "gd": 0.3,
+        "sin_ths": 0.05,
+        "m_gd": 50.0,
+        "vd": 166.66666666666669,
+        "sin_thR": 0.35405113258260057
+      }
+    },
+    "3": {
+      "process": "mu+ mu- > h z",
+      "sqrt_s_TeV": 3,
+      "parameters": {
+        "sin_thL": 0,
+        "sin_ths": 0
+      }
+    },
+    "10": {
+      "process": "mu+ mu- > h z",
+      "sqrt_s_TeV": 10,
+      "parameters": {
+        "sin_thL": 0,
+        "sin_ths": 0
+      }
+    }
+  }
+}

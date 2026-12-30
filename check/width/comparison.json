@@ -1,0 +1,2425 @@
+{
+  "plan_sha256": "21097e7790b9eff4aee1c12df49df57f6f3138598264dd996ae7b2b58cd469e2",
+  "nodes": 24,
+  "tolerance": 1e-07,
+  "channels": 71,
+  "passed_channels": 71,
+  "invalid_channels": 0,
+  "passed": true,
+  "results": [
+    {
+      "model": "doublet_dirac_ym5h",
+      "process": "a a > d2e2--- d2e2+++",
+      "width_parameter": "WD2E2",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "ee901f9635e050534c98a76b821d10aef69dc5b541b649da930267dfd7a27e8d",
+        "parameters.py": "b3c583f8c5755fbc21ba409d53bc0448efd0f3a2eea20c6cc1435edc07295c68"
+      },
+      "measurement_sha256": "eae83e39e06914c099d26935eeba92e4d55e254501780c89d35d2a740d65934b",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 3.8983080025962704,
+          "expected_pb": 3.898308002596274,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 3.8983080025962735,
+          "zero_width_quadrature_pb": 3.898308002596274,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 3.8330976383867976,
+          "expected_pb": 3.8330976383868003,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 3.8330976383867044,
+          "zero_width_quadrature_pb": 3.8330976383868003,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "doublet_ym3h_min",
+      "process": "a a > x2d2-- x2d2++",
+      "width_parameter": "WX2D2",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "d3b0fa756be3fceee7d10cb50b9e812e97eb013e51a410f9d93cb9d8ad782500",
+        "parameters.py": "4c963e0471dd9eeb64464779cb8cfc6cd9bf08707b985eed2577ae75bc2585de"
+      },
+      "measurement_sha256": "f57653a4693e90e0c23de01d7e631d18914acb29baf4ccf3e2f0cdefcb30842c",
+      "comparisons": [
+        {
+          "energy_GeV": 1000.0,
+          "observed_pb": 4.812725929131197,
+          "expected_pb": 4.812725929131203,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 4.812725929131202,
+          "zero_width_quadrature_pb": 4.812725929131203,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1333.3333333333337,
+          "observed_pb": 4.732219306650363,
+          "expected_pb": 4.732219306650372,
+          "relative_error": 2.1094237467877974e-15,
+          "born_pb": 4.732219306650253,
+          "zero_width_quadrature_pb": 4.732219306650372,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "doublet_ym3h_mu",
+      "process": "a a > xd2++ xd2--",
+      "width_parameter": "WX2",
+      "width_GeV": 0.070816048893,
+      "table_sha256": {
+        "particles.py": "0d152e28af3cb4af37d82d305ba80d9a299302b938702e6041aed0845eccdc17",
+        "parameters.py": "433bbea1644d121550c5545040d51c834117efc8fcb04f319c45c43b8b345621"
+      },
+      "measurement_sha256": "37a7fc0ccc89d9904c0b0b2ade72c0feaad8e161d7a0c0b3f7831a117a9ef8b2",
+      "comparisons": [
+        {
+          "energy_GeV": 1500.0,
+          "observed_pb": 2.1389892947250084,
+          "expected_pb": 2.1389892947250106,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 2.1389893018360895,
+          "zero_width_quadrature_pb": 2.13898930183609,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 2000.0000000000005,
+          "observed_pb": 2.103208574640277,
+          "expected_pb": 2.10320857464028,
+          "relative_error": 1.4432899320127035e-15,
+          "born_pb": 2.1032085807334457,
+          "zero_width_quadrature_pb": 2.103208580733499,
+          "zero_width_relative_error": 2.531308496145357e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "excited_quarks",
+      "process": "a a > uex uex~",
+      "width_parameter": "WUEX",
+      "width_GeV": 155.03992538,
+      "table_sha256": {
+        "particles.py": "b6b34b926d8c040291f0a228ac5df9860aa236286842ae9282b22d9b0c95d66d",
+        "parameters.py": "c71a3ccab1207c0020c20bbc039c3c56f9d821fb919cd46001ce7f5cef09af3a"
+      },
+      "measurement_sha256": "f240cdc812243b88114d4456ef2e71087a7d54c5c10c5387101649d260e46b59",
+      "comparisons": [
+        {
+          "energy_GeV": 12500.0,
+          "observed_pb": 0.0011405326118809013,
+          "expected_pb": 0.0011405326118809024,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.0011407942943125811,
+          "zero_width_quadrature_pb": 0.0011407942943125811,
+          "zero_width_relative_error": 0.0,
+          "passed": true
+        },
+        {
+          "energy_GeV": 16666.66666666667,
+          "observed_pb": 0.001121487031414434,
+          "expected_pb": 0.0011214870314144353,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.0011217112430578376,
+          "zero_width_quadrature_pb": 0.0011217112430578653,
+          "zero_width_relative_error": 2.4646951146678475e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "lstar_emu",
+      "process": "a a > ex- ex+ QED=2 NPM=0 NPC=0",
+      "width_parameter": "WXSE",
+      "width_GeV": 0.0686104,
+      "table_sha256": {
+        "particles.py": "693b158fab494f51e54ca46f2bcc082c86fd5cc41db4582ffbfd4a4e742d35e7",
+        "parameters.py": "d160022bc3c5f1ba61f91f964953234d2a4401ec3ca2cf6b5079e65f779661b4"
+      },
+      "measurement_sha256": "ba2a31560ccc31c2ca52c36e75f57fe171c4fb21327b1e9f584345cf8374329c",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.04812725923724439,
+          "expected_pb": 0.048127259237244424,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 0.048127259291312015,
+          "zero_width_quadrature_pb": 0.04812725929131202,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.047322193020175166,
+          "expected_pb": 0.0473221930201752,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.047322193066502524,
+          "zero_width_quadrature_pb": 0.04732219306650371,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "mw_octet",
+      "process": "a a > s8p s8m",
+      "width_parameter": "WS8P",
+      "width_GeV": 0.6257767030020984,
+      "table_sha256": {
+        "particles.py": "6311ed2711956ef6055550c3c71bce6984805b2485381269b86bcc3c722efa3a",
+        "parameters.py": "606b298b90ba15225619a01408e193b642c3ef6fe4847ec475989eb260709eed"
+      },
+      "measurement_sha256": "9a0444fbb556c6707b21370ac8b665590522c8f1c72dafcbb0c7372b25e3ec29",
+      "comparisons": [
+        {
+          "energy_GeV": 1973.4559924072148,
+          "observed_pb": 0.11695323759237966,
+          "expected_pb": 0.11695323759237973,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.11695323064361157,
+          "zero_width_quadrature_pb": 0.1169532306436116,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 2631.274656542954,
+          "observed_pb": 0.07592922283139351,
+          "expected_pb": 0.07592922283139358,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.0759292187500211,
+          "zero_width_quadrature_pb": 0.07592921875001166,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "pvll_mu",
+      "process": "a a > mup mup~",
+      "width_parameter": "WMUP",
+      "width_GeV": 51.22916,
+      "table_sha256": {
+        "particles.py": "21ede55352833a08c63a029d83c8038d0460d1635833decd2a6c05fdf1950398",
+        "parameters.py": "37ab7c73763fbb5087a713b4816ae96f7fd9914eaa4407008fdd9ee459a8c16e"
+      },
+      "measurement_sha256": "a4d2f6d9f50cfeef19fd001eea05a0fa853d519e72c4b8036d305feb0ce6f35c",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.04809714354606375,
+          "expected_pb": 0.0480971435460638,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.048127259291312015,
+          "zero_width_quadrature_pb": 0.04812725929131202,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.04729639249029799,
+          "expected_pb": 0.04729639249029804,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.047322193066502524,
+          "zero_width_quadrature_pb": 0.04732219306650371,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quadruplet_ym1h",
+      "process": "a a > q4a4-- q4a4++",
+      "width_parameter": "WQ4A4",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "2db0994a4071c9d2a8e6c72ab9b2a0dfe2c9c97223a8cdf35a930f5767304d10",
+        "parameters.py": "1746b163d167bc172146da3fcdc4d74ec29d2a3f1c3eefb01e21e51bbe9d86bc"
+      },
+      "measurement_sha256": "09f2156c29b0160ae6ab976e1099083584cf223db51d83d40e6e7ff62260429f",
+      "comparisons": [
+        {
+          "energy_GeV": 750.0,
+          "observed_pb": 8.555957207344349,
+          "expected_pb": 8.55595720734436,
+          "relative_error": 1.2212453270876722e-15,
+          "born_pb": 8.555957207344358,
+          "zero_width_quadrature_pb": 8.55595720734436,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1000.0000000000002,
+          "observed_pb": 8.41283432293398,
+          "expected_pb": 8.412834322933996,
+          "relative_error": 1.887379141862766e-15,
+          "born_pb": 8.412834322933783,
+          "zero_width_quadrature_pb": 8.412834322933996,
+          "zero_width_relative_error": 2.531308496145357e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quadruplet_ym3h",
+      "process": "a a > q4b4--- q4b4+++",
+      "width_parameter": "WQ4B4",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "50d0ec33857c879b74b54b119cdd8542547b40ff8717934509ce0fdeeffc2930",
+        "parameters.py": "cc26be9d6ba09164ee5044e143037e3e2ee68067f804acebfe265bd1d44d5db6"
+      },
+      "measurement_sha256": "429d8a6910b86f43f2dbb9de7c5e1aa3b3b6e4458d7f372b52b68168bfd26c12",
+      "comparisons": [
+        {
+          "energy_GeV": 6500.0,
+          "observed_pb": 0.5766727814491522,
+          "expected_pb": 0.5766727814491529,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.5766727814491529,
+          "zero_width_quadrature_pb": 0.5766727814491529,
+          "zero_width_relative_error": 0.0,
+          "passed": true
+        },
+        {
+          "energy_GeV": 8666.666666666668,
+          "observed_pb": 0.5670262778678692,
+          "expected_pb": 0.56702627786787,
+          "relative_error": 1.3322676295501878e-15,
+          "born_pb": 0.5670262778678558,
+          "zero_width_quadrature_pb": 0.56702627786787,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quadruplet_ym5h",
+      "process": "a a > q4c4---- q4c4++++",
+      "width_parameter": "WQ4C4",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "01c28303ab034b11fc6bd7ae2c8f21535a5d072b41ba1bc80952444cba011871",
+        "parameters.py": "75a4d038b60a2b8c121777725c0796dbf2e12c27951276211e9cbc7dc4d11f6b"
+      },
+      "measurement_sha256": "f219bd2de533ffe2181a8d7fa02de327debf785bc5ee49a9b7a40430dd62870b",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 12.320578378575865,
+          "expected_pb": 12.320578378575878,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 12.320578378575876,
+          "zero_width_quadrature_pb": 12.320578378575878,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 12.114481425024941,
+          "expected_pb": 12.11448142502495,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 12.114481425024646,
+          "zero_width_quadrature_pb": 12.11448142502495,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quintuplet_dirac_y0",
+      "process": "a a > q5a1++ q5a1--",
+      "width_parameter": "WQ5A1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "10ebb9f4d2995680a4c1139d303d5c416637e235a5c6951bf35c61e2f420ae73",
+        "parameters.py": "8ed6e9f3204c7d3306e03896e822bc5aed4d032de00b75818fbd465fb0e8f206"
+      },
+      "measurement_sha256": "5bef94f98ffa7b78e7f94fd707a0dd308f73e87c628ff1785c77e71f17a01330",
+      "comparisons": [
+        {
+          "energy_GeV": 1497.5,
+          "observed_pb": 2.1461371307799917,
+          "expected_pb": 2.146137130779993,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 2.146137130779993,
+          "zero_width_quadrature_pb": 2.146137130779993,
+          "zero_width_relative_error": 0.0,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1996.6666666666672,
+          "observed_pb": 2.1102368417703903,
+          "expected_pb": 2.110236841770394,
+          "relative_error": 1.6653345369377348e-15,
+          "born_pb": 2.1102368417703414,
+          "zero_width_quadrature_pb": 2.110236841770394,
+          "zero_width_relative_error": 2.4868995751603507e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quintuplet_dirac_ym1",
+      "process": "a a > q5b5--- q5b5+++",
+      "width_parameter": "WQ5B5",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "3e03c445d580a7706ce8ef30dbc8ca59d7e4886b0a63c9c86387d9ac04a62c6d",
+        "parameters.py": "6ef1c9bd014d57f4c16636b794fde51e2d8120a3e9e3f96acf4b22910e25915c"
+      },
+      "measurement_sha256": "e8e81092ba7512690891928d360f56b0ff6696328239d0876be1412da94a2273",
+      "comparisons": [
+        {
+          "energy_GeV": 1000.0,
+          "observed_pb": 24.364425016226686,
+          "expected_pb": 24.36442501622671,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 24.364425016226708,
+          "zero_width_quadrature_pb": 24.36442501622671,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1333.3333333333337,
+          "observed_pb": 23.956860239917464,
+          "expected_pb": 23.956860239917514,
+          "relative_error": 2.1094237467877974e-15,
+          "born_pb": 23.956860239916907,
+          "zero_width_quadrature_pb": 23.956860239917514,
+          "zero_width_relative_error": 2.531308496145357e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quintuplet_dirac_ym2",
+      "process": "a a > q5c5---- q5c5++++",
+      "width_parameter": "WQ5C5",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "2544d393dcf24f963eae9edb98e4737dcd715230aeeef746e5e895dfb5316c0d",
+        "parameters.py": "10225885c5466282ce2db8fe1638a5eb0a5141153801331570b5185fdde16f38"
+      },
+      "measurement_sha256": "213f3f7c2ea6665fa50d579d9aba693551bcb059420d7d393a3bc5841e4eda4c",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 12.320578378575865,
+          "expected_pb": 12.320578378575878,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 12.320578378575876,
+          "zero_width_quadrature_pb": 12.320578378575878,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 12.114481425024941,
+          "expected_pb": 12.11448142502495,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 12.114481425024646,
+          "zero_width_quadrature_pb": 12.11448142502495,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quintuplet_dirac_ym3",
+      "process": "a a > q5d5----- q5d5+++++",
+      "width_parameter": "WQ5D5",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "7c8d12f86de7eaeae99981f4cf10da65fafd25da9283e9b1d0e5d027b7d53bf6",
+        "parameters.py": "dd2cdc51fec0971870d5dcef44d94210e680f981bacdfc2b05982e518da62404"
+      },
+      "measurement_sha256": "8e336c6a4a2512b4f6f0c62c2d71bc036de4b9fb3a9cf43ee8056ba78ee19db3",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 30.079537057069988,
+          "expected_pb": 30.079537057070013,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 30.079537057070002,
+          "zero_width_quadrature_pb": 30.079537057070013,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 29.5763706665648,
+          "expected_pb": 29.576370666564813,
+          "relative_error": 4.440892098500626e-16,
+          "born_pb": 29.576370666564074,
+          "zero_width_quadrature_pb": 29.576370666564813,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "quintuplet_majorana_y0",
+      "process": "a a > q5m++ q5m--",
+      "width_parameter": "WQ5M2",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "d9a90f1db34b294569c9d3a41c319f6583f8c8ffb5ae3b1e15af227281a53a9d",
+        "parameters.py": "adbce02b1b9254cd9232b10c2845ae981ea5a765fe0e671e93d516f6f8ff1df2"
+      },
+      "measurement_sha256": "4c7aa99d2d0dc9585193c990c795be681ccf8be2b775451d24c9e284ff791577",
+      "comparisons": [
+        {
+          "energy_GeV": 1000.0,
+          "observed_pb": 4.812725929131197,
+          "expected_pb": 4.812725929131203,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 4.812725929131202,
+          "zero_width_quadrature_pb": 4.812725929131203,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1333.3333333333337,
+          "observed_pb": 4.732219306650363,
+          "expected_pb": 4.732219306650372,
+          "relative_error": 2.1094237467877974e-15,
+          "born_pb": 4.732219306650253,
+          "zero_width_quadrature_pb": 4.732219306650372,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_doublet_y3h",
+      "process": "a a > s2d1++ s2d1--",
+      "width_parameter": "WS2D1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "a35d501f1954bb1d6256144bdb74440e58d23357d1eedeb8b986582711652540",
+        "parameters.py": "937bf99c6e88c9e86ac8eb20dee3e2868e55aa768dc0376c3227eec595a967bf"
+      },
+      "measurement_sha256": "972f77c76b07514a865ab4bf1eb0d52d84ad5efde5612861ed9262121545a559",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.14575286279051008,
+          "expected_pb": 0.14575286279051017,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.14575286279051014,
+          "zero_width_quadrature_pb": 0.14575286279051017,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.09462672336076751,
+          "expected_pb": 0.09462672336076758,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.09462672336077933,
+          "zero_width_quadrature_pb": 0.09462672336076758,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_quadruplet_y3h",
+      "process": "a a > s4a1+++ s4a1---",
+      "width_parameter": "WS4A1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "8343509f985f1d2001bc30328d2cbefff0a330d7f742552c96b7c674d863d0d8",
+        "parameters.py": "d7a755568fedc730b14d1580a90d810b4f509860e6fa34f9252328ce063b46cb"
+      },
+      "measurement_sha256": "179562a9b7f42f93c1ee0a5cb3967414c8edc734a05a825f0490bf22615450f8",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.7378738678769572,
+          "expected_pb": 0.7378738678769579,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.7378738678769575,
+          "zero_width_quadrature_pb": 0.7378738678769579,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.47904778701388556,
+          "expected_pb": 0.47904778701388584,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.47904778701394535,
+          "zero_width_quadrature_pb": 0.47904778701388584,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_quintuplet_y2",
+      "process": "a a > s5a1++++ s5a1----",
+      "width_parameter": "WS5A1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "81ac57516c0caf62101ef9b8213b0eed1377389d0abda7cf30e799d79346194f",
+        "parameters.py": "ebf2ea1e36579e677cc629b07ed80e4ab29ddfd73acb38f8e368d426fe331eac"
+      },
+      "measurement_sha256": "606f772a281117dc85347960c18d6a6f51550c245c737c3084634e4eed3b4ed4",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 2.3320458046481614,
+          "expected_pb": 2.3320458046481627,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 2.3320458046481622,
+          "zero_width_quadrature_pb": 2.3320458046481627,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 1.5140275737722801,
+          "expected_pb": 1.5140275737722813,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 1.5140275737724693,
+          "zero_width_quadrature_pb": 1.5140275737722813,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_septuplet_y0",
+      "process": "a a > s7a1+++ s7a1---",
+      "width_parameter": "WS7A1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "f88fdda78c81f7ff984df0d6b6f583d74fb7aaabb184ceeb471dcc95c845c822",
+        "parameters.py": "db398bd7e1c37c61a235b60c906d8378da2a7c9c3d5ff16387638bff40d20d5a"
+      },
+      "measurement_sha256": "124bdc172ddee5cb562b3df5833d6d0bf997be8c1603279511ca19aff0e5b216",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.7378738678769572,
+          "expected_pb": 0.7378738678769579,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.7378738678769575,
+          "zero_width_quadrature_pb": 0.7378738678769579,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.47904778701388556,
+          "expected_pb": 0.47904778701388584,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.47904778701394535,
+          "zero_width_quadrature_pb": 0.47904778701388584,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_sextuplet_y1h",
+      "process": "a a > s6a1+++ s6a1---",
+      "width_parameter": "WS6A1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "1d5076c91fda4f45521e7efa5ab7fdb35afc464590f2a52c4cb058760656a343",
+        "parameters.py": "f280d228dfe452d63a9fde2394f4ac79aa3d886cf6afd48f96eef2e593cb77d2"
+      },
+      "measurement_sha256": "753a748cd07ae9a132e55c4dd4d61c629c3a6e996d2fa7c4259ae1cb762b6560",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.7378738678769572,
+          "expected_pb": 0.7378738678769579,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.7378738678769575,
+          "zero_width_quadrature_pb": 0.7378738678769579,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.47904778701388556,
+          "expected_pb": 0.47904778701388584,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.47904778701394535,
+          "zero_width_quadrature_pb": 0.47904778701388584,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_singlet_y3",
+      "process": "a a > s1y3+++ s1y3---",
+      "width_parameter": "WS1Y3",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "502b4886e7d9322d5f512a4ff8e50e52e33649a4527253677f879c9d68c6c4d6",
+        "parameters.py": "2f7312fe4849ba2b1e52a6d4108b1193b2b75dda1503d19898a92b2e3f99e2d5"
+      },
+      "measurement_sha256": "cea1e3f057843f2c90eed849020058d492304a208e1667c40deebbc4c2183b6c",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.7378738678769572,
+          "expected_pb": 0.7378738678769579,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.7378738678769575,
+          "zero_width_quadrature_pb": 0.7378738678769579,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.47904778701388556,
+          "expected_pb": 0.47904778701388584,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.47904778701394535,
+          "zero_width_quadrature_pb": 0.47904778701388584,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_singlet_y4",
+      "process": "a a > s1y4++++ s1y4----",
+      "width_parameter": "WS1Y4",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "e0d2a6c97cadf56300068b356a6bfd824991c9df4a64a2d0ee462cfd8de130e1",
+        "parameters.py": "80bba084607529e28bc171b54d04a886f282712edf84126c19ff309c689a8f46"
+      },
+      "measurement_sha256": "517cd758652b26df30afb68dbec6af3ae826121c8da8d3870d630c3c1d60515e",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 2.3320458046481614,
+          "expected_pb": 2.3320458046481627,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 2.3320458046481622,
+          "zero_width_quadrature_pb": 2.3320458046481627,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 1.5140275737722801,
+          "expected_pb": 1.5140275737722813,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 1.5140275737724693,
+          "zero_width_quadrature_pb": 1.5140275737722813,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_singlet_y5",
+      "process": "a a > s1y5+++++ s1y5-----",
+      "width_parameter": "WS1Y5",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "8027ceecf3001ad69cbfb53aae6ec01daff618a3e964610ebfbbd090182691d3",
+        "parameters.py": "8ced9572019d7953126adfde4644ec85bbd37d539ef2167b42bbb23137a1c547"
+      },
+      "measurement_sha256": "f4e3681b2530dfcc1f69abb6e897344e3846ccd8511efc7b4145486a523658c0",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 5.693471202754298,
+          "expected_pb": 5.693471202754302,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 5.693471202754301,
+          "zero_width_quadrature_pb": 5.693471202754302,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 3.6963563812799807,
+          "expected_pb": 3.6963563812799833,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 3.6963563812804416,
+          "zero_width_quadrature_pb": 3.6963563812799833,
+          "zero_width_relative_error": 1.2401191185062999e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_singlet_y6",
+      "process": "a a > s1y6++++++ s1y6------",
+      "width_parameter": "WS1Y6",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "a8254b4c93541a83e628c43949788941972f301f670382167fc87fed1ffda7f5",
+        "parameters.py": "6227311c565a1fc1ac1a9ef32703c31160969525c7378ca70bf8d39ed6330c17"
+      },
+      "measurement_sha256": "41a11b14c1fabdc264af0ec203c6fa45c86385df59d3bcfeb329f6816fdac4f1",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 11.805981886031315,
+          "expected_pb": 11.805981886031326,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 11.80598188603132,
+          "zero_width_quadrature_pb": 11.805981886031326,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 7.664764592222169,
+          "expected_pb": 7.664764592222173,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 7.664764592223126,
+          "zero_width_quadrature_pb": 7.664764592222173,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_singlet_y7",
+      "process": "a a > s1y7+++++++ s1y7-------",
+      "width_parameter": "WS1Y7",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "cdcd5d4fca0646b8b585e153ca203b1d8aed25e39419dcde1af6e631a0ffd617",
+        "parameters.py": "0b028b4575c3855dcf81e5b6e2b8cc920853b88bda92f6fce52884ac91fc6e00"
+      },
+      "measurement_sha256": "a9634ba9e406b939c1ed7dad86d8a1c2ded58ff3f3347813109507df220591c8",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 21.872038972500917,
+          "expected_pb": 21.872038972500935,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 21.87203897250093,
+          "zero_width_quadrature_pb": 21.872038972500935,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 14.199922674325174,
+          "expected_pb": 14.199922674325187,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 14.199922674326949,
+          "zero_width_quadrature_pb": 14.199922674325187,
+          "zero_width_relative_error": 1.241229341530925e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "scalar_singlet_y8",
+      "process": "a a > s1y8++++++++ s1y8--------",
+      "width_parameter": "WS1Y8",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "9e55b6c84ec53f0051c8f031f13fc16549967019888e3a450fb6c8ba344e7d89",
+        "parameters.py": "7aeba64818ac58ddf6d159cace4ab3c6c46f30919b01e22fbb4e77b4fd122869"
+      },
+      "measurement_sha256": "c516c3f0db9db975274d3d54f84efdf78cb287a32e12a2f794bc3e4007481e58",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 37.31273287437058,
+          "expected_pb": 37.3127328743706,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 37.312732874370596,
+          "zero_width_quadrature_pb": 37.3127328743706,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 24.224441180356482,
+          "expected_pb": 24.2244411803565,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 24.22444118035951,
+          "zero_width_quadrature_pb": 24.2244411803565,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "sextet_dirac_ym1h",
+      "process": "a a > x6c6--- x6c6+++",
+      "width_parameter": "WX6C6",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "756dc9a0be95060a9067002171fb0c01aec56b0ac06104120fd52bafb13285a1",
+        "parameters.py": "060c7d7b13a99abef21b03a2c6d0b46d477ec55d75faca3d88b466bf2b1806bb"
+      },
+      "measurement_sha256": "bd65178f5677e55d2e93cb0423c84ade2f7f4732f0b70e04a7ffc6050a0c6955",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 3.8983080025962704,
+          "expected_pb": 3.898308002596274,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 3.8983080025962735,
+          "zero_width_quadrature_pb": 3.898308002596274,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 3.8330976383867976,
+          "expected_pb": 3.8330976383868003,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 3.8330976383867044,
+          "zero_width_quadrature_pb": 3.8330976383868003,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "singlet_dirac_ym2",
+      "process": "a a > s1c-- s1c++",
+      "width_parameter": "WS1C1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "180ae9c1a2f0faf27c1a53f63dd36241dbb3eba19507e7742f267cb4df521964",
+        "parameters.py": "81ad9cf986ea5bfd80cdab6e0a9a5d3331f9b86b231069bfc350104aaba7260f"
+      },
+      "measurement_sha256": "865531ee027d52b80a7e7f8fbc4b7d60add08f11679f52d916c76ec1516f8169",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.7700361486609916,
+          "expected_pb": 0.7700361486609923,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.7700361486609922,
+          "zero_width_quadrature_pb": 0.7700361486609923,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.7571550890640588,
+          "expected_pb": 0.7571550890640594,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.7571550890640404,
+          "zero_width_quadrature_pb": 0.7571550890640594,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "singlet_dirac_ym3",
+      "process": "a a > s1d--- s1d+++",
+      "width_parameter": "WS1D1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "e8c173a4da294b816eb481b4c4745b11a9ff3b9ef547c1d5d2df8917bf3e955a",
+        "parameters.py": "0ba685c1a083883acb85de952546c89b1b4664c2c9be6d516b391d87a63c2f67"
+      },
+      "measurement_sha256": "c39ce676022500d5ace3ac4a75b2c01f4f4f4caa6e155bc839de25ad38014a77",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 3.8983080025962704,
+          "expected_pb": 3.898308002596274,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 3.8983080025962735,
+          "zero_width_quadrature_pb": 3.898308002596274,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 3.8330976383867976,
+          "expected_pb": 3.8330976383868003,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 3.8330976383867044,
+          "zero_width_quadrature_pb": 3.8330976383868003,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "singlet_dirac_ym4",
+      "process": "a a > s1e---- s1e++++",
+      "width_parameter": "WS1E1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "6aa736bec884b4a6d81c1da0f0d8ae86ddefa07bde87c638f867ee9d3136c24f",
+        "parameters.py": "4156858a4c8a69be74ac076b097248ed81b2f20c8bd73e97d965ef36f3701682"
+      },
+      "measurement_sha256": "71e98400a8815f90261f6390e38bb07dea2cf7f4accc116951d5dba0751b31ac",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 12.320578378575865,
+          "expected_pb": 12.320578378575878,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 12.320578378575876,
+          "zero_width_quadrature_pb": 12.320578378575878,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 12.114481425024941,
+          "expected_pb": 12.11448142502495,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 12.114481425024646,
+          "zero_width_quadrature_pb": 12.11448142502495,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "singlet_dirac_ym5",
+      "process": "a a > s1f----- s1f+++++",
+      "width_parameter": "WS1F1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "5720f4db9f81586ebd2c169ca5339e2361d87be4218cb9b43d62c61d8de037aa",
+        "parameters.py": "8060a9f46fa6e4542158d51d564995e34e5ac8a0c6bc2e513575437b177f4185"
+      },
+      "measurement_sha256": "fe566d1aeaf7a925613be8dde2dc270401de9db8d83f58254659fb43b033491a",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 30.079537057069988,
+          "expected_pb": 30.079537057070013,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 30.079537057070002,
+          "zero_width_quadrature_pb": 30.079537057070013,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 29.5763706665648,
+          "expected_pb": 29.576370666564813,
+          "relative_error": 4.440892098500626e-16,
+          "born_pb": 29.576370666564074,
+          "zero_width_quadrature_pb": 29.576370666564813,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "singlet_dirac_ym6",
+      "process": "a a > s1g------ s1g++++++",
+      "width_parameter": "WS1G1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "ae538a8e9b797c1ea597ed644f2b563748ac8570b3b1e6ba3f5fd1fa5af587ec",
+        "parameters.py": "12186ee42686439189729c215e55950d1b551f56e83460473f6183ac892cd540"
+      },
+      "measurement_sha256": "485ca623d3a6c6f368e611b3593788d1804e4f0dc8407298058abadf2f2309e3",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 62.37292804154033,
+          "expected_pb": 62.37292804154038,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 62.372928041540376,
+          "zero_width_quadrature_pb": 62.37292804154038,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 61.32956221418876,
+          "expected_pb": 61.329562214188805,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 61.32956221418727,
+          "zero_width_quadrature_pb": 61.329562214188805,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "singlet_dirac_ym7",
+      "process": "a a > s1h------- s1h+++++++",
+      "width_parameter": "WS1H1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "4f72d9342faeced9727607cf9b4ae27356d57a316363045d4f9a1b0aa533872a",
+        "parameters.py": "abf8b037b69e00e4dc2fc205abd21dcbeb934ada87d5274c9fe68ad2ef52e705"
+      },
+      "measurement_sha256": "4bae7332dd254435f4ab13da8b3a0e2014697bd21fde7db6b6b57043ee435d25",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 115.55354955844005,
+          "expected_pb": 115.5535495584402,
+          "relative_error": 1.2212453270876722e-15,
+          "born_pb": 115.55354955844015,
+          "zero_width_quadrature_pb": 115.5535495584402,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 113.62058555267532,
+          "expected_pb": 113.62058555267541,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 113.62058555267258,
+          "zero_width_quadrature_pb": 113.62058555267541,
+          "zero_width_relative_error": 2.4868995751603507e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "singlet_dirac_ym8",
+      "process": "a a > s1k-------- s1k++++++++",
+      "width_parameter": "WS1K1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "724da1a5814107f569bf97f98a8e5b8aac5678cb075ab8d55bc76fb3e4416672",
+        "parameters.py": "93e3cb623d304ecd6f0a516ab5195f02711e51d76f8df440d9900c27a7306536"
+      },
+      "measurement_sha256": "09a97d53121a8ac2eb62232081f7eff5f09854bb4f88b5727bc7e9e5bd670d59",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 197.12925405721384,
+          "expected_pb": 197.12925405721404,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 197.129254057214,
+          "zero_width_quadrature_pb": 197.12925405721404,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 193.83170280039906,
+          "expected_pb": 193.8317028003992,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 193.83170280039434,
+          "zero_width_quadrature_pb": 193.8317028003992,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "triplet_dirac_y0",
+      "process": "a a > q3n1+ q3n1-",
+      "width_parameter": "WQ3N1",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "7ebc4b13482a013e3357c67a3f2b32012bef324b2aefffea8fd26ae6fa2e025b",
+        "parameters.py": "cccd511caa6c68118922e5e3f0fd8c2b11a935f91d9c3d65bde378f15efabaed"
+      },
+      "measurement_sha256": "530b182c013ce1fb55cbdc49a60bfa60a4cb26e2f0cc7143b4896a4c2d23c6e5",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.04812725929131197,
+          "expected_pb": 0.04812725929131202,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.048127259291312015,
+          "zero_width_quadrature_pb": 0.04812725929131202,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.047322193066503676,
+          "expected_pb": 0.04732219306650371,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.047322193066502524,
+          "zero_width_quadrature_pb": 0.04732219306650371,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "triplet_dirac_ym2",
+      "process": "a a > q3c3--- q3c3+++",
+      "width_parameter": "WQ3C3",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "1d9a23221378b6a71e0d23b2bc8f878bf15646676687f504c2d4ffd9d5a0b8db",
+        "parameters.py": "cb87cf33707f4553e0ceceadbba6eed5d08f893d11d86f1ce9f26d01ffc28f0d"
+      },
+      "measurement_sha256": "2c28d16f2d10e53ce28ac99867173093ece663bbb8333f01d247cf71e4c2cdf6",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 3.8983080025962704,
+          "expected_pb": 3.898308002596274,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 3.8983080025962735,
+          "zero_width_quadrature_pb": 3.898308002596274,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 3.8330976383867976,
+          "expected_pb": 3.8330976383868003,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 3.8330976383867044,
+          "zero_width_quadrature_pb": 3.8330976383868003,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "triplet_dirac_ym3",
+      "process": "a a > q3f3---- q3f3++++",
+      "width_parameter": "WQ3F3",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "a4ecd4ca7c153210b96344730fa8251478db108db294ada39b5b2c7ba6c1b02e",
+        "parameters.py": "476945f3b7ce966662c265ea451d9e3f1527699fc7e821b59709a8ac79718950"
+      },
+      "measurement_sha256": "6c63e66ae58eae68935f5859699c5e61bb218369e351ed095fa7ad919ad03ed8",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 12.320578378575865,
+          "expected_pb": 12.320578378575878,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 12.320578378575876,
+          "zero_width_quadrature_pb": 12.320578378575878,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 12.114481425024941,
+          "expected_pb": 12.11448142502495,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 12.114481425024646,
+          "zero_width_quadrature_pb": 12.11448142502495,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "triplet_ym1_min",
+      "process": "a a > x3t3-- x3t3++",
+      "width_parameter": "WX3T3",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "06ce5f051e2ba3112cd25962be58b0acf07d000feff821ecd79a2d72d0ffbc31",
+        "parameters.py": "37c267e2553f1070604d69984eb7c395016be4e5d90f85292d7cdb46c517a4c7"
+      },
+      "measurement_sha256": "1590f01c0a1ad8afa4e15e8d24e825f1a156c4e84ab6411416b87768ce0145e0",
+      "comparisons": [
+        {
+          "energy_GeV": 1491.9999999999998,
+          "observed_pb": 2.1619890214886897,
+          "expected_pb": 2.161989021488692,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 2.1619890214886928,
+          "zero_width_quadrature_pb": 2.161989021488692,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1989.3333333333337,
+          "observed_pb": 2.12582356421485,
+          "expected_pb": 2.1258235642148526,
+          "relative_error": 1.2212453270876722e-15,
+          "born_pb": 2.1258235642147993,
+          "zero_width_quadrature_pb": 2.1258235642148526,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "triplet_ym1_tau",
+      "process": "a a > sl2-- sl2++",
+      "width_parameter": "WX2",
+      "width_GeV": 0.00024466244225,
+      "table_sha256": {
+        "particles.py": "374fcce310fe9e1d558715ae6910a681419eef73ddec95f6d9b878ff120dde06",
+        "parameters.py": "6a80191a13d14f77ce34ac2ef5e1d559bb7bf680dcfe61cc933d1e9ec08badd1"
+      },
+      "measurement_sha256": "adf88db6811b0814124331d700d98cdf4bfb2f76cb2d46759bab89818a9d1582",
+      "comparisons": [
+        {
+          "energy_GeV": 500.0,
+          "observed_pb": 19.250903716517918,
+          "expected_pb": 19.250903716517932,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 19.250903716524807,
+          "zero_width_quadrature_pb": 19.25090371652481,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 666.6666666666669,
+          "observed_pb": 18.928877226595564,
+          "expected_pb": 18.928877226595603,
+          "relative_error": 2.1094237467877974e-15,
+          "born_pb": 18.928877226601013,
+          "zero_width_quadrature_pb": 18.92887722660149,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_fib",
+      "process": "a a > pla pla~",
+      "width_parameter": "WPLA",
+      "width_GeV": 1.9604362523710142,
+      "table_sha256": {
+        "particles.py": "1be15e1ad2099e3087e1f8f923ea2ef423de2009ac4e9ccc8ee1d010ca2b8ce9",
+        "parameters.py": "65a7a8ea745255d5f124f82ac2f8fa256caa626bab166af280e366088a266f75"
+      },
+      "measurement_sha256": "db4aa02846a8ade06744a313a7975891e313be327b250f874ccd5881009e4ead",
+      "comparisons": [
+        {
+          "energy_GeV": 3500.0,
+          "observed_pb": 0.0027542118256103335,
+          "expected_pb": 0.002754211825610336,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.002754211315013419,
+          "zero_width_quadrature_pb": 0.0027542113150134198,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 4666.666666666668,
+          "observed_pb": 0.001788109206944758,
+          "expected_pb": 0.0017881092069447597,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.0017881089070442048,
+          "zero_width_quadrature_pb": 0.001788108907043983,
+          "zero_width_relative_error": 1.2401191185062999e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_fiib",
+      "process": "a a > pla pla~",
+      "width_parameter": "WPLA",
+      "width_GeV": 3.9208725047420283,
+      "table_sha256": {
+        "particles.py": "a0bae95b9649ad4cfa2495ca5a394b3796037b95136535cbe163f5b2631c2bd6",
+        "parameters.py": "3baf5bb8df54d8d192182fbe61a9e699e7ac715798f9d4b8da8a50238d6a3565"
+      },
+      "measurement_sha256": "3c64decdf76248809e0543c9125ddc16624dd41de30cbafd54f41153863888d2",
+      "comparisons": [
+        {
+          "energy_GeV": 3500.0,
+          "observed_pb": 0.0027542133573981668,
+          "expected_pb": 0.002754213357398168,
+          "relative_error": 4.440892098500626e-16,
+          "born_pb": 0.002754211315013419,
+          "zero_width_quadrature_pb": 0.0027542113150134198,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 4666.666666666668,
+          "observed_pb": 0.0017881101066452411,
+          "expected_pb": 0.0017881101066452435,
+          "relative_error": 1.3322676295501878e-15,
+          "born_pb": 0.0017881089070442048,
+          "zero_width_quadrature_pb": 0.001788108907043983,
+          "zero_width_relative_error": 1.2401191185062999e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_fiiiam32",
+      "process": "a a > pqa pqa~",
+      "width_parameter": "WPQA",
+      "width_GeV": 1.876986436330314,
+      "table_sha256": {
+        "particles.py": "7466a8f156875e73d2f85abf3ef69982ad9a28d0fd6fc3efc7556d763354beab",
+        "parameters.py": "634474d7df2a2889e70d8edab4944299a241fcb5b55255db408d6c427400fa1b"
+      },
+      "measurement_sha256": "e6623f475021f238fb10c33f68648f081a6ad5271330841d02b1051fbed42dbc",
+      "comparisons": [
+        {
+          "energy_GeV": 3500.0,
+          "observed_pb": 0.7050782164650001,
+          "expected_pb": 0.7050782164650008,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.7050780966434352,
+          "zero_width_quadrature_pb": 0.7050780966434355,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 4666.666666666668,
+          "observed_pb": 0.45775595058084956,
+          "expected_pb": 0.4577559505808501,
+          "relative_error": 1.2212453270876722e-15,
+          "born_pb": 0.4577558802033164,
+          "zero_width_quadrature_pb": 0.45775588020325964,
+          "zero_width_relative_error": 1.2401191185062999e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_fiiiap12",
+      "process": "a a > pqa pqa~",
+      "width_parameter": "WPQA",
+      "width_GeV": 1.876986436330314,
+      "table_sha256": {
+        "particles.py": "a1cb4c747d705259393f26f1b4353a8c893c6ad8f4a4d3c0fb937cdd5be7845a",
+        "parameters.py": "bdc00164a45c6ca574d0a646c472bb0713815621553052dc063117868009d9dd"
+      },
+      "measurement_sha256": "5762359d5fc86119d4ec960b655724f2f9d5f602071a7fbe7e7617ceafa30cf4",
+      "comparisons": [
+        {
+          "energy_GeV": 3500.0,
+          "observed_pb": 0.0027542117830664068,
+          "expected_pb": 0.0027542117830664094,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.002754211315013419,
+          "zero_width_quadrature_pb": 0.0027542113150134198,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 4666.666666666668,
+          "observed_pb": 0.0017881091819564436,
+          "expected_pb": 0.0017881091819564458,
+          "relative_error": 1.2212453270876722e-15,
+          "born_pb": 0.0017881089070442048,
+          "zero_width_quadrature_pb": 0.001788108907043983,
+          "zero_width_relative_error": 1.2401191185062999e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_fiiibm56",
+      "process": "a a > pla pla~",
+      "width_parameter": "WPLA",
+      "width_GeV": 1.9604362523710142,
+      "table_sha256": {
+        "particles.py": "e73177ed3e2b7059508708523de2a5c4a2da9666e34324c77a72ee4a6cea6541",
+        "parameters.py": "ba72ab223fb9fc2b7b4f9aaf0deeea461d210e1dabf0a5bfe0aa6334c1b38a2a"
+      },
+      "measurement_sha256": "1e46a6b22ca8a6cc3b155e1422aeb5975a66bef222f79ab8c15e40808dabae9f",
+      "comparisons": [
+        {
+          "energy_GeV": 3500.0,
+          "observed_pb": 0.0027542118256103335,
+          "expected_pb": 0.002754211825610336,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.002754211315013419,
+          "zero_width_quadrature_pb": 0.0027542113150134198,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 4666.666666666668,
+          "observed_pb": 0.001788109206944758,
+          "expected_pb": 0.0017881092069447597,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.0017881089070442048,
+          "zero_width_quadrature_pb": 0.001788108907043983,
+          "zero_width_relative_error": 1.2401191185062999e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_fiiibp76",
+      "process": "a a > pla pla~",
+      "width_parameter": "WPLA",
+      "width_GeV": 1.9604362523710142,
+      "table_sha256": {
+        "particles.py": "a756b095bf8e31893191d4cdf0de8b047916c91de4fa9cea303d41d7391a804b",
+        "parameters.py": "994cc32d35563467296d0e13f38ae01411dcb94f1349facaae0cc5e776832a57"
+      },
+      "measurement_sha256": "4ee11bc725ddfb9f1f5f16bf22989fb56cb37a287516239742ce66ef7ae6c386",
+      "comparisons": [
+        {
+          "energy_GeV": 3500.0,
+          "observed_pb": 0.7050782273562454,
+          "expected_pb": 0.705078227356246,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.7050780966434352,
+          "zero_width_quadrature_pb": 0.7050780966434355,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 4666.666666666668,
+          "observed_pb": 0.45775595697785804,
+          "expected_pb": 0.4577559569778585,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.4577558802033164,
+          "zero_width_quadrature_pb": 0.45775588020325964,
+          "zero_width_relative_error": 1.2401191185062999e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_siib",
+      "process": "a a > phu phu~",
+      "width_parameter": "WPHU",
+      "width_GeV": 4.768348128371919,
+      "table_sha256": {
+        "particles.py": "6b43c454e763bc512e62994074378f0a5e9c0adb28dcd04822d0386623c4de14",
+        "parameters.py": "ded8574856a722532d6bd2bc3d4d8f8a27fb61c0778dd76de49770b0163673a0"
+      },
+      "measurement_sha256": "fe18e51fe1adcf64356dc99ce9d24763171a89bf29c5101f6d3fc8000481e7f7",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.005398265781717009,
+          "expected_pb": 0.0053982657817170125,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 0.005398254177426301,
+          "zero_width_quadrature_pb": 0.005398254177426303,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.003504700273621782,
+          "expected_pb": 0.0035047002736217857,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.0035046934578066417,
+          "zero_width_quadrature_pb": 0.0035046934578062067,
+          "zero_width_relative_error": 1.241229341530925e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_siiib",
+      "process": "a a > phu phu~",
+      "width_parameter": "WPHU",
+      "width_GeV": 7.326400039677605,
+      "table_sha256": {
+        "particles.py": "01990056e4f2efd291dee04e5c3954f2c27d38a9a0d648503717d149c66e25b1",
+        "parameters.py": "10eb8473e4a2558bf4cbef356e6546215f2559d8600009d7d803d39d710bf287"
+      },
+      "measurement_sha256": "f965d817bf7403446afa6f59018af7bd4974ba5df0b641d2891e19b7e1d3360a",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.005398281571756461,
+          "expected_pb": 0.0053982815717564655,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.005398254177426301,
+          "zero_width_quadrature_pb": 0.005398254177426303,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.003504709547940135,
+          "expected_pb": 0.003504709547940138,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.0035046934578066417,
+          "zero_width_quadrature_pb": 0.0035046934578062067,
+          "zero_width_relative_error": 1.241229341530925e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_acfm21_svib",
+      "process": "a a > phu phu~",
+      "width_parameter": "WPHU",
+      "width_GeV": 4.768348128371919,
+      "table_sha256": {
+        "particles.py": "76c49089207b4230ae62990a150851d0a69cd85026048d8e5ddd23897741a3d2",
+        "parameters.py": "6218ba394aed758f5059b3091acbcf2d3b0a189f66feeac3ab719d30d627902f"
+      },
+      "measurement_sha256": "efb3f47de6ca61f69e9cbbc4169f815122c1a328955e2996dc58e6a4d3dbda8a",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.0,
+          "observed_pb": 0.005398265781717009,
+          "expected_pb": 0.0053982657817170125,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 0.005398254177426301,
+          "zero_width_quadrature_pb": 0.005398254177426303,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.333333333334,
+          "observed_pb": 0.003504700273621782,
+          "expected_pb": 0.0035047002736217857,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.0035046934578066417,
+          "zero_width_quadrature_pb": 0.0035046934578062067,
+          "zero_width_relative_error": 1.241229341530925e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_ahcm16_b_ic",
+      "process": "a a > qpu qpu~",
+      "width_parameter": "WQPU",
+      "width_GeV": 0.573177071376058,
+      "table_sha256": {
+        "particles.py": "ac0944129274da92ea3a39b0dea01791f9201aaecbe362e69bfd058c254e1bd2",
+        "parameters.py": "443dc9ad86f2beb2ead79e77e004612fcd09f72864b5dafac7808d88c74dc511"
+      },
+      "measurement_sha256": "3c6df39a239c05da5dfcfb88052fccf78918f2fe9c7d9dab4478671b8fe08c0e",
+      "comparisons": [
+        {
+          "energy_GeV": 3000.0,
+          "observed_pb": 0.01980545542011687,
+          "expected_pb": 0.019805455420116892,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.01980545649848231,
+          "zero_width_quadrature_pb": 0.019805456498482314,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 4000.000000000001,
+          "observed_pb": 0.019474152601298943,
+          "expected_pb": 0.019474152601298977,
+          "relative_error": 1.7763568394002505e-15,
+          "born_pb": 0.01947415352530968,
+          "zero_width_quadrature_pb": 0.01947415352531018,
+          "zero_width_relative_error": 2.5757174171303632e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_ll3",
+      "process": "a a > f- f+",
+      "width_parameter": "WFM",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "7b01793ed11df2009a3d61ca71bd1f59688ab4f615c5593dc3d92d3c1d6ce627",
+        "parameters.py": "ce5119be243d996e1691c2e1d9efeea2c248de940f63ddaf0aba6ace003dc062"
+      },
+      "measurement_sha256": "3fff446b4a9f362275db05ddb6a33d385c455cdde24e8319e103b128923b7824",
+      "comparisons": [
+        {
+          "energy_GeV": 500.0,
+          "observed_pb": 1.2031814822827998,
+          "expected_pb": 1.2031814822828006,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 1.2031814822828004,
+          "zero_width_quadrature_pb": 1.2031814822828006,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 666.6666666666669,
+          "observed_pb": 1.1830548266625907,
+          "expected_pb": 1.183054826662593,
+          "relative_error": 2.1094237467877974e-15,
+          "born_pb": 1.1830548266625633,
+          "zero_width_quadrature_pb": 1.183054826662593,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_ll4",
+      "process": "a a > f- f+",
+      "width_parameter": "WFM",
+      "width_GeV": 5.2640497427644375,
+      "table_sha256": {
+        "particles.py": "b0e063a6c03f09b2bbdb44ac72bf70e3e4811a565e6dbff1295edf271f910367",
+        "parameters.py": "cfec4846a7c9b6a7a4332327bfeecbcb6fc10dcc4408c34157fbdce54c77d645"
+      },
+      "measurement_sha256": "eddcf8cba40fab88be33c4f2e9fd31080c754ca0c32ffac89d0a44bba7a96827",
+      "comparisons": [
+        {
+          "energy_GeV": 1250.0,
+          "observed_pb": 0.19250394502604637,
+          "expected_pb": 0.19250394502604656,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.19250903716524806,
+          "zero_width_quadrature_pb": 0.1925090371652481,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1666.666666666667,
+          "observed_pb": 0.18928440903345667,
+          "expected_pb": 0.1892844090334568,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.1892887722660101,
+          "zero_width_quadrature_pb": 0.18928877226601484,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_ll7",
+      "process": "a a > f++ f--",
+      "width_parameter": "WFPP",
+      "width_GeV": 5.2640497427644375,
+      "table_sha256": {
+        "particles.py": "21796a4fae0cf8d3a91c3baf1ed2c183d24827d780ede58ed61a7f88ed79cc5c",
+        "parameters.py": "46c0bb3182a9f0c1ac1a56449e7396c4de9a509c860515e965492b9496ea17c7"
+      },
+      "measurement_sha256": "842bfdcef62429961b2524f65cd9b74a78b85cc244a37c619c9b5fa86b188911",
+      "comparisons": [
+        {
+          "energy_GeV": 1250.0,
+          "observed_pb": 3.080063120416742,
+          "expected_pb": 3.080063120416745,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 3.080144594643969,
+          "zero_width_quadrature_pb": 3.0801445946439694,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1666.666666666667,
+          "observed_pb": 3.0285505445353067,
+          "expected_pb": 3.028550544535309,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 3.0286203562561615,
+          "zero_width_quadrature_pb": 3.0286203562562375,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_rr3",
+      "process": "a a > f- f+",
+      "width_parameter": "WFM",
+      "width_GeV": 3.509366495176292,
+      "table_sha256": {
+        "particles.py": "5a43275c3d0db323656d8a928eedb1c9914b8945e11321e5bfbe3ae1d073ded0",
+        "parameters.py": "c303e0952af7c9d87e4e3c48129f548be4ceb195759b8c42499bcb1b4a179420"
+      },
+      "measurement_sha256": "edc5e3024628dd4f2148443c533e623a486a675df653a4e2953f231dfcf7ceca",
+      "comparisons": [
+        {
+          "energy_GeV": 1250.0,
+          "observed_pb": 0.19250677394357538,
+          "expected_pb": 0.19250677394357563,
+          "relative_error": 1.3322676295501878e-15,
+          "born_pb": 0.19250903716524806,
+          "zero_width_quadrature_pb": 0.1925090371652481,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1666.666666666667,
+          "observed_pb": 0.18928683300189636,
+          "expected_pb": 0.18928683300189647,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.1892887722660101,
+          "zero_width_quadrature_pb": 0.18928877226601484,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_rr4",
+      "process": "a a > f+ f-",
+      "width_parameter": "WFP",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "77200ff2d7d48b1acc501012bd1974d900d3a9001b6cad60bc990501b8a001f1",
+        "parameters.py": "da80c2ec0cd067b0fc3bd58c1a2a650a1e991a1581dca9b4ea4489ea10f5e001"
+      },
+      "measurement_sha256": "7a29f7db9556a4529f80d6988bd48ff2ad73789d4e1193934f5a7baaca42416b",
+      "comparisons": [
+        {
+          "energy_GeV": 500.0,
+          "observed_pb": 1.2031814822827998,
+          "expected_pb": 1.2031814822828006,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 1.2031814822828004,
+          "zero_width_quadrature_pb": 1.2031814822828006,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 666.6666666666669,
+          "observed_pb": 1.1830548266625907,
+          "expected_pb": 1.183054826662593,
+          "relative_error": 2.1094237467877974e-15,
+          "born_pb": 1.1830548266625633,
+          "zero_width_quadrature_pb": 1.183054826662593,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_rr5",
+      "process": "a a > f-- f++",
+      "width_parameter": "WFMM",
+      "width_GeV": 3.509366495176292,
+      "table_sha256": {
+        "particles.py": "6eacf5fc170c4563323407961900f288215249d25e6f7e81d3737297bb37b1cd",
+        "parameters.py": "9744b494b7fdc6933da847145c433897bd86445ff4dcbb01f2f413529724624d"
+      },
+      "measurement_sha256": "ee6d56663150dc78c18966f7949c5e6b76462a49664b01eb6e1fbcd336e90b2a",
+      "comparisons": [
+        {
+          "energy_GeV": 1250.0,
+          "observed_pb": 3.080108383097206,
+          "expected_pb": 3.08010838309721,
+          "relative_error": 1.3322676295501878e-15,
+          "born_pb": 3.080144594643969,
+          "zero_width_quadrature_pb": 3.0801445946439694,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1666.666666666667,
+          "observed_pb": 3.0285893280303418,
+          "expected_pb": 3.0285893280303435,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 3.0286203562561615,
+          "zero_width_quadrature_pb": 3.0286203562562375,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_rr7",
+      "process": "a a > f+ f-",
+      "width_parameter": "WFP",
+      "width_GeV": 7.018732990352584,
+      "table_sha256": {
+        "particles.py": "14e6b27fcf56e3377a12fc6d0f3a2c4c56162bdc23768057e90d1de4b3a91207",
+        "parameters.py": "98af25e8a6aa8d3c66de10fb2766d7c157f133aca3dca5fd2b9198e205f84311"
+      },
+      "measurement_sha256": "e8f983f411b0db98c09a236d82f8ee7bcb9f62258f7d17d9034efe74a95659df",
+      "comparisons": [
+        {
+          "energy_GeV": 1250.0,
+          "observed_pb": 0.19249998474600336,
+          "expected_pb": 0.19249998474600352,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.19250903716524806,
+          "zero_width_quadrature_pb": 0.1925090371652481,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1666.666666666667,
+          "observed_pb": 0.18928101568614097,
+          "expected_pb": 0.1892810156861411,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.1892887722660101,
+          "zero_width_quadrature_pb": 0.18928877226601484,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_rr8",
+      "process": "a a > f++ f--",
+      "width_parameter": "WFPP",
+      "width_GeV": 0.0,
+      "table_sha256": {
+        "particles.py": "a44b18a1b4144f6e4ff69938283b98f48dda5130fc40351f1de887884e39002a",
+        "parameters.py": "f4c8cf7387b3a1b27316bcd63eda03ea6e1bd9bf2a1da23613d4f5a88a900aef"
+      },
+      "measurement_sha256": "0c3c85663cbadb860031faa05843b0bdfeb6112105f4970f6b3020744249f24c",
+      "comparisons": [
+        {
+          "energy_GeV": 500.0,
+          "observed_pb": 19.250903716524796,
+          "expected_pb": 19.25090371652481,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 19.250903716524807,
+          "zero_width_quadrature_pb": 19.25090371652481,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 666.6666666666669,
+          "observed_pb": 18.92887722660145,
+          "expected_pb": 18.92887722660149,
+          "relative_error": 2.1094237467877974e-15,
+          "born_pb": 18.928877226601013,
+          "zero_width_quadrature_pb": 18.92887722660149,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_rr9",
+      "process": "a a > f3- f3+",
+      "width_parameter": "WFMMM",
+      "width_GeV": 3.509366495176292,
+      "table_sha256": {
+        "particles.py": "67efffc04583fa3d7050a02489efecf3d3876862d7ce9db66bf40772f79c5119",
+        "parameters.py": "8f4ad224f23fdad4cbaebc6957887fefeaadec713efab2cce7bd66844c87030e"
+      },
+      "measurement_sha256": "5a58b24c21c4b6adcf4020c2164cb8bd10a874b833b3f5f96d4b25ab56748e4f",
+      "comparisons": [
+        {
+          "energy_GeV": 1250.0,
+          "observed_pb": 15.593048689429606,
+          "expected_pb": 15.593048689429624,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 15.593232010385094,
+          "zero_width_quadrature_pb": 15.593232010385096,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1666.666666666667,
+          "observed_pb": 15.332233473153604,
+          "expected_pb": 15.332233473153616,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 15.332390553546817,
+          "zero_width_quadrature_pb": 15.332390553547201,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_slr10",
+      "process": "a a > sp1+ sp1-",
+      "width_parameter": "WSP1",
+      "width_GeV": 1.7595352470910381,
+      "table_sha256": {
+        "particles.py": "33c9ef6f728e6001e3a7317e9025c62a21c41fa4a8988b5a3ef95eb78b734333",
+        "parameters.py": "f5418a4e86146fce2e0888924ea3974f92c01053e339c9bb9a5c409b3c233064"
+      },
+      "measurement_sha256": "3d6e1493d5680f55517efdcecde97bc3c13ed5dd9f71efe069ae1ab03bf11b06",
+      "comparisons": [
+        {
+          "energy_GeV": 1235.1989856461926,
+          "observed_pb": 0.037316748570468294,
+          "expected_pb": 0.037316748570468336,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.03731670382636561,
+          "zero_width_quadrature_pb": 0.03731670382636562,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1646.9319808615903,
+          "observed_pb": 0.02422704551100173,
+          "expected_pb": 0.024227045511001757,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.02422701923041436,
+          "zero_width_quadrature_pb": 0.024227019230411352,
+          "zero_width_relative_error": 1.241229341530925e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_slr2",
+      "process": "a a > sp1+ sp1-",
+      "width_parameter": "WSP1",
+      "width_GeV": 1.7180180970329557,
+      "table_sha256": {
+        "particles.py": "a392efa093740948c12603426aafcdb7320f312316986ad990cec2717fa58e90",
+        "parameters.py": "09cff1a28e981c7467450a0ec4b39bffa88fe401f0cec183779ffaa81af8210e"
+      },
+      "measurement_sha256": "24715e05473972c689ba4cb2318391a80f89913165f6406c1ebe92d40bca47a8",
+      "comparisons": [
+        {
+          "energy_GeV": 1235.1989856461926,
+          "observed_pb": 0.03731674648386485,
+          "expected_pb": 0.037316746483864884,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.03731670382636561,
+          "zero_width_quadrature_pb": 0.03731670382636562,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1646.9319808615903,
+          "observed_pb": 0.02422704428542887,
+          "expected_pb": 0.024227044285428895,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.02422701923041436,
+          "zero_width_quadrature_pb": 0.024227019230411352,
+          "zero_width_relative_error": 1.241229341530925e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_slr6",
+      "process": "a a > sp1+ sp1-",
+      "width_parameter": "WSP1",
+      "width_GeV": 2.524308894246924,
+      "table_sha256": {
+        "particles.py": "a785fa9224a761361e4a258c3d57b2ae67209b4fe7561c3e9d5044eb63748590",
+        "parameters.py": "7250701a18daf57ff89f3e4375baa0dab66bf555f492b7de312c332cf57dcc1f"
+      },
+      "measurement_sha256": "9d4c3bd9d7e26a66cfd4e731f12a38fb1a09d3fa5129fabc5553d1e14455078d",
+      "comparisons": [
+        {
+          "energy_GeV": 1512.2114487923363,
+          "observed_pb": 0.024897331392471616,
+          "expected_pb": 0.02489733139247163,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.024897290398313156,
+          "zero_width_quadrature_pb": 0.024897290398313163,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 2016.2819317231156,
+          "observed_pb": 0.016164022272305498,
+          "expected_pb": 0.01616402227230551,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.01616399819426093,
+          "zero_width_quadrature_pb": 0.01616399819425892,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_czz18_slr7",
+      "process": "a a > sp1+ sp1-",
+      "width_parameter": "WSP1",
+      "width_GeV": 2.435374203858095,
+      "table_sha256": {
+        "particles.py": "79ff55406159baf85b898f49893b46bd50f99c5bec45dddfeb498512326a555a",
+        "parameters.py": "8c715c1660f18cde1455bcedf941deff53f1b93b7e03e5b4ad2b29b3a5469280"
+      },
+      "measurement_sha256": "6df86bac81a0bb5f267cb6dfc5bece8c071eddbd44cff2035215e5505ef4cd4d",
+      "comparisons": [
+        {
+          "energy_GeV": 1506.2730341896588,
+          "observed_pb": 0.025094029062960748,
+          "expected_pb": 0.02509402906296078,
+          "relative_error": 1.2212453270876722e-15,
+          "born_pb": 0.025093990301174804,
+          "zero_width_quadrature_pb": 0.025093990301174814,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 2008.3640455862121,
+          "observed_pb": 0.01629172388877506,
+          "expected_pb": 0.016291723888775082,
+          "relative_error": 1.3322676295501878e-15,
+          "born_pb": 0.01629170112192098,
+          "zero_width_quadrature_pb": 0.016291701121918956,
+          "zero_width_relative_error": 1.241229341530925e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_ll1",
+      "process": "a a > f- f+",
+      "width_parameter": "WFM",
+      "width_GeV": 3.509366495176292,
+      "table_sha256": {
+        "particles.py": "db352354e58eb0d7d4fb56634d90cd808b9f8a741bb0a4e8618336afc9a58da8",
+        "parameters.py": "dadbedffd9ea919e4629e5566fe01fc2872ee40eddacf1d93683678da4f750b7"
+      },
+      "measurement_sha256": "dc36cf340054debe57230a19c1e72b785db0487b1d4e9c16234df27d05ec1392",
+      "comparisons": [
+        {
+          "energy_GeV": 1250.0,
+          "observed_pb": 0.19250677394357538,
+          "expected_pb": 0.19250677394357563,
+          "relative_error": 1.3322676295501878e-15,
+          "born_pb": 0.19250903716524806,
+          "zero_width_quadrature_pb": 0.1925090371652481,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1666.666666666667,
+          "observed_pb": 0.18928683300189636,
+          "expected_pb": 0.18928683300189647,
+          "relative_error": 5.551115123125783e-16,
+          "born_pb": 0.1892887722660101,
+          "zero_width_quadrature_pb": 0.18928877226601484,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_t3b_p1",
+      "process": "a a > s1+ s1-",
+      "width_parameter": "WSP1",
+      "width_GeV": 0.11945782827009055,
+      "table_sha256": {
+        "particles.py": "f994f8718af64f6a15f024cf217253f76b6d794d027a522b0b90ce7e545c9e5d",
+        "parameters.py": "7311cde5505b24659151824ff5fc776b00ac073cf0df99d56e3668fbe19cb04e"
+      },
+      "measurement_sha256": "59f3e274257a164f75f1d1b41a660b6e78451d1b3fc4c1223912699055c2ad85",
+      "comparisons": [
+        {
+          "energy_GeV": 372.5,
+          "observed_pb": 0.4103218088371417,
+          "expected_pb": 0.41032180883714203,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.4103217839019361,
+          "zero_width_quadrature_pb": 0.4103217839019362,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 496.6666666666668,
+          "observed_pb": 0.26639207851893276,
+          "expected_pb": 0.2663920785189332,
+          "relative_error": 1.6653345369377348e-15,
+          "born_pb": 0.26639206387319075,
+          "zero_width_quadrature_pb": 0.26639206387315767,
+          "zero_width_relative_error": 1.2423395645555502e-13,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_t3c_m1",
+      "process": "a a > x1+ x1-",
+      "width_parameter": "WXP1",
+      "width_GeV": 0.01869447,
+      "table_sha256": {
+        "particles.py": "7f3ff7932f748168820b959ae3e7fdba1646113a5d3b1ac752713f5f90f429d4",
+        "parameters.py": "ec7ddc9d15a15764a0c6ee4f4357fe7f5219cf82429c96e7775bcad40300bc9f"
+      },
+      "measurement_sha256": "1df46c4842380be6cf8969653973e867d54644aca2ba8a3f3cbd487390158abf",
+      "comparisons": [
+        {
+          "energy_GeV": 1000.0,
+          "observed_pb": 0.3007953704139008,
+          "expected_pb": 0.3007953704139011,
+          "relative_error": 8.881784197001252e-16,
+          "born_pb": 0.3007953705707001,
+          "zero_width_quadrature_pb": 0.30079537057070016,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 1333.3333333333337,
+          "observed_pb": 0.2957637065312924,
+          "expected_pb": 0.29576370653129297,
+          "relative_error": 1.887379141862766e-15,
+          "born_pb": 0.29576370666564084,
+          "zero_width_quadrature_pb": 0.2957637066656483,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "uretec_t3c_p1",
+      "process": "a a > x++ x--",
+      "width_parameter": "WXPP",
+      "width_GeV": 0.08073299738039069,
+      "table_sha256": {
+        "particles.py": "053f6b72a7123aed52873fa9da3545604060e2f3cadfa322a522f62d2af421b9",
+        "parameters.py": "4b3733feeef89a2313c9719941948fbb20aface89501c1c56e3cbb89db118751"
+      },
+      "measurement_sha256": "2e7c0b7127be8cadff63e454082e72a5f8327a63a772cd8aa2e69b93c00d5e0c",
+      "comparisons": [
+        {
+          "energy_GeV": 1500.0,
+          "observed_pb": 2.138989292593911,
+          "expected_pb": 2.138989292593913,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 2.1389893018360895,
+          "zero_width_quadrature_pb": 2.13898930183609,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 2000.0000000000005,
+          "observed_pb": 2.1032085728142187,
+          "expected_pb": 2.103208572814222,
+          "relative_error": 1.4432899320127035e-15,
+          "born_pb": 2.1032085807334457,
+          "zero_width_quadrature_pb": 2.103208580733499,
+          "zero_width_relative_error": 2.531308496145357e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "vlq_by",
+      "process": "a a > vly vly~",
+      "width_parameter": "WVY",
+      "width_GeV": 4.6229668575819804,
+      "table_sha256": {
+        "particles.py": "8d43c5a30b9a4474cc7438cd9bfdee25045388817cf8a73f10dd1c8d265061bc",
+        "parameters.py": "525703afd6ab078faa3f9cafe2ce10fa763d83e5fdd3114ef4dea8295aa071cd"
+      },
+      "measurement_sha256": "8522a83da29fb750897cfae1b7e3f7b6080bacc0aa21c42f9e73136d2b57da87",
+      "comparisons": [
+        {
+          "energy_GeV": 2481.9351297122976,
+          "observed_pb": 0.46298215203497584,
+          "expected_pb": 0.46298215203497634,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.4629845479418625,
+          "zero_width_quadrature_pb": 0.46298454794186256,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3309.2468396163977,
+          "observed_pb": 0.4552377526534988,
+          "expected_pb": 0.4552377526534993,
+          "relative_error": 1.1102230246251565e-15,
+          "born_pb": 0.4552398056140156,
+          "zero_width_quadrature_pb": 0.455239805614027,
+          "zero_width_relative_error": 2.5091040356528538e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "vlq_tb",
+      "process": "a a > vlb vlb~",
+      "width_parameter": "WVB",
+      "width_GeV": 6.247268348568161,
+      "table_sha256": {
+        "particles.py": "6014343177940d8f80887770621f8b8b7ed7bb5bc906b90a6d4a47c10dfd594c",
+        "parameters.py": "c91f01b2893b0cafc60b9b63e21d67ba3d2c79dc17ea260ba9831be48d4b37ee"
+      },
+      "measurement_sha256": "fdae9176f0c3ff0f8b7b32ed5ce3e03ea7e7e74bfd77fa4b074d748cc2e8e105",
+      "comparisons": [
+        {
+          "energy_GeV": 2500.3732285794795,
+          "observed_pb": 0.0017819423903605045,
+          "expected_pb": 0.0017819423903605062,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.0017819589827313767,
+          "zero_width_quadrature_pb": 0.0017819589827313762,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3333.8309714393067,
+          "observed_pb": 0.0017521363987291795,
+          "expected_pb": 0.0017521363987291825,
+          "relative_error": 1.7763568394002505e-15,
+          "born_pb": 0.0017521506160776798,
+          "zero_width_quadrature_pb": 0.0017521506160777245,
+          "zero_width_relative_error": 2.55351295663786e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "vlq_tby",
+      "process": "a a > vly vly~",
+      "width_parameter": "WVY",
+      "width_GeV": 3.0593990148572137,
+      "table_sha256": {
+        "particles.py": "21d27bcfd8fffa1a395456205c6a326586df449eaf904596942c2183bdb52734",
+        "parameters.py": "99b069cc6823aa1447366a3dc8a4e25be10e0d420b1c7f8f29c010e0bb125679"
+      },
+      "measurement_sha256": "bafddf26b8979b3a9882e1e2dfb0272cc3581e785c8dd564471d36f82684521d",
+      "comparisons": [
+        {
+          "energy_GeV": 2487.840227988928,
+          "observed_pb": 0.46078825134883095,
+          "expected_pb": 0.4607882513488313,
+          "relative_error": 7.771561172376096e-16,
+          "born_pb": 0.4607892907285488,
+          "zero_width_quadrature_pb": 0.4607892907285488,
+          "zero_width_relative_error": 0.0,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3317.1203039852376,
+          "observed_pb": 0.45308037975850285,
+          "expected_pb": 0.4530803797585039,
+          "relative_error": 2.3314683517128287e-15,
+          "born_pb": 0.4530812703637481,
+          "zero_width_quadrature_pb": 0.45308127036375967,
+          "zero_width_relative_error": 2.55351295663786e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "vlq_xt",
+      "process": "a a > vlx vlx~",
+      "width_parameter": "WVX",
+      "width_GeV": 3.033257079405257,
+      "table_sha256": {
+        "particles.py": "4e3b65edd20e06a18aeac3a11fe94febcecaf01803eed1a5f5c818f8e66f8299",
+        "parameters.py": "a42b9749df5eb8f4b482531f78bf6eae7638dd4ff5de923f5b3acca24b35c740"
+      },
+      "measurement_sha256": "1080745d1e45ce712e9339ae4cd2c0af180f8e4f4154f7e2d41f191751747c9c",
+      "comparisons": [
+        {
+          "energy_GeV": 2487.840227988928,
+          "observed_pb": 1.1249713599498454,
+          "expected_pb": 1.1249713599498468,
+          "relative_error": 1.2212453270876722e-15,
+          "born_pb": 1.1249738543177463,
+          "zero_width_quadrature_pb": 1.1249738543177465,
+          "zero_width_relative_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3317.1203039852376,
+          "observed_pb": 1.1061533078942767,
+          "expected_pb": 1.1061533078942793,
+          "relative_error": 2.4424906541753444e-15,
+          "born_pb": 1.1061554452239948,
+          "zero_width_quadrature_pb": 1.106155445224023,
+          "zero_width_relative_error": 2.55351295663786e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "vlq_xtb",
+      "process": "a a > vlb vlb~",
+      "width_parameter": "WVB",
+      "width_GeV": 6.1841284543714465,
+      "table_sha256": {
+        "particles.py": "c6a9f4a6ea62130174f02360a8e7c40de8d69c2a12b61f4176b9eb0842b19d9f",
+        "parameters.py": "f68c9cc62c6d7ebfe3874649e6ba4685a5f1df1e49f73d609bab64666a548a25"
+      },
+      "measurement_sha256": "f0f3843c61d00d97204264648f8ae93358b945c198031631d35f950a7dcbe2b5",
+      "comparisons": [
+        {
+          "energy_GeV": 2511.3800710149117,
+          "observed_pb": 0.0017663573453282051,
+          "expected_pb": 0.0017663573453282062,
+          "relative_error": 6.661338147750939e-16,
+          "born_pb": 0.001766373320843835,
+          "zero_width_quadrature_pb": 0.0017663733208438356,
+          "zero_width_relative_error": 4.440892098500626e-16,
+          "passed": true
+        },
+        {
+          "energy_GeV": 3348.5067613532165,
+          "observed_pb": 0.00173681198022442,
+          "expected_pb": 0.0017368119802244218,
+          "relative_error": 9.992007221626409e-16,
+          "born_pb": 0.001736825669014996,
+          "zero_width_quadrature_pb": 0.0017368256690150404,
+          "zero_width_relative_error": 2.55351295663786e-14,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "uretec_ll1",
+  "model": "Particael_CZZ18_LL1",
+  "version": "2.1",
+  "lagrangian": "LFull",
+  "source_sha256": "bd82628c6edf1672094ce7a867483f113a7415e747cd986105d2d23f1f20847a",
+  "distributed_sha256": "40b0ec1b22a04109e4a10bcc40a4f8dcc50ce9a060aa6045ac0321649bdff4bd",
+  "distributed_file": "uretec_ll1.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "1e2037509a23c3f272ee8482ce3b7882250944cefcead55daeb9700ba64c6437",
+  "archive_sha256": "02f6bb39b680e4925d4a532418d64143ca4325d78330eefd8870dca3a1bd761f"
+}

@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Singlet_Dirac_Ym8";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.2)-(2.3)", "Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+YMULTS1K = -8;
+
+M$ClassesDescription = {
+  F[308] == { ClassName -> S1K, SelfConjugate -> False, Mass -> {MS1K1, Internal}, Width -> {WS1K1, 0.}, QuantumNumbers -> {Q -> -8},
+    PropagatorLabel -> "S1K", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904118,
+    ParticleName -> "s1k--------", AntiParticleName -> "s1k++++++++", FullName -> "singlet_dirac_ym8: T3 = 0, Q = -8" }
+};
+
+M$Parameters = {
+  MS1K == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "singlet_dirac_ym8: tree-level mass M (GeV), 2204.03667 Eq.(2.2) mass term" },
+  MS1K1 == { ParameterType -> Internal, Value -> MS1K, Description -> "S1K mass = M" }
+};
+
+LS1KKin := Block[{mu}, I S1Kbar.Ga[mu].del[S1K, mu] - MS1K S1Kbar.S1K ];
+
+LS1KGauge := Block[{mu}, g1 YMULTS1K S1Kbar.Ga[mu].S1K B[mu] ];
+
+LS1K := LSM + LS1KKin + LS1KGauge;

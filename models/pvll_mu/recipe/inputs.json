@@ -1,0 +1,17 @@
+{
+  "id": "pvll_mu",
+  "model": "PVLL_Mu_DarkPhoton",
+  "version": "1.0",
+  "lagrangian": "LPVLL",
+  "source_sha256": "9fb9a99f2c8a9e6c729b85174a45d65254fa741fd26b2162664a9d921f19cdd4",
+  "distributed_sha256": "fa147470028d10b1f0a676f46c8d72c658a1749cca681e4a854156c6a661bdfd",
+  "distributed_file": "pvll_mu.fr.in",
+  "requires_assembly": true,
+  "restrictions": [],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "2b7604a67c1c4b336ea3ec9907960fb05ec02e009f42ed3a03082e122f012ce4",
+  "archive_sha256": "415ed0988be8b1957ed5ccb22dca41f67e6f59995a41e1555bb54150f8f522e2"
+}

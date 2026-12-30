@@ -1,0 +1,64 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "VLL_Doublet_Ym3h_Min";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "0.1",
+  Date       -> "30.10.2026",
+  References -> {"Ma, Zhang, Cacciapaglia, arXiv:1404.2375v3 Eqs.(1)-(3) (lambda2 = 0 limit)", "Baumgart et al., arXiv:2309.11562v2 Eqs.(A.3),(A.6)", "Altmannshofer, Bauer, Carena, arXiv:1308.1987v3 Sec.II (n=1 doublet)"}
+};
+
+TGEN = { (1/2) {{0, 1}, {1, 0}}, (1/2) {{0, -I}, {I, 0}}, (1/2) {{1, 0}, {0, -1}} };
+YMULTX2D = -3/2;
+X2DF = {X2D1, X2D2};
+X2DFbar = {X2D1bar, X2D2bar};
+
+M$ClassesDescription = {
+  F[251] == {
+    ClassName        -> X2D1,
+    SelfConjugate    -> False,
+    Mass             -> {MX2D1, Internal},
+    Width            -> {WX2D1, 0.},
+    QuantumNumbers   -> {Q -> -1},
+    PropagatorLabel  -> "X2D1",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904212,
+    ParticleName     -> "x2d1-",
+    AntiParticleName -> "x2d1+",
+    FullName         -> "doublet_ym3h_min: T3 = 1/2, Q = -1"
+  },
+  F[252] == {
+    ClassName        -> X2D2,
+    SelfConjugate    -> False,
+    Mass             -> {MX2D2, Internal},
+    Width            -> {WX2D2, 0.},
+    QuantumNumbers   -> {Q -> -2},
+    PropagatorLabel  -> "X2D2",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904222,
+    ParticleName     -> "x2d2--",
+    AntiParticleName -> "x2d2++",
+    FullName         -> "doublet_ym3h_min: T3 = -1/2, Q = -2"
+  }
+};
+
+M$Parameters = {
+  MX2D == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 400.,
+    Description   -> "doublet_ym3h_min: vector-like mass M1 (GeV) [MZC14] Eq. (2)" },
+  MX2D1 == { ParameterType -> Internal, Value -> MX2D, Description -> "X2D1 (X-) mass = M1 (lambda2 = 0)" },
+  MX2D2 == { ParameterType -> Internal, Value -> MX2D, Description -> "X2D2 (X--) mass = M1 ([MZC14] Eq. (3))" }
+};
+
+LX2DKin := Block[{mu}, Sum[ I X2DFbar[[i]].Ga[mu].del[X2DF[[i]], mu] - MX2D X2DFbar[[i]].X2DF[[i]], {i, 1, 2}] ];
+
+LX2DGauge := Block[{mu},
+   Sum[ gw TGEN[[aa, i, j]] X2DFbar[[i]].Ga[mu].X2DF[[j]] Wi[mu, aa], {aa, 1, 3}, {i, 1, 2}, {j, 1, 2}]
+ + Sum[ g1 YMULTX2D X2DFbar[[i]].Ga[mu].X2DF[[i]] B[mu], {i, 1, 2}] ];
+
+LNuR := Block[{mu}, I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LX2D := LSM + LX2DKin + LX2DGauge + LNuR;

@@ -1,0 +1,54 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Quintuplet_Dirac_Ym2";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "20.11.2026",
+  References -> {"Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Ashanujjaman, Choudhury, Ghosh, arXiv:2201.09645v1 Table 1 (5F_2)", "Baumgart et al., arXiv:2309.11562v2 Eqs.(A.3),(A.10),(A.11)", "Amintaheri, arXiv:2211.11899v1 Eq.(1)", "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+T5PLUS = {{0, Sqrt[2], 0, 0, 0}, {0, 0, Sqrt[3], 0, 0}, {0, 0, 0, Sqrt[3], 0}, {0, 0, 0, 0, Sqrt[2]}, {0, 0, 0, 0, 0}};
+T5MINUS = Transpose[T5PLUS];
+TGEN = { (T5PLUS + T5MINUS)/Sqrt[2], (T5PLUS - T5MINUS)/(I Sqrt[2]), DiagonalMatrix[{2, 1, 0, -1, -2}] };
+YMULTQ5C = -2;
+Q5CF = {Q5C1, Q5C2, Q5C3, Q5C4, Q5C5};
+Q5CFbar = {Q5C1bar, Q5C2bar, Q5C3bar, Q5C4bar, Q5C5bar};
+
+M$ClassesDescription = {
+  F[241] == { ClassName -> Q5C1, SelfConjugate -> False, Mass -> {MQ5C1, Internal}, Width -> {WQ5C1, 0.}, QuantumNumbers -> {Q -> 0},
+    PropagatorLabel -> "Q5C1", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904514,
+    ParticleName -> "q5c10", AntiParticleName -> "q5c10~", FullName -> "quintuplet_dirac_ym2: T3 = 2, Q = 0" },
+  F[242] == { ClassName -> Q5C2, SelfConjugate -> False, Mass -> {MQ5C2, Internal}, Width -> {WQ5C2, 0.}, QuantumNumbers -> {Q -> -1},
+    PropagatorLabel -> "Q5C2", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904524,
+    ParticleName -> "q5c2-", AntiParticleName -> "q5c2+", FullName -> "quintuplet_dirac_ym2: T3 = 1, Q = -1" },
+  F[243] == { ClassName -> Q5C3, SelfConjugate -> False, Mass -> {MQ5C3, Internal}, Width -> {WQ5C3, 0.}, QuantumNumbers -> {Q -> -2},
+    PropagatorLabel -> "Q5C3", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904534,
+    ParticleName -> "q5c3--", AntiParticleName -> "q5c3++", FullName -> "quintuplet_dirac_ym2: T3 = 0, Q = -2" },
+  F[244] == { ClassName -> Q5C4, SelfConjugate -> False, Mass -> {MQ5C4, Internal}, Width -> {WQ5C4, 0.}, QuantumNumbers -> {Q -> -3},
+    PropagatorLabel -> "Q5C4", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904544,
+    ParticleName -> "q5c4---", AntiParticleName -> "q5c4+++", FullName -> "quintuplet_dirac_ym2: T3 = -1, Q = -3" },
+  F[245] == { ClassName -> Q5C5, SelfConjugate -> False, Mass -> {MQ5C5, Internal}, Width -> {WQ5C5, 0.}, QuantumNumbers -> {Q -> -4},
+    PropagatorLabel -> "Q5C5", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904554,
+    ParticleName -> "q5c5----", AntiParticleName -> "q5c5++++", FullName -> "quintuplet_dirac_ym2: T3 = -2, Q = -4" }
+};
+
+M$Parameters = {
+  MQ5C == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "quintuplet_dirac_ym2: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MQ5C1 == { ParameterType -> Internal, Value -> MQ5C, Description -> "Q5C1 mass = M (tree-level degenerate)" },
+  MQ5C2 == { ParameterType -> Internal, Value -> MQ5C, Description -> "Q5C2 mass = M (tree-level degenerate)" },
+  MQ5C3 == { ParameterType -> Internal, Value -> MQ5C, Description -> "Q5C3 mass = M (tree-level degenerate)" },
+  MQ5C4 == { ParameterType -> Internal, Value -> MQ5C, Description -> "Q5C4 mass = M (tree-level degenerate)" },
+  MQ5C5 == { ParameterType -> Internal, Value -> MQ5C, Description -> "Q5C5 mass = M (tree-level degenerate)" }
+};
+
+LQ5CKin := Block[{mu}, Sum[ I Q5CFbar[[i]].Ga[mu].del[Q5CF[[i]], mu] - MQ5C Q5CFbar[[i]].Q5CF[[i]], {i, 1, 5}] ];
+
+LQ5CGauge := Block[{mu},
+   Sum[ gw TGEN[[aa, i, j]] Q5CFbar[[i]].Ga[mu].Q5CF[[j]] Wi[mu, aa], {aa, 1, 3}, {i, 1, 5}, {j, 1, 5}]
+ + Sum[ g1 YMULTQ5C Q5CFbar[[i]].Ga[mu].Q5CF[[i]] B[mu], {i, 1, 5}] ];
+
+LQ5C := LSM + LQ5CKin + LQ5CGauge;

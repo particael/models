@@ -1,0 +1,603 @@
+{
+  "model": "uretec_acfm21_fib",
+  "archived_verdict": "pass",
+  "date": "2026-11-25T16:33:26",
+  "identity": {
+    "tested_particle_table_sha256": "1be15e1ad2099e3087e1f8f923ea2ef423de2009ac4e9ccc8ee1d010ca2b8ce9",
+    "archived_particle_table_sha256": "1be15e1ad2099e3087e1f8f923ea2ef423de2009ac4e9ccc8ee1d010ca2b8ce9"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {
+    "W0": "pass",
+    "W1": "pass",
+    "W2": "pass",
+    "W3": "pass"
+  },
+  "comparisons": [
+    {
+      "point": "qcd_gg_psi_P1",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.996191227994281,
+      "source": "verdict",
+      "relative_tolerance": 0.004735598433810131,
+      "decision": "pass",
+      "measured_pb": 7.19453,
+      "error_pb": 0.008958625,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_qq_psi_P1",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.000068565413873,
+      "source": "verdict",
+      "relative_tolerance": 0.0013944179290309193,
+      "decision": "pass",
+      "measured_pb": 5.7828,
+      "error_pb": 0.00076028,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_gg_psi_P2",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.9990989400887827,
+      "source": "verdict",
+      "relative_tolerance": 0.0044888320992010865,
+      "decision": "pass",
+      "measured_pb": 1.581273,
+      "error_pb": 0.001838932,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_qq_psi_P2",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0001365246061324,
+      "source": "verdict",
+      "relative_tolerance": 0.0015731894541052818,
+      "decision": "pass",
+      "measured_pb": 0.67742,
+      "error_pb": 0.00012943,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_gg_pla_P1",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0002009907730163,
+      "source": "verdict",
+      "relative_tolerance": 0.004066035211513606,
+      "decision": "pass",
+      "measured_pb": 0.85881,
+      "error_pb": 0.0008777139,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_qq_pla_P1",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0005169083888739,
+      "source": "verdict",
+      "relative_tolerance": 0.002139943400555796,
+      "decision": "pass",
+      "measured_pb": 0.78446,
+      "error_pb": 0.00029808,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_gg_pla_P2",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.000271649550828,
+      "source": "verdict",
+      "relative_tolerance": 0.0032512023475811903,
+      "decision": "pass",
+      "measured_pb": 0.152327,
+      "error_pb": 0.0001143063,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_qq_pla_P2",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.9997526630484613,
+      "source": "verdict",
+      "relative_tolerance": 0.0021707281144781147,
+      "decision": "pass",
+      "measured_pb": 0.14256,
+      "error_pb": 5.5633e-05,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_gg_plb_P1",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.9995837337253461,
+      "source": "verdict",
+      "relative_tolerance": 0.0038464710816982803,
+      "decision": "pass",
+      "measured_pb": 0.85828,
+      "error_pb": 0.0008143564,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "qcd_qq_plb_P1",
+      "quantity": "cross section / kernel",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.001078093713417,
+      "source": "verdict",
+      "relative_tolerance": 0.002236348579436871,
+      "decision": "pass",
+      "measured_pb": 0.7849,
+      "error_pb": 0.00032347,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "ew_psi",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.004212049948230595,
+      "observed": 0.0042145,
+      "source": "verdict",
+      "relative_tolerance": 0.0033949467315221257,
+      "decision": "pass",
+      "error_pb": 3.364501e-06,
+      "ratio": 1.0005816768080906
+    },
+    {
+      "point": "ew_pqp",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.003374627376166813,
+      "observed": 0.00337601,
+      "source": "verdict",
+      "relative_tolerance": 0.0023703623508224206,
+      "decision": "pass",
+      "error_pb": 1.542119e-06,
+      "ratio": 1.0004097115559933
+    },
+    {
+      "point": "ew_pq0_pqa",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.0024067306732458494,
+      "observed": 0.002407,
+      "source": "verdict",
+      "relative_tolerance": 0.0022384378894889905,
+      "decision": "pass",
+      "error_pb": 9.9364e-07,
+      "ratio": 1.0001119056474181
+    },
+    {
+      "point": "ew_pla",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.00801373459216101,
+      "observed": 0.0080101,
+      "source": "verdict",
+      "relative_tolerance": 0.0021957596035005805,
+      "decision": "pass",
+      "error_pb": 3.192718e-06,
+      "ratio": 0.9995464546374464
+    },
+    {
+      "point": "ew_W_PL",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.02958547286429942,
+      "observed": 0.029584,
+      "source": "verdict",
+      "relative_tolerance": 0.00216170903190914,
+      "decision": "pass",
+      "error_pb": 1.1456e-05,
+      "ratio": 0.999950216638207
+    },
+    {
+      "point": "qcd_gg_psi_P2",
+      "quantity": "K10 comparison of cross sections divided by alpha_s squared",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.9993414711988448,
+      "source": "verdict",
+      "relative_tolerance": 0.006095529614606759,
+      "decision": "pass"
+    },
+    {
+      "point": "qcd_qq_psi_P2",
+      "quantity": "K10 comparison of cross sections divided by alpha_s squared",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0004430529300568,
+      "source": "verdict",
+      "relative_tolerance": 0.0017766683074589013,
+      "decision": "pass"
+    },
+    {
+      "point": "qcd_gg_pla_P2",
+      "quantity": "K10 comparison of cross sections divided by alpha_s squared",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0001247472227328,
+      "source": "verdict",
+      "relative_tolerance": 0.004280512250799641,
+      "decision": "pass"
+    },
+    {
+      "point": "qcd_qq_pla_P2",
+      "quantity": "K10 comparison of cross sections divided by alpha_s squared",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.9997896065642753,
+      "source": "verdict",
+      "relative_tolerance": 0.0027571325285706055,
+      "decision": "pass"
+    },
+    {
+      "point": "W0",
+      "quantity": "decay of psi",
+      "unit": "GeV",
+      "expected": {
+        "c pq-": 1.0071523742534003,
+        "pq0 s": 0.5038589035471478,
+        "pqa s": 0.5032935500449377,
+        "pq- t": 0.9867770624929363,
+        "b pq0": 0.5038520421255419,
+        "b pqa": 0.5032866770589177
+      },
+      "observed": {
+        "pq- c": 1.0071525046457,
+        "pq- t": 0.9867771140142999,
+        "pq0 s": 0.5038590323144,
+        "pq0 b": 0.5038522183387,
+        "pqa s": 0.5032934723313,
+        "pqa b": 0.5032866583555999
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 4.008220609522882,
+      "observed_total_GeV": 4.008221
+    },
+    {
+      "point": "W0",
+      "quantity": "decay of pq+",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W0",
+      "quantity": "decay of pq0",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W0",
+      "quantity": "decay of pqa",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W0",
+      "quantity": "decay of pla",
+      "unit": "GeV",
+      "expected": {
+        "mu+ psi": 1.9604362523710142
+      },
+      "observed": {
+        "psi mu+": 1.960436
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 1.9604362523710142,
+      "observed_total_GeV": 1.960436
+    },
+    {
+      "point": "W0",
+      "quantity": "decay of plb",
+      "unit": "GeV",
+      "expected": {
+        "psi vm~": 1.9604362523710142
+      },
+      "observed": {
+        "psi vm~": 1.960436
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 1.9604362523710142,
+      "observed_total_GeV": 1.960436
+    },
+    {
+      "point": "W1",
+      "quantity": "decay of psi",
+      "unit": "GeV",
+      "expected": {
+        "plb ve": 0.2947313760961028,
+        "e- pla": 0.2947313760961028,
+        "plb vm": 1.1789255043844111,
+        "mu- pla": 1.1789255043844111,
+        "plb vt": 0.6631455962162313,
+        "pla ta-": 0.6631288430376634
+      },
+      "observed": {
+        "plb vm": 1.1789256611616,
+        "pla mu-": 1.1789256611616,
+        "plb vt": 0.6631454707240001,
+        "pla ta-": 0.6631288037308001,
+        "plb ve": 0.29473137255452003,
+        "pla e-": 0.29473137255452003
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 4.273588200214922,
+      "observed_total_GeV": 4.273588
+    },
+    {
+      "point": "W1",
+      "quantity": "decay of pq+",
+      "unit": "GeV",
+      "expected": {
+        "psi~ u": 15.792149228293315,
+        "c psi~": 5.685173722185595,
+        "psi~ t": 29.8060570761467
+      },
+      "observed": {
+        "t psi~": 29.806059434477998,
+        "u psi~": 15.792147625482,
+        "c psi~": 5.68517294004
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 51.28338002662561,
+      "observed_total_GeV": 51.28338
+    },
+    {
+      "point": "W1",
+      "quantity": "decay of pq0",
+      "unit": "GeV",
+      "expected": {
+        "d~ psi": 7.895137444166391,
+        "d psi~": 7.895137444166391,
+        "psi s~": 2.842249479899901,
+        "psi~ s": 2.842249479899901,
+        "b~ psi": 15.474038686258705,
+        "b psi~": 15.474038686258705
+      },
+      "observed": {
+        "psi b~": 15.474040563589998,
+        "b psi~": 15.474040563589998,
+        "psi d~": 7.895138081965,
+        "d psi~": 7.895138081965,
+        "psi s~": 2.8422494998159995,
+        "s psi~": 2.8422494998159995
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 52.42285122065,
+      "observed_total_GeV": 52.42285
+    },
+    {
+      "point": "W1",
+      "quantity": "decay of pqa",
+      "unit": "GeV",
+      "expected": {
+        "d~ psi": 7.897011704102747,
+        "d psi~": 7.897011704102747,
+        "psi s~": 2.8429242134769885,
+        "psi~ s": 2.8429242134769885,
+        "b~ psi": 15.477712293754648,
+        "b psi~": 15.477712293754648
+      },
+      "observed": {
+        "psi b~": 15.477715522219999,
+        "b psi~": 15.477715522219999,
+        "psi d~": 7.897013112970001,
+        "d psi~": 7.897013112970001,
+        "psi s~": 2.842924510928,
+        "s psi~": 2.842924510928
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 52.43529642266876,
+      "observed_total_GeV": 52.4353
+    },
+    {
+      "point": "W1",
+      "quantity": "decay of pla",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W1",
+      "quantity": "decay of plb",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W2",
+      "quantity": "decay of psi",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W2",
+      "quantity": "decay of pq+",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W2",
+      "quantity": "decay of pq0",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W2",
+      "quantity": "decay of pqa",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W2",
+      "quantity": "decay of pla",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W2",
+      "quantity": "decay of plb",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W3",
+      "quantity": "decay of psi",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W3",
+      "quantity": "decay of pq+",
+      "unit": "GeV",
+      "expected": {
+        "W+ pq0": 2.131027976777004
+      },
+      "observed": {
+        "pq0 W+": 2.131028
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 2.131027976777004,
+      "observed_total_GeV": 2.131028
+    },
+    {
+      "point": "W3",
+      "quantity": "decay of pq0",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W3",
+      "quantity": "decay of pqa",
+      "unit": "GeV",
+      "expected": {
+        "Z pq0": 0.8646335446149732
+      },
+      "observed": {
+        "pq0 Z": 0.8646335
+      },
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0.8646335446149732,
+      "observed_total_GeV": 0.8646335
+    },
+    {
+      "point": "W3",
+      "quantity": "decay of pla",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    },
+    {
+      "point": "W3",
+      "quantity": "decay of plb",
+      "unit": "GeV",
+      "expected": {},
+      "observed": {},
+      "source": "verdict",
+      "decision": "pass",
+      "expected_total_GeV": 0,
+      "observed_total_GeV": 0.0
+    }
+  ],
+  "criteria_sha256": {
+    "additional_selection_rule_SK2": "1383e2457c7300ab329c3216988f344aa9becf499be1c1d2c1452a21a3301910",
+    "acceptance_criteria": "01f802d1b59389cfd6824e61b36f26a66e67a9b1713bb187905ed82b1b54455f"
+  },
+  "records_sha256": {
+    "verdict": "95732c735194ad19864e7cf731ef2b8ba0ff2890210eb6e992c2b33102d87da7",
+    "model_specification": "93cf12577ccf5cc2f58300937a714f0e9c00a8b4bdf05a1f50f17be311a13957",
+    "reference": "a8b58a784f11c4c2a1e6dce49a2d75bfcfa3a61ce227f18bf9596b62aee34a46",
+    "partonic_measurements": "c7aec31b81700894bb0b4d1b41226d1e8a2a0a2888d5007be9a460a5faf8f459",
+    "width_measurements": "5bdb6833decde9f0b1dae64c8b4dc0a1c03a3635c2df32513550609da01178a0"
+  }
+}

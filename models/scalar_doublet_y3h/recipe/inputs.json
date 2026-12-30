@@ -1,0 +1,20 @@
+{
+  "id": "scalar_doublet_y3h",
+  "model": "Particael_Scalar_Doublet_Y3h",
+  "version": "1.0",
+  "lagrangian": "LS2D",
+  "source_sha256": "014d14910beb66573e9b258a469b4226ac25d6c93818359437dfb455018c38a7",
+  "distributed_sha256": "9946c9f779e57b38143e77dbb2305818085313e5b95e6c4349717d4be053b453",
+  "distributed_file": "scalar_doublet_y3h.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "a70a4f24e48b86b3d4374e0461f6b2148e3be73643ea55af99c7b5f17c2ebce9",
+  "archive_sha256": "ba4d2617b18971151ca17c1eff70cc2b0299758db4ef25298d162074a68d674d"
+}

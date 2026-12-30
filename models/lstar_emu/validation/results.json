@@ -1,0 +1,71 @@
+{
+  "model": "lstar_emu",
+  "measurements": [
+    {
+      "id": "lstar_emu",
+      "channel": "nc",
+      "process": "u u~ > ex- ex+ QED=2 NPM=0 NPC=0",
+      "msq": [
+        0.0044924857585695015,
+        0.0044924857585695015
+      ],
+      "sigma_pb": 0.02088050689003214,
+      "diagrams": 2
+    },
+    {
+      "id": "lstar_emu",
+      "channel": "cc",
+      "process": "u d~ > vex ex+ QED=2 NPM=0 NPC=0",
+      "msq": [
+        0.013128591761182128,
+        0.013128591761182128
+      ],
+      "sigma_pb": 0.06102003778261762,
+      "diagrams": 1
+    }
+  ],
+  "predictions": [
+    {
+      "id": "lstar_emu",
+      "channel": "nc",
+      "process": "u u~ > ex- ex+ QED=2 NPM=0 NPC=0",
+      "msq": [
+        0.004492485758569506,
+        0.004492485758569506
+      ],
+      "sigma_pb": 0.02088050689003216
+    },
+    {
+      "id": "lstar_emu",
+      "channel": "cc",
+      "process": "u d~ > vex ex+ QED=2 NPM=0 NPC=0",
+      "msq": [
+        0.013128591761182142,
+        0.013128591761182142
+      ],
+      "sigma_pb": 0.06102003778261769
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "lstar_emu",
+      "channel": "nc",
+      "relative_errors": {
+        "msq_minus": 9.992007221626409e-16,
+        "msq_plus": 9.992007221626409e-16,
+        "sigma_pb": 9.992007221626409e-16
+      },
+      "passed": true
+    },
+    {
+      "id": "lstar_emu",
+      "channel": "cc",
+      "relative_errors": {
+        "msq_minus": 1.1102230246251565e-15,
+        "msq_plus": 1.1102230246251565e-15,
+        "sigma_pb": 1.1102230246251565e-15
+      },
+      "passed": true
+    }
+  ]
+}

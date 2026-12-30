@@ -1,0 +1,178 @@
+[
+  {
+    "id": "doublet_ym3h_min",
+    "channel": "nc",
+    "process": "u u~ > x2d2-- x2d2++",
+    "msq": [
+      0.01034287952311138,
+      0.01034287952311138
+    ],
+    "sigma_pb": 0.0480723988346859,
+    "diagrams": 2
+  },
+  {
+    "id": "doublet_ym3h_min",
+    "channel": "cc",
+    "process": "u d~ > x2d1- x2d2++",
+    "msq": [
+      0.013128591761182128,
+      0.013128591761182128
+    ],
+    "sigma_pb": 0.06102003778261762,
+    "diagrams": 1
+  },
+  {
+    "id": "triplet_ym1_min",
+    "channel": "nc",
+    "process": "u u~ > x3t3-- x3t3++",
+    "msq": [
+      0.017969943034278006,
+      0.017969943034278006
+    ],
+    "sigma_pb": 0.08352202756012855,
+    "diagrams": 2
+  },
+  {
+    "id": "triplet_ym1_min",
+    "channel": "cc",
+    "process": "u d~ > x3t2- x3t3++",
+    "msq": [
+      0.026257183522364263,
+      0.02625718352236426
+    ],
+    "sigma_pb": 0.12204007556523529,
+    "diagrams": 1
+  },
+  {
+    "id": "quadruplet_ym1h",
+    "channel": "nc",
+    "process": "u u~ > q4a4-- q4a4++",
+    "msq": [
+      0.0320049455971042,
+      0.0320049455971042
+    ],
+    "sigma_pb": 0.14875494836698863,
+    "diagrams": 2
+  },
+  {
+    "id": "quadruplet_ym1h",
+    "channel": "cc",
+    "process": "u d~ > q4a1+ q4a20~",
+    "msq": [
+      0.03938577528354639,
+      0.039385775283546386
+    ],
+    "sigma_pb": 0.18306011334785294,
+    "diagrams": 1
+  },
+  {
+    "id": "quadruplet_ym3h",
+    "channel": "nc",
+    "process": "u u~ > q4b4--- q4b4+++",
+    "msq": [
+      0.04043237182712552,
+      0.04043237182712553
+    ],
+    "sigma_pb": 0.18792456201028931,
+    "diagrams": 2
+  },
+  {
+    "id": "quadruplet_ym3h",
+    "channel": "cc",
+    "process": "u d~ > q4b3-- q4b4+++",
+    "msq": [
+      0.03938577528354639,
+      0.039385775283546386
+    ],
+    "sigma_pb": 0.18306011334785294,
+    "diagrams": 1
+  },
+  {
+    "id": "quintuplet_dirac_y0",
+    "channel": "nc",
+    "process": "u u~ > q5a1++ q5a1--",
+    "msq": [
+      0.05244788721158992,
+      0.05244788721158992
+    ],
+    "sigma_pb": 0.24377116125526596,
+    "diagrams": 2
+  },
+  {
+    "id": "quintuplet_dirac_y0",
+    "channel": "cc",
+    "process": "u d~ > q5a1++ q5a2-",
+    "msq": [
+      0.05251436704472853,
+      0.052514367044728526
+    ],
+    "sigma_pb": 0.2440801511304706,
+    "diagrams": 1
+  },
+  {
+    "id": "quintuplet_dirac_ym1",
+    "channel": "nc",
+    "process": "u u~ > q5b5--- q5b5+++",
+    "msq": [
+      0.05988289090844992,
+      0.05988289090844992
+    ],
+    "sigma_pb": 0.27832812020022507,
+    "diagrams": 2
+  },
+  {
+    "id": "quintuplet_dirac_ym1",
+    "channel": "cc",
+    "process": "u d~ > q5b1+ q5b20~",
+    "msq": [
+      0.05251436704472853,
+      0.052514367044728526
+    ],
+    "sigma_pb": 0.2440801511304706,
+    "diagrams": 1
+  },
+  {
+    "id": "quintuplet_majorana_y0",
+    "channel": "nc",
+    "process": "u u~ > q5m++ q5m--",
+    "msq": [
+      0.05244788721158992,
+      0.05244788721158992
+    ],
+    "sigma_pb": 0.24377116125526596,
+    "diagrams": 2
+  },
+  {
+    "id": "quintuplet_majorana_y0",
+    "channel": "cc",
+    "process": "u d~ > q5m++ q5m-",
+    "msq": [
+      0.05251436704472853,
+      0.052514367044728526
+    ],
+    "sigma_pb": 0.2440801511304706,
+    "diagrams": 1
+  },
+  {
+    "id": "lstar_emu",
+    "channel": "nc",
+    "process": "u u~ > ex- ex+ QED=2 NPM=0 NPC=0",
+    "msq": [
+      0.0044924857585695015,
+      0.0044924857585695015
+    ],
+    "sigma_pb": 0.02088050689003214,
+    "diagrams": 2
+  },
+  {
+    "id": "lstar_emu",
+    "channel": "cc",
+    "process": "u d~ > vex ex+ QED=2 NPM=0 NPC=0",
+    "msq": [
+      0.013128591761182128,
+      0.013128591761182128
+    ],
+    "sigma_pb": 0.06102003778261762,
+    "diagrams": 1
+  }
+]

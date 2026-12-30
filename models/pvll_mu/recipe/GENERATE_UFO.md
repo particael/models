@@ -1,0 +1,46 @@
+# Generate PVLL_Mu_DarkPhoton
+
+The recorded generation used FeynRules 2.3.49 and Wolfram 15.0. Use your own licensed installation. Work in a new private directory and keep the generated files there.
+
+## Assemble the two inputs
+
+The model supplies its own lepton and Higgs sectors. The local preparation also removes the physical Higgs class, the potential and its parameters, and changes the neutral component to use the mixed scalars.
+
+From the directory containing `model/` and `recipe/`, run the command below with Python 3.11 or newer. Set `SM_FILE` to your original FeynRules 2.3.49 `Models/SM/SM.fr` and `PRIVATE_INPUTS` to a new directory outside the repository.
+
+```sh
+python3 -I -B recipe/assemble_source.py "$SM_FILE" "$PRIVATE_INPUTS"
+```
+
+The helper verifies SHA-256 before assembly and checks both outputs before writing. It uses character offsets into the supplied UTF-8 source. Keep the original line endings. Set `smFile` to the resulting `SM-local.fr` and `modelFile` to the resulting `pvll_mu.fr`. These files contain external material. Keep them local.
+
+## Load and export
+
+In a fresh Wolfram kernel, set `frDir` to your FeynRules installation and `ufoDir` to an unused output directory. Supply absolute paths as strings for all four variables. Evaluate the initialization lines before loading the model. The two symbols are reserved in the FeynRules context to avoid name conflicts in Wolfram 15.
+
+The recorded run loaded no restriction files.
+
+```wolfram
+FR$Parallel = False;
+FeynRules`Commutator; FeynRules`MatrixSymbol;
+$FeynRulesPath = SetDirectory[frDir];
+Get["FeynRules`"];
+ResetDirectory[];
+LoadModel[smFile, modelFile];
+CheckHermiticity[LPVLL];
+CheckMassSpectrum[LPVLL];
+```
+
+Review the diagnostics and resolve unexpected failures before export. The following example uses the default decay setting. The historical decay option has not been independently confirmed.
+
+```wolfram
+WriteUFO[LPVLL, Output -> ufoDir, Optimization -> False];
+```
+
+## Verification
+
+Compare SHA-256 values with [the input checksums](CHECKSUMS.md). Record the kernel and package versions, restrictions, options and messages for this run. A source match alone does not establish agreement of the generated vertices, amplitudes or rates. No output from this cleaned edition has been regenerated or certified here.
+
+## Compare and use the result
+
+[UFO.sha256](UFO.sha256) records the exact Python files used in the tests, including generated headers. Use the [verification guide](../../../docs/METHOD.md) for byte comparisons and the [card procedure](../../../check/card/README.md) for the default parameters. Do not use the standalone card writer embedded in a generated UFO for particle quantum numbers.

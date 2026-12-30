@@ -1,0 +1,81 @@
+{
+  "model": "sextet_dirac_ym1h",
+  "archived_verdict": "pass",
+  "date": "2026-11-27T04:09:21",
+  "identity": {
+    "tested_particle_table_sha256": "756dc9a0be95060a9067002171fb0c01aec56b0ac06104120fd52bafb13285a1",
+    "archived_particle_table_sha256": "756dc9a0be95060a9067002171fb0c01aec56b0ac06104120fd52bafb13285a1"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "NC_x6c6",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.39851497047157836,
+      "observed": 0.39857,
+      "source": "verdict",
+      "relative_tolerance": 0.0012739760142509472,
+      "decision": "pass",
+      "error_pb": 3.639954e-05,
+      "ratio": 1.0001380864772946
+    },
+    {
+      "point": "NC_x6c1",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.36857066622496115,
+      "observed": 0.368592,
+      "source": "verdict",
+      "relative_tolerance": 0.0012510589757780961,
+      "decision": "pass",
+      "error_pb": 3.084611e-05,
+      "ratio": 1.0000578824550996
+    },
+    {
+      "point": "NC_x6c3",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.014891646040708693,
+      "observed": 0.014891,
+      "source": "verdict",
+      "relative_tolerance": 0.0012392183197904776,
+      "decision": "pass",
+      "error_pb": 1.1874e-06,
+      "ratio": 0.9999566172398319
+    },
+    {
+      "point": "CC_k2_8",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.4881603022609413,
+      "observed": 0.48823,
+      "source": "verdict",
+      "relative_tolerance": 0.0012445322901091698,
+      "decision": "pass",
+      "error_pb": 3.9796e-05,
+      "ratio": 1.000142776335429
+    },
+    {
+      "point": "CC_k2_5",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.30510018891308843,
+      "observed": 0.30511,
+      "source": "verdict",
+      "relative_tolerance": 0.001269696175149946,
+      "decision": "pass",
+      "error_pb": 2.7429e-05,
+      "ratio": 1.0000321569348958
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "5808cdc9b0ea858316e32971130ae00136a337b472f32a1a7d96bb3610a1d5fe"
+  },
+  "records_sha256": {
+    "verdict": "16fceec00f0ba6baf7befe102055f182bccb2ee607f656d9769f4627b96ebdea",
+    "sextet_reference": "cdc6dc29bfbb22e6c726ca40a19b8d7d8a30926f16cb67aa2726ed2bb70392f9",
+    "partonic_measurements": "a00972ad0990abac25cf5bb88dd3df463e730ce53cdedb68e2dea6dc660bde36"
+  }
+}

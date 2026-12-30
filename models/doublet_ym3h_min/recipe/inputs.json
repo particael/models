@@ -1,0 +1,20 @@
+{
+  "id": "doublet_ym3h_min",
+  "model": "VLL_Doublet_Ym3h_Min",
+  "version": "0.1",
+  "lagrangian": "LX2D",
+  "source_sha256": "95be2b8c732b5ec6c87be69bfbe61f279f1e35ea2583da270c167b8d9eb839ae",
+  "distributed_sha256": "ef12b2bfd2bf8caf161fc185b04fb0742c0e3c5d470e4ae5c73839a8e1bf2ac2",
+  "distributed_file": "doublet_ym3h_min.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": false,
+  "historical_summary_sha256": "df666eb448e2b4b412d6acccd1b240c730fe2f0ff0fb41709721e6ff23d3dab6",
+  "archive_sha256": "545653e31d7117f0d2d3dd66f103d03296f26d0306ca863bc09c6843b0b35c69",
+  "historical_sha256_prefix": "95be2b8c732b5ec6c87be69bfbe61f279f1e35ea2583da270c167b8d9eb839ae"
+}

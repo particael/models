@@ -1,0 +1,31 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_Singlet_Y3";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Altakach, Lamba, Maselek, Mitsou, Sakurai, arXiv:2204.03667v2 Eqs.(2.1),(2.3)"}
+};
+
+YMULTS1Y3 = 3;
+
+M$ClassesDescription = {
+  S[413] == { ClassName -> S1Y3, SelfConjugate -> False, Mass -> {MS1Y3C, Internal}, Width -> {WS1Y3, 0.}, QuantumNumbers -> {Q -> 3},
+    PropagatorLabel -> "S1Y3", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905113,
+    ParticleName -> "s1y3+++", AntiParticleName -> "s1y3---", FullName -> "scalar_singlet_y3: Q = 3" }
+};
+
+M$Parameters = {
+  MS1Y3 == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_singlet_y3: mass m (GeV), 2204.03667 Eq.(2.1) mass term" },
+  MS1Y3C == { ParameterType -> Internal, Value -> MS1Y3, Description -> "S1Y3 mass = m" }
+};
+
+DS1Y3[mu_] := del[S1Y3, mu] - I g1 YMULTS1Y3 B[mu] S1Y3;
+
+LS1Y3Kin := Block[{mu}, HC[DS1Y3[mu]] DS1Y3[mu] - MS1Y3^2 HC[S1Y3] S1Y3 ];
+
+LS1Y3 := LSM + LS1Y3Kin;

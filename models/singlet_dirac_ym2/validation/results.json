@@ -1,0 +1,68 @@
+{
+  "model": "singlet_dirac_ym2",
+  "archived_verdict": "pass",
+  "date": "2026-11-23",
+  "identity": {
+    "tested_particle_table_sha256": "180ae9c1a2f0faf27c1a53f63dd36241dbb3eba19507e7742f267cb4df521964",
+    "archived_particle_table_sha256": "180ae9c1a2f0faf27c1a53f63dd36241dbb3eba19507e7742f267cb4df521964"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "photon-1",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.04679525881753944,
+      "observed": 0.046792,
+      "source": "verdict",
+      "relative_tolerance": 0.001223858779278509,
+      "decision": "pass",
+      "error_pb": 3.4916e-06,
+      "ratio": 0.9999303600915609
+    },
+    {
+      "point": "photon-2",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.05577616707545105,
+      "observed": 0.055781,
+      "source": "verdict",
+      "relative_tolerance": 0.0013792635485201056,
+      "decision": "pass",
+      "error_pb": 7.0519e-06,
+      "ratio": 1.0000866485598126
+    },
+    {
+      "point": "ratio",
+      "quantity": "cross section ratio",
+      "unit": "1",
+      "expected": 0.8389830508474576,
+      "observed": 0.8388519388322189,
+      "source": "verdict",
+      "decision": "pass",
+      "deviation_sigma": 1.0647055572782886,
+      "limit_sigma": 3
+    },
+    {
+      "point": "vll_singlet_ym2__NC0",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.04240606219066059,
+      "observed": 0.042409,
+      "source": "electroweak_verdict",
+      "relative_tolerance": 0.0012174892121955246,
+      "decision": "pass",
+      "error_pb": 3.0745e-06,
+      "ratio": 1.000069278051006
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "c0df8159849b73ca918c275dfc67245eed400f74aba0e3dc8de5de2f7bd75049",
+    "acceptance_criteria_ZW": "2c55fb073d551e9a0ec605d521142a3a01f71d69b495166827aa011b22f9e888"
+  },
+  "records_sha256": {
+    "verdict": "2c3d754fb991236cafe14da8017768040091aea510101dbdd900b4d14d06efb1",
+    "electroweak_verdict": "1357c09b6e46ae6f571d01c333c1e672462b8d5a995af4baeb8608f2d32db447"
+  }
+}

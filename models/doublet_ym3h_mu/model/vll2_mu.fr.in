@@ -1,0 +1,76 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "VLL_Doublet_Ym3h_MuMix"@@SM_1@@"Particael"},
+  Version    -> "1.0",
+  Date       -> "25.11.2026",
+  References -> {"T. Ma, B. Zhang, G. Cacciapaglia, arXiv:1404.2375 Eqs.(1)-(3),(5)-(10),(12)-(13)"}
+};
+
+IndexRange[Index[LepGen]] = Range[4];  IndexStyle[LepGen, f];
+
+M$ClassesDescription = {
+
+  @@SM_2@@, X1@@SM_3@@LepGen]},
+    FlavorIndex      -> LepGen@@SM_4@@@@SM_5@@, {MX1, Internal@@SM_6@@ 0, {WX1, 6.7921234122*^-02@@SM_7@@ @@SM_8@@, "X1"@@SM_9@@, 9904262@@SM_10@@, "xd1-"@@SM_11@@, "xd1+"@@SM_12@@, "Doublet X- (Q=-1)"}
+  },
+
+  F[100] == {
+    ClassName        -> X2@@SM_13@@MX2@@SM_14@@WX2, 7.0816048893*^-02@@SM_15@@ -2@@SM_16@@ "X2"@@SM_17@@ 9904272,
+    ParticleName     -> "xd2--",
+    AntiParticleName -> "xd2++",
+    FullName         -> "Doublet X-- (Q=-2)"
+  @@SM_18@@,ff2@@SM_19@@ UL3[ff,ff2] l[sp2,ff2@@SM_20@@,ff2@@SM_21@@ UR3[ff,ff2] l[sp2,ff2]] }
+  },
+
+  F[101] == {
+    ClassName      -> XD@@SM_22@@ -3@@SM_23@@
+      XD[sp1_,1@@SM_24@@ @@SM_25@@4] + ProjP[sp1,sp2] UR4[ff2] l[sp2,ff2] ],
+      XD[sp1_,2] :> X2[sp1] }
+  }
+};
+
+M$Parameters = {
+  MVX @@SM_26@@ XDIN@@SM_27@@ 600.0,
+    Description   -> "vector-like mass M1 of the doublet ([MZC2] Eq.(2)) = X-- mass (Eq.(6)), GeV" },
+  lamX @@SM_28@@ ComplexParameter -> False, BlockName -> XDIN@@SM_29@@0*^-03,
+    Description   -> "lambda = |v_mu|^2 ([MZC2] Eq.(8)), 0 <= lambda < 1" },
+  sX @@SM_30@@ ComplexParameter -> False, Value -> Sqrt[lamX],
+    Description   -> "right-handed mixing |v_mu| ([MZC2] Eqs.(7),(8))" },
+  cX @@SM_31@@ ComplexParameter -> False@@SM_32@@ lamX],
+    Description   -> "cosine of the right-handed mixing = M1/M2 ([MZC2] Eq.(9))" },
+  MX1 @@SM_33@@ ComplexParameter -> False, Value -> MVX/cX,
+    Description   -> "X- mass M2 = M1/Sqrt[1-lambda] ([MZC2] Eq.(9))" },
+  MX2 @@SM_34@@ ComplexParameter -> False, Value -> MVX,
+    Description   -> "X-- mass = M1 ([MZC2] Eq.(6))" },
+  yX @@SM_35@@ ComplexParameter -> False, Value -> Sqrt[2] sX MX1/vev@@SM_36@@
+    Description   -> "lambda2 of [MZC2] Eq.(2) for the muon: |m2| = yX vev/Sqrt[2] = Sqrt[lambda] M2 (Eqs.(3),(7))" },
+  ylg @@SM_37@@ ComplexParameter @@SM_38@@Generation]}, AllowSummation -> True@@SM_39@@
+    Value -> {ylg[@@SM_40@@ Me/vev, ylg[2] -> 0, ylg[@@SM_41@@ MTA/vev},
+    Description -> "gauge-basis SM lepton Yukawas lambda1 (e, tau as SM.fr; muon massless)" },
+  UL3 @@SM_42@@ ComplexParameter @@SM_43@@Generation], Index[LepGen]},
+    Value -> {UL3[1,1] -> 1, UL3[1,2] -> 0, UL3@@SM_44@@ UL3[1,4] -> 0,
+              UL3[2,1] -> 0, UL3[2,2] -> 1, UL3@@SM_45@@ UL3[2,4] -> 0,
+              UL3@@SM_46@@ UL3@@SM_47@@ UL3@@SM_48@@, UL3[3,4] -> 0},
+    Description -> "left-handed charged leptons: no mixing (massless muon)" },
+  UR3 @@SM_49@@ ComplexParameter @@SM_50@@Generation], Index[LepGen]},
+    Value -> {UR3[1,1] -> 1, UR3[1,2] -> 0, UR3@@SM_51@@ UR3[1,4] -> 0,
+              UR3[2,1] -> 0, UR3[2,2] -> cX, UR3@@SM_52@@ UR3[2,4] -> sX,
+              UR3@@SM_53@@ UR3@@SM_54@@ UR3@@SM_55@@, UR3[3,4] -> 0},
+    Description -> "right-handed mixing: gauge e_R, mu_R, tau_R rows; columns = mass states" },
+  UR4 @@SM_56@@ ComplexParameter @@SM_57@@LepGen]},
+    Value -> {UR4[1] -> 0, UR4[2] -> -sX, UR4[3] -> 0, UR4[4] -> cX},
+    Description -> "right-handed mixing: gauge X-_R row" }
+};
+
+LXKin @@SM_58@@ @@SM_59@@ @@SM_60@@ + XDbar@@SM_61@@XD@@SM_62@@];
+
+LXMass @@SM_63@@},
+  ExpandIndices[ -MVX XDbar[sp,ii].XD[sp,ii], FlavorExpand -> SU2D]];
+
+LXYuk @@SM_64@@ ff@@SM_65@@ ylg[ff] LLbar[sp,ii,ff].lR[sp,ff] Phi[ii]
+     - yX XDbar[sp,ii].lR[sp,2] Eps[ii,jj] Phibar@@SM_66@@;
+  (yuk + HC[yuk]) /. feynmangaugerules];
+
+LNuR @@SM_67@@ I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LDoubletMu := LSM + LXKin + LXMass + LXYuk + LNuR;

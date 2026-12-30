@@ -1,0 +1,474 @@
+{
+  "model": "vlq_tb",
+  "archived_verdict": "pass",
+  "date": "2026-11-25T06:11:18",
+  "identity": {
+    "tested_particle_table_sha256": "3c7865cc15290486aa7d9040ce4544a67e216e63e03e0747cacaa80ffb670026",
+    "archived_particle_table_sha256": "6014343177940d8f80887770621f8b8b7ed7bb5bc906b90a6d4a47c10dfd594c",
+    "old_to_new_PDG": {
+      "9907001": 9907201,
+      "9907003": 9907203
+    }
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "P1_u0p10_d0p10_m1000",
+      "quantity": "T_Wb",
+      "unit": "GeV",
+      "expected": 3.3410717467784408,
+      "observed": 3.3410717467784403,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P1_u0p10_d0p10_m1000",
+      "quantity": "T_Zt",
+      "unit": "GeV",
+      "expected": 1.4840870931220023,
+      "observed": 1.4840870931220018,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P1_u0p10_d0p10_m1000",
+      "quantity": "T_Ht",
+      "unit": "GeV",
+      "expected": 1.8008160744579846,
+      "observed": 1.800816074457985,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P1_u0p10_d0p10_m1000",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 3.047700772359351,
+      "observed": 3.0477007723593514,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P1_u0p10_d0p10_m1000",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 1.6246613759623714,
+      "observed": 1.624661375962371,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P1_u0p10_d0p10_m1000",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 1.5749062002464382,
+      "observed": 1.574906200246439,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P2_u0p10_d0_m1000",
+      "quantity": "T_Wb",
+      "unit": "GeV",
+      "expected": 0.09801486795578662,
+      "observed": 0.09801486795578664,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P2_u0p10_d0_m1000",
+      "quantity": "T_Zt",
+      "unit": "GeV",
+      "expected": 1.4840870931220023,
+      "observed": 1.4840870931220018,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P2_u0p10_d0_m1000",
+      "quantity": "T_Ht",
+      "unit": "GeV",
+      "expected": 1.8008160744579846,
+      "observed": 1.800816074457985,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P2_u0p10_d0_m1000",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 3.033257079405257,
+      "observed": 3.0332570794052565,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P2_u0p10_d0_m1000",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P2_u0p10_d0_m1000",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P3_u0_d0p10_m1000",
+      "quantity": "T_Wb",
+      "unit": "GeV",
+      "expected": 3.281020051464822,
+      "observed": 3.281020051464822,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P3_u0_d0p10_m1000",
+      "quantity": "T_Zt",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P3_u0_d0p10_m1000",
+      "quantity": "T_Ht",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P3_u0_d0p10_m1000",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 6.730340332720791e-05,
+      "observed": 6.730340332720791e-05,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P3_u0_d0p10_m1000",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 1.6486081007762559,
+      "observed": 1.6486081007762556,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P3_u0_d0p10_m1000",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 1.598602665372492,
+      "observed": 1.598602665372493,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P4_u0p20_d0p05_m1500",
+      "quantity": "T_Wb",
+      "unit": "GeV",
+      "expected": 3.2562051315040668,
+      "observed": 3.2562051315040654,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P4_u0p20_d0p05_m1500",
+      "quantity": "T_Zt",
+      "unit": "GeV",
+      "expected": 20.435876016255328,
+      "observed": 20.435876016255328,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P4_u0p20_d0p05_m1500",
+      "quantity": "T_Ht",
+      "unit": "GeV",
+      "expected": 22.333913661628355,
+      "observed": 22.333913661628355,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P4_u0p20_d0p05_m1500",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 40.59066999212448,
+      "observed": 40.59066999212452,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P4_u0p20_d0p05_m1500",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 1.30478820830779,
+      "observed": 1.3047882083077902,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P4_u0p20_d0p05_m1500",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 1.2861982075512752,
+      "observed": 1.2861982075512752,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P5_u0p05_d0p20_m700",
+      "quantity": "T_Wb",
+      "unit": "GeV",
+      "expected": 4.50194664915529,
+      "observed": 4.50194664915529,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P5_u0p05_d0p20_m700",
+      "quantity": "T_Zt",
+      "unit": "GeV",
+      "expected": 0.11630091712493097,
+      "observed": 0.11630091712493093,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P5_u0p05_d0p20_m700",
+      "quantity": "T_Ht",
+      "unit": "GeV",
+      "expected": 0.16890848240823428,
+      "observed": 0.16890848240823414,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P5_u0p05_d0p20_m700",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 0.2488090635074447,
+      "observed": 0.2488090635074447,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P5_u0p05_d0p20_m700",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 2.2873697995136753,
+      "observed": 2.2873697995136757,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P5_u0p05_d0p20_m700",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 2.151604728045335,
+      "observed": 2.151604728045334,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P6_u0p30_d0p30_m500",
+      "quantity": "T_Wb",
+      "unit": "GeV",
+      "expected": 3.803725722523878,
+      "observed": 3.8037257225238794,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P6_u0p30_d0p30_m500",
+      "quantity": "T_Zt",
+      "unit": "GeV",
+      "expected": 1.1449068826874769,
+      "observed": 1.1449068826874778,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P6_u0p30_d0p30_m500",
+      "quantity": "T_Ht",
+      "unit": "GeV",
+      "expected": 2.2253239662207633,
+      "observed": 2.225323966220764,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P6_u0p30_d0p30_m500",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 2.550172268235707,
+      "observed": 2.5501722682357055,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P6_u0p30_d0p30_m500",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 1.7034361870597698,
+      "observed": 1.7034361870597707,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "P6_u0p30_d0p30_m500",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 1.5053088432319113,
+      "observed": 1.5053088432319108,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "t_Wb",
+      "unit": "GeV",
+      "expected": 1.4668768693401673,
+      "observed": 1.4668768693401673,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "ratio": 1.0
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "h_bb",
+      "unit": "GeV",
+      "expected": 0.005390686522769101,
+      "observed": 0.005390686522769101,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "ratio": 1.0
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "Z_bb",
+      "unit": "GeV",
+      "expected": 0.36277728022939065,
+      "observed": 0.36277728022939065,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "ratio": 1.0
+    },
+    {
+      "point": "Q1_gg_TT",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.6568688069758247,
+      "observed": 0.655345,
+      "source": "verdict",
+      "relative_tolerance": 0.006622276816028199,
+      "decision": "pass",
+      "error_pb": 0.001228177,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "Q2_uu_TT",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.6200230215502396,
+      "observed": 0.62003,
+      "source": "verdict",
+      "relative_tolerance": 0.001345820363530797,
+      "decision": "pass",
+      "error_pb": 7.1473e-05,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "Q3_gg_BB",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.6566596721641844,
+      "observed": 0.657597,
+      "source": "verdict",
+      "relative_tolerance": 0.006235635199065689,
+      "decision": "pass",
+      "error_pb": 0.001147646,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "E1_uu_TT_off",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.006285181147455517,
+      "observed": 0.00628285,
+      "source": "verdict",
+      "relative_tolerance": 0.003399902591976571,
+      "decision": "pass",
+      "error_pb": 5.026076e-06,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "E2_uu_BB_off",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.005504367298925215,
+      "observed": 0.00550377,
+      "source": "verdict",
+      "relative_tolerance": 0.003527095427316185,
+      "decision": "pass",
+      "error_pb": 4.636184e-06,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "EW_udbar_TBbar_off",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.023131449497119826,
+      "observed": 0.0230929,
+      "source": "verdict",
+      "relative_tolerance": 0.0035778377769790717,
+      "decision": "pass",
+      "error_pb": 1.984325e-05,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "L1_lib_gg_TT",
+      "quantity": "comparison ratio",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0023605886975564,
+      "source": "verdict",
+      "relative_tolerance": 0.008669054881241641,
+      "decision": "pass"
+    },
+    {
+      "point": "L2_lib_gg_BB",
+      "quantity": "comparison ratio",
+      "unit": "1",
+      "expected": 1,
+      "observed": 0.9977052815021967,
+      "source": "verdict",
+      "relative_tolerance": 0.00860875048056373,
+      "decision": "pass"
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "a68df68fd1d2c6bb784c7215b6d33a3cfdc68b9f59d2c95def24135316d00cc6"
+  },
+  "records_sha256": {
+    "verdict": "26b58137b1469d9ea87fa69caf9c8149206e069c857da306a544683cb4127135",
+    "PDG_mapping": "16a37f15a1a454664bb6928fada462acf3221ba65d3d6852956495cef6cd2aa8",
+    "PDG_raw_comparison": "50e6f792e07751a955dc347373cc82cc0d4c556b17d6dd77139f38778f3aa45c",
+    "PDG_python3_comparison": "32fc787ea25e3426b9019114ff36b69831b2fc6e299679141b04231e5323e400",
+    "reference": "cef8e513ce3e6fac907ebffe19254d42a4a4b77dede4e0d10536bbd48e0c334d",
+    "partonic_points": "91f4455b489b9b7852168bba65ad253ae07ab16ac264186934b59ccf77010b05"
+  }
+}

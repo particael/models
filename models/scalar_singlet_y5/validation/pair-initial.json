@@ -1,0 +1,34 @@
+{
+  "model": "scalar_singlet_y5",
+  "version": "pair-1",
+  "process": "a a > s1y5+++++ s1y5-----",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 1000.0,
+    "twice_spin": 0,
+    "charge": 5.0,
+    "colour_dimension": 1,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 3,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 2500.0,
+      "expected_pb": 5.693471202754302,
+      "observed_pb": 5.693471202754298,
+      "relative_error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 3333.333333333334,
+      "expected_pb": 3.696356381280442,
+      "observed_pb": 3.6963563812799807,
+      "relative_error": 1.247890679678676e-13,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

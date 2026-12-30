@@ -1,0 +1,185 @@
+{
+  "model": "vlq_xtb",
+  "shared_inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "MW": 79.82435974619784,
+    "SW2": 0.23369913342182447,
+    "g": 0.6483971671950268,
+    "vev": 246.2205690734859,
+    "MH": 125.0,
+    "MT": 172.0,
+    "MB": 4.7,
+    "WZ": 2.4952,
+    "WW": 2.085
+  },
+  "points": {
+    "P1_s0p10_m1000": {
+      "parameters": {
+        "mT": 1000.0,
+        "sLu": 0.1
+      }
+    },
+    "P2_s0p05_m1000": {
+      "parameters": {
+        "mT": 1000.0,
+        "sLu": 0.05
+      }
+    },
+    "P3_s0p20_m1000": {
+      "parameters": {
+        "mT": 1000.0,
+        "sLu": 0.2
+      }
+    },
+    "P4_s0p10_m1500": {
+      "parameters": {
+        "mT": 1500.0,
+        "sLu": 0.1
+      }
+    },
+    "P5_s0p20_m700": {
+      "parameters": {
+        "mT": 700.0,
+        "sLu": 0.2
+      }
+    },
+    "P6_s0p30_m500": {
+      "parameters": {
+        "mT": 500.0,
+        "sLu": 0.3
+      }
+    },
+    "SM_limit": {
+      "configuration": "OFF"
+    },
+    "Q1_gg_TT": {
+      "sets": [
+        "MVT 1000",
+        "sLu 0.1",
+        "WVT 0",
+        "WVX 0",
+        "WVB 0"
+      ],
+      "proc": "g g > vlt vlt~",
+      "seed": 7330001,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "Q2_uu_TT": {
+      "sets": [
+        "MVT 1000",
+        "sLu 0.1",
+        "WVT 0",
+        "WVX 0",
+        "WVB 0"
+      ],
+      "proc": "u u~ > vlt vlt~ QED=0",
+      "seed": 7330002,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "Q3_gg_XX": {
+      "sets": [
+        "MVT 1000",
+        "sLu 0.1",
+        "WVT 0",
+        "WVX 0",
+        "WVB 0"
+      ],
+      "proc": "g g > vlx vlx~",
+      "seed": 7330003,
+      "M": 995.1360911955711,
+      "sqrt_s": 3000.0
+    },
+    "Q4_gg_BB": {
+      "sets": [
+        "MVT 1000",
+        "sLu 0.1",
+        "WVT 0",
+        "WVX 0",
+        "WVB 0"
+      ],
+      "proc": "g g > vlb vlb~",
+      "seed": 7330004,
+      "M": 1004.5520284059647,
+      "sqrt_s": 3000.0
+    },
+    "E1_uu_XX_off": {
+      "sets": [
+        "MVT 1000",
+        "sLu 0",
+        "WVT 0",
+        "WVX 0",
+        "WVB 0"
+      ],
+      "proc": "u u~ > vlx vlx~ QCD=0",
+      "seed": 7330005,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "E2_uu_BB_off": {
+      "sets": [
+        "MVT 1000",
+        "sLu 0",
+        "WVT 0",
+        "WVX 0",
+        "WVB 0"
+      ],
+      "proc": "u u~ > vlb vlb~ QCD=0",
+      "seed": 7330006,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "EW_udbar_XTbar_off": {
+      "sets": [
+        "MVT 1000",
+        "sLu 0",
+        "WVT 0",
+        "WVX 0",
+        "WVB 0"
+      ],
+      "proc": "u d~ > vlx vlt~",
+      "seed": 7330007,
+      "M": 1000.0,
+      "sqrt_s": 3000.0
+    },
+    "L1_lib_gg_TT": {
+      "sets": [
+        "MTP 1000",
+        "WTP 0",
+        "WBP 0",
+        "WX 0",
+        "WY 0"
+      ],
+      "proc": "g g > tp tp~",
+      "seed": 7330008,
+      "sqrt_s": 3000.0
+    },
+    "L2_lib_gg_XX": {
+      "sets": [
+        "MX 995.1360912",
+        "WTP 0",
+        "WBP 0",
+        "WX 0",
+        "WY 0"
+      ],
+      "proc": "g g > x x~",
+      "seed": 7330009,
+      "sqrt_s": 3000.0
+    },
+    "L3_lib_gg_BB": {
+      "sets": [
+        "MBP 1004.552028",
+        "WTP 0",
+        "WBP 0",
+        "WX 0",
+        "WY 0"
+      ],
+      "proc": "g g > bp bp~",
+      "seed": 7330010,
+      "sqrt_s": 3000.0
+    }
+  }
+}

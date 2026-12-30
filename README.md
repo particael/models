@@ -1,58 +1,47 @@
 # Particael models
 
-Particle-physics models that carry their evidence with them.
+[Browse 73 model records](models/README.md) · [Read the validation method](docs/METHOD.md) · [Get the index as JSON](models/index.json)
 
-Model files for MadGraph are usually published without a record of how they were checked. The model list MadGraph maintains checks that a file unpacks and has the right shape; it does not check the physics. Here, every model comes with a validation record: the acceptance criteria written before the run, the parameter points used, the numbers measured against printed formulas, the verdict, and a plain list of what was not compared. Criteria that were not met stay in the record.
+Particael implements published particle-physics models in FeynRules. Each record includes our source input, field assignments, references, parameter points, generation instructions and numerical tests. The records work independently of the Particael application.
 
-This repository also holds the small checking tool that applies the same independent checks (conjugate-vertex consistency, chiral structure, charge conservation, kinetic terms) to any UFO model, yours included.
+## Start with a model
 
-## Check a model in one command
+- [Vector-like lepton doublet](models/doublet_ym3h_min/MODEL.md) includes a direct model input and charged and neutral current checks.
+- [Vector-like quarks](models/vlq_tb/MODEL.md) illustrate how to assemble a modified Standard Model sector using a licensed local source.
+- [Mixed scalars](models/uretec_czz18_slr2/MODEL.md) include a regression test that distinguishes a previously incorrect coupling order.
 
+Follow the selected model's `recipe/GENERATE_UFO.md` and the [parameter card guide](check/card/README.md). The inputs were prepared with FeynRules 2.3.49 and Wolfram 15.0. The checked Python 3 exports were run with MadGraph5_aMC@NLO 3.5.17. The repository contains no generated UFO or external Standard Model code. See [which files were tested](docs/METHOD.md) before comparing a fresh export.
+
+## What passed
+
+| Check | Coverage | Evidence |
+|---|---:|---|
+| Default card round trip | 73 models, 280 new particle identifiers | [Card procedure](check/card/README.md) |
+| Structural consistency | 9,685 vertex pairs | [Checking tool](check/README.md) |
+| MadGraph tree checks | 1,107 checks on 333 processes | [Process method](docs/METHOD.md) |
+| Independent Born rates | 146 comparisons on 73 channels | [Two-energy test](check/pair/README.md) |
+| Additional electroweak currents | 48 comparisons on 16 channels | [Electroweak test](check/ew16/README.md) |
+| Scalar trilinear order | 18 pairs in four models | [Positive and negative controls](check/slr/SLR-validation.md) |
+
+Earlier attempts remain visible. The first rate comparison mixed finite-width amplitudes with zero-width predictions. It missed the bound for 27 models. The [follow-up](check/width/README.md) reproduces all 142 photon-channel measurements with their actual widths. The matched Born checks use the original numerical threshold. The [legacy card comparison](docs/legacy_static.md) records a separate problem with the standalone writer bundled in some exports.
+
+These are tree-level checks at stated parameter points. Select a record to see its limitations, previous decisions and any changes in particle identifiers. Historical measurements are separate from the current tests.
+
+## Check the records locally
+
+With Python 3.12, run the following from the repository root. This checks file integrity and record consistency without importing any generated model.
+
+```sh
+python3 -B check/verify_records.py
 ```
-particael-check path/to/your_model_UFO
+
+To run structural checks on a **trusted** local UFO, use an isolated environment. The tool executes Python code from the supplied folder.
+
+```sh
+cd check
+python3 -B -m particael_check "$UFO" --strict
 ```
 
-> Placeholder. To be confirmed when the tool is packaged: name, install line and output format are not final.
+## Attribution and reuse
 
-The tool needs only a standard Python installation. It reads the UFO folder; it does not run MadGraph.
-
-## What a model folder contains
-
-Each folder under `models/` is one model:
-
-| File or folder | Content |
-|---|---|
-| `MODEL.md` | Source paper and equation, fields and representations, our choices (labelled as ours), limits, version, how to cite |
-| `model/` | The model input (field list, FeynRules model file) |
-| `parameter_points/` | Parameter points used in validation and for a first run |
-| `validation/` | Criteria (written before the run), measured results, verdict, what was not compared |
-| `recipe/` | Steps to generate the UFO yourself, and the expected checksums of the generated files |
-| `CITATION.cff` | Citation for this model record (cite the source paper first) |
-
-Models in this repository: {{MODEL_COUNT}}. Index: [`models/README.md`](models/README.md).
-
-## What is not included, and why
-
-- **Generated UFO files.** The UFO files for these models were produced with the free Wolfram Engine, whose licence terms do not clearly allow us to redistribute that output in an open project. We publish what we wrote ourselves instead: the model input, parameter points, validation records and verdicts. You generate the UFO with your own licensed Mathematica and FeynRules, following `recipe/`; the expected checksums let you confirm that you obtained the same files we validated.
-- **Models taken from the literature.** This repository holds only models written by Particael. Models from papers by other authors are theirs to publish. Where our checks found an inconsistency in a published model, the record is kept in `findings/` in a form its authors can verify.
-- **Anything from the application itself.** Only the contributions listed above are open.
-
-## Compatibility
-
-Each model states the MadGraph versions it was run with in `MODEL.md`: {{MG5_VERSIONS}}. All Python in this repository targets Python 3.
-
-## Contributing and reporting problems
-
-See [`CONTRIBUTING.md`](CONTRIBUTING.md). Questions and problem reports are answered within {{RESPONSE_TARGET}}.
-
-## Citing
-
-Cite the source paper of the model first, then the model record. A [`CITATION.cff`](CITATION.cff) for the repository is included; each release has its own DOI ({{DOI_POLICY}}).
-
-## Licence
-
-MIT, see [`LICENSE`](LICENSE). The standard library files that FeynRules writes into every UFO keep their original notices.
-
-## About
-
-Maintained by Particael (https://particael.com), which develops a desktop application for particle-physics event generation. The models here are plain MadGraph models and work without it.
+Cite the original papers listed in each model record first, then identify the [Particael contribution](CITATION.cff) by commit. Our code, inputs and documentation are under the [MIT licence](LICENSE). External software and model sources retain their own terms. See [contributing](CONTRIBUTING.md) for corrections and [the changelog](CHANGELOG.md) for the scope of this snapshot.

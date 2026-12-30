@@ -1,0 +1,311 @@
+{
+  "version": "pair-1",
+  "tolerance": 1e-07,
+  "photon_beta": [
+    0.6,
+    0.8
+  ],
+  "portal_energy_GeV": [
+    500,
+    1000
+  ],
+  "nodes": 24,
+  "models": {
+    "doublet_dirac_ym5h": {
+      "process": "a a > d2e2--- d2e2+++",
+      "overrides": {}
+    },
+    "doublet_ym3h_min": {
+      "process": "a a > x2d2-- x2d2++",
+      "overrides": {}
+    },
+    "doublet_ym3h_mu": {
+      "process": "a a > xd2++ xd2--",
+      "overrides": {}
+    },
+    "excited_quarks": {
+      "process": "a a > uex uex~",
+      "overrides": {
+        "fS": 0,
+        "fW": 0,
+        "fB": 0
+      }
+    },
+    "higgs_portal_vector": {
+      "process": "t t~ > vdm vdm",
+      "overrides": {}
+    },
+    "lstar_emu": {
+      "process": "a a > ex- ex+ QED=2 NPM=0 NPC=0",
+      "overrides": {}
+    },
+    "mw_octet": {
+      "process": "a a > s8p s8m",
+      "overrides": {}
+    },
+    "pvll_mu": {
+      "process": "a a > mup mup~",
+      "overrides": {}
+    },
+    "quadruplet_ym1h": {
+      "process": "a a > q4a4-- q4a4++",
+      "overrides": {}
+    },
+    "quadruplet_ym3h": {
+      "process": "a a > q4b4--- q4b4+++",
+      "overrides": {}
+    },
+    "quadruplet_ym5h": {
+      "process": "a a > q4c4---- q4c4++++",
+      "overrides": {}
+    },
+    "quintuplet_dirac_y0": {
+      "process": "a a > q5a1++ q5a1--",
+      "overrides": {}
+    },
+    "quintuplet_dirac_ym1": {
+      "process": "a a > q5b5--- q5b5+++",
+      "overrides": {}
+    },
+    "quintuplet_dirac_ym2": {
+      "process": "a a > q5c5---- q5c5++++",
+      "overrides": {}
+    },
+    "quintuplet_dirac_ym3": {
+      "process": "a a > q5d5----- q5d5+++++",
+      "overrides": {}
+    },
+    "quintuplet_majorana_y0": {
+      "process": "a a > q5m++ q5m--",
+      "overrides": {}
+    },
+    "scalar_doublet_y3h": {
+      "process": "a a > s2d1++ s2d1--",
+      "overrides": {}
+    },
+    "scalar_quadruplet_y3h": {
+      "process": "a a > s4a1+++ s4a1---",
+      "overrides": {}
+    },
+    "scalar_quintuplet_y2": {
+      "process": "a a > s5a1++++ s5a1----",
+      "overrides": {}
+    },
+    "scalar_septuplet_y0": {
+      "process": "a a > s7a1+++ s7a1---",
+      "overrides": {}
+    },
+    "scalar_sextuplet_y1h": {
+      "process": "a a > s6a1+++ s6a1---",
+      "overrides": {}
+    },
+    "scalar_singlet_y3": {
+      "process": "a a > s1y3+++ s1y3---",
+      "overrides": {}
+    },
+    "scalar_singlet_y4": {
+      "process": "a a > s1y4++++ s1y4----",
+      "overrides": {}
+    },
+    "scalar_singlet_y5": {
+      "process": "a a > s1y5+++++ s1y5-----",
+      "overrides": {}
+    },
+    "scalar_singlet_y6": {
+      "process": "a a > s1y6++++++ s1y6------",
+      "overrides": {}
+    },
+    "scalar_singlet_y7": {
+      "process": "a a > s1y7+++++++ s1y7-------",
+      "overrides": {}
+    },
+    "scalar_singlet_y8": {
+      "process": "a a > s1y8++++++++ s1y8--------",
+      "overrides": {}
+    },
+    "scalar_singlet_z3": {
+      "process": "t t~ > sz3 sz3~",
+      "overrides": {}
+    },
+    "sextet_dirac_ym1h": {
+      "process": "a a > x6c6--- x6c6+++",
+      "overrides": {}
+    },
+    "singlet_dirac_ym2": {
+      "process": "a a > s1c-- s1c++",
+      "overrides": {}
+    },
+    "singlet_dirac_ym3": {
+      "process": "a a > s1d--- s1d+++",
+      "overrides": {}
+    },
+    "singlet_dirac_ym4": {
+      "process": "a a > s1e---- s1e++++",
+      "overrides": {}
+    },
+    "singlet_dirac_ym5": {
+      "process": "a a > s1f----- s1f+++++",
+      "overrides": {}
+    },
+    "singlet_dirac_ym6": {
+      "process": "a a > s1g------ s1g++++++",
+      "overrides": {}
+    },
+    "singlet_dirac_ym7": {
+      "process": "a a > s1h------- s1h+++++++",
+      "overrides": {}
+    },
+    "singlet_dirac_ym8": {
+      "process": "a a > s1k-------- s1k++++++++",
+      "overrides": {}
+    },
+    "triplet_dirac_y0": {
+      "process": "a a > q3n1+ q3n1-",
+      "overrides": {}
+    },
+    "triplet_dirac_ym2": {
+      "process": "a a > q3c3--- q3c3+++",
+      "overrides": {}
+    },
+    "triplet_dirac_ym3": {
+      "process": "a a > q3f3---- q3f3++++",
+      "overrides": {}
+    },
+    "triplet_ym1_min": {
+      "process": "a a > x3t3-- x3t3++",
+      "overrides": {}
+    },
+    "triplet_ym1_tau": {
+      "process": "a a > sl2-- sl2++",
+      "overrides": {}
+    },
+    "uretec_acfm21_fib": {
+      "process": "a a > pla pla~",
+      "overrides": {}
+    },
+    "uretec_acfm21_fiib": {
+      "process": "a a > pla pla~",
+      "overrides": {}
+    },
+    "uretec_acfm21_fiiiam32": {
+      "process": "a a > pqa pqa~",
+      "overrides": {}
+    },
+    "uretec_acfm21_fiiiap12": {
+      "process": "a a > pqa pqa~",
+      "overrides": {}
+    },
+    "uretec_acfm21_fiiibm56": {
+      "process": "a a > pla pla~",
+      "overrides": {}
+    },
+    "uretec_acfm21_fiiibp76": {
+      "process": "a a > pla pla~",
+      "overrides": {}
+    },
+    "uretec_acfm21_siib": {
+      "process": "a a > phu phu~",
+      "overrides": {}
+    },
+    "uretec_acfm21_siiib": {
+      "process": "a a > phu phu~",
+      "overrides": {}
+    },
+    "uretec_acfm21_svib": {
+      "process": "a a > phu phu~",
+      "overrides": {}
+    },
+    "uretec_ahcm16_b_ic": {
+      "process": "a a > qpu qpu~",
+      "overrides": {}
+    },
+    "uretec_czz18_ll3": {
+      "process": "a a > f- f+",
+      "overrides": {}
+    },
+    "uretec_czz18_ll4": {
+      "process": "a a > f- f+",
+      "overrides": {}
+    },
+    "uretec_czz18_ll7": {
+      "process": "a a > f++ f--",
+      "overrides": {}
+    },
+    "uretec_czz18_rr3": {
+      "process": "a a > f- f+",
+      "overrides": {}
+    },
+    "uretec_czz18_rr4": {
+      "process": "a a > f+ f-",
+      "overrides": {}
+    },
+    "uretec_czz18_rr5": {
+      "process": "a a > f-- f++",
+      "overrides": {}
+    },
+    "uretec_czz18_rr7": {
+      "process": "a a > f+ f-",
+      "overrides": {}
+    },
+    "uretec_czz18_rr8": {
+      "process": "a a > f++ f--",
+      "overrides": {}
+    },
+    "uretec_czz18_rr9": {
+      "process": "a a > f3- f3+",
+      "overrides": {}
+    },
+    "uretec_czz18_slr10": {
+      "process": "a a > sp1+ sp1-",
+      "overrides": {}
+    },
+    "uretec_czz18_slr2": {
+      "process": "a a > sp1+ sp1-",
+      "overrides": {}
+    },
+    "uretec_czz18_slr6": {
+      "process": "a a > sp1+ sp1-",
+      "overrides": {}
+    },
+    "uretec_czz18_slr7": {
+      "process": "a a > sp1+ sp1-",
+      "overrides": {}
+    },
+    "uretec_ll1": {
+      "process": "a a > f- f+",
+      "overrides": {}
+    },
+    "uretec_t3b_p1": {
+      "process": "a a > s1+ s1-",
+      "overrides": {}
+    },
+    "uretec_t3c_m1": {
+      "process": "a a > x1+ x1-",
+      "overrides": {}
+    },
+    "uretec_t3c_p1": {
+      "process": "a a > x++ x--",
+      "overrides": {}
+    },
+    "vlq_by": {
+      "process": "a a > vly vly~",
+      "overrides": {}
+    },
+    "vlq_tb": {
+      "process": "a a > vlb vlb~",
+      "overrides": {}
+    },
+    "vlq_tby": {
+      "process": "a a > vly vly~",
+      "overrides": {}
+    },
+    "vlq_xt": {
+      "process": "a a > vlx vlx~",
+      "overrides": {}
+    },
+    "vlq_xtb": {
+      "process": "a a > vlb vlb~",
+      "overrides": {}
+    }
+  }
+}

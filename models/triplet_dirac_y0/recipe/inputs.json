@@ -1,0 +1,20 @@
+{
+  "id": "triplet_dirac_y0",
+  "model": "Particael_VLL_Triplet_Dirac_Y0",
+  "version": "1.0",
+  "lagrangian": "LQ3N",
+  "source_sha256": "a7012ac408af8abc2a85266ae1c72d1ea1e2407ec2a310270b7d2f5fa86c936f",
+  "distributed_sha256": "7a9c5492846e0859ff234b0bfa5fcea740673aa55ef661d47fd224007465eee5",
+  "distributed_file": "triplet_dirac_y0.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "e5c71cb1d846daeb51373bcef27b79c643bec2db9f70f00bc31599602dc488f3",
+  "archive_sha256": "598fa8fcff4a305752ac97213fe3f21ce179e105d1e1b9ed43515bf209c5bcb4"
+}

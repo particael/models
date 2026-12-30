@@ -1,0 +1,204 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_ACFM21_SIIIB";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version -> "2.4",
+  Date -> "25.11.2026",
+  References -> {"G. Arcadi, L. Calibbi, M. Fedele, F. Mescia, Systematic approach to B-physics anomalies and t-channel dark matter, arXiv:2103.09835v1, Table 3 (class S, label S_IIIB; PDF p.7)", "interaction terms printed: Eq. (3) (PDF p.5); SU(2) triplet contractions, masses, Higgs-portal and self-couplings are not printed: term forms written by us; completeness rests on the generator's own count = BasisGen (same selection rule)"}
+};
+
+M$ClassesDescription = {
+  S[601] == { ClassName -> PHU, SelfConjugate -> False, Indices -> {Index[Colour]}, Mass -> {MPHU, Internal}, Width -> {WPHU, 7.326400039677605},
+    QuantumNumbers -> {Q -> 2/3}, PropagatorLabel -> "PHU", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9907727,
+    ParticleName -> "phu", AntiParticleName -> "phu~", FullName -> "scalar mass eigenstate (('S', 0))" },
+  S[602] == { ClassName -> PHD, SelfConjugate -> False, Indices -> {Index[Colour]}, Mass -> {MPHD, Internal}, Width -> {WPHD, 7.239461116117742},
+    QuantumNumbers -> {Q -> -1/3}, PropagatorLabel -> "PHD", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9907728,
+    ParticleName -> "phd", AntiParticleName -> "phd~", FullName -> "scalar mass eigenstate (('S', 1))" },
+  F[603] == { ClassName -> CHP, SelfConjugate -> False, Mass -> {MCHP, Internal}, Width -> {WCHP, 0.0},
+    QuantumNumbers -> {Q -> 1}, PropagatorLabel -> "CHP", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907721,
+    ParticleName -> "ch+", AntiParticleName -> "ch-", FullName -> "Dirac fermion mass eigenstate" },
+  F[604] == { ClassName -> CHI, SelfConjugate -> True, Mass -> {MCHI, Internal}, Width -> {WCHI, 0.0},
+    PropagatorLabel -> "CHI", PropagatorType -> Straight, PropagatorArrow -> None, PDG -> 9907722, ParticleName -> "chi",
+    FullName -> "Majorana fermion mass eigenstate" },
+  F[605] == { ClassName -> PSA, SelfConjugate -> False, Indices -> {Index[Colour]}, Mass -> {MPSA, Internal}, Width -> {WPSA, 3.340861779188474},
+    QuantumNumbers -> {Q -> 5/3, LeptonNumber -> -1}, PropagatorLabel -> "PSA", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907723,
+    ParticleName -> "psa", AntiParticleName -> "psa~", FullName -> "Dirac fermion mass eigenstate" },
+  F[606] == { ClassName -> PSB, SelfConjugate -> False, Indices -> {Index[Colour]}, Mass -> {MPSB, Internal}, Width -> {WPSB, 3.3408617791884696},
+    QuantumNumbers -> {Q -> 2/3, LeptonNumber -> -1}, PropagatorLabel -> "PSB", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907724,
+    ParticleName -> "psb", AntiParticleName -> "psb~", FullName -> "Dirac fermion mass eigenstate" },
+  F[607] == { ClassName -> PSC, SelfConjugate -> False, Indices -> {Index[Colour]}, Mass -> {MPSC, Internal}, Width -> {WPSC, 3.340861779188474},
+    QuantumNumbers -> {Q -> -1/3, LeptonNumber -> -1}, PropagatorLabel -> "PSC", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9907725,
+    ParticleName -> "psc", AntiParticleName -> "psc~", FullName -> "Dirac fermion mass eigenstate" }
+};
+
+M$Parameters = {
+  l1 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- l1 (H^dag H)(Phi^dag Phi) our form (Eq. (3) prints only the interaction terms; masses, Higgs-portal and self-couplings are not printed)" },
+  l2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 2, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- l2 (H^dag Phi)(Phi^dag H) our form (Eq. (3) prints only the interaction terms; masses, Higgs-portal and self-couplings are not printed)" },
+  lS1 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 3, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- lS1 (Phi^dag_a Phi^a)(Phi^dag_b Phi^b)  [colour and SU(2) contracted within each bracket] our form (Eq. (3) prints only the interaction terms; masses, Higgs-portal and self-couplings are not printed)" },
+  lS2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 4, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- lS2 (Phi^dag_a Phi^b)(Phi^dag_b Phi^a)  [SU(2) within brackets, colour crossed] our form (Eq. (3) prints only the interaction terms; masses, Higgs-portal and self-couplings are not printed)" },
+  MS2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 5, Value -> 1000000.0,
+    Description -> "- M_Phi^2 Phi^dag Phi our form (Eq. (3) prints only the interaction terms; masses, Higgs-portal and self-couplings are not printed)" },
+  MF == { ParameterType -> External, BlockName -> MASSNEW, OrderBlock -> 1, Value -> 1400.0,
+    Description -> "- (M_PsiL Tr(F Fc) + H.c.)  [delta_ij; F, Fc as 2x2 triplet matrices] our form (Eq. (3) prints only the interaction terms; masses, Higgs-portal and self-couplings are not printed); our default" },
+  GLabs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 1, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|GL| lepton flavour 1, generation 1 (2103.09835v1 Eq. (3) (PDF p.5), second term)" },
+  GLph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 1, Value -> 0.0,
+    Description -> "phase of GL lepton flavour 1, generation 1 (rad)" },
+  GLabs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 2, Value -> 1.0, InteractionOrder -> {QED, 1},
+    Description -> "|GL| lepton flavour 2, generation 1 (2103.09835v1 Eq. (3) (PDF p.5), second term)" },
+  GLph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 2, Value -> 0.0,
+    Description -> "phase of GL lepton flavour 2, generation 1 (rad)" },
+  GLabs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 3, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|GL| lepton flavour 3, generation 1 (2103.09835v1 Eq. (3) (PDF p.5), second term)" },
+  GLph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 3, Value -> 0.0,
+    Description -> "phase of GL lepton flavour 3, generation 1 (rad)" },
+  GQabs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 4, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|GQ| quark flavour 1, generation 1 (2103.09835v1 Eq. (3) (PDF p.5), first term)" },
+  GQph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 4, Value -> 0.0,
+    Description -> "phase of GQ quark flavour 1, generation 1 (rad)" },
+  GQabs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 5, Value -> 0.3872983346207417, InteractionOrder -> {QED, 1},
+    Description -> "|GQ| quark flavour 2, generation 1 (2103.09835v1 Eq. (3) (PDF p.5), first term)" },
+  GQph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 5, Value -> 0.0,
+    Description -> "phase of GQ quark flavour 2, generation 1 (rad)" },
+  GQabs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 6, Value -> 0.3872983346207417, InteractionOrder -> {QED, 1},
+    Description -> "|GQ| quark flavour 3, generation 1 (2103.09835v1 Eq. (3) (PDF p.5), first term)" },
+  GQph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 6, Value -> 0.0,
+    Description -> "phase of GQ quark flavour 3, generation 1 (rad)" },
+  MX == { ParameterType -> External, BlockName -> MASSNEW, OrderBlock -> 2, Value -> 300.0,
+    Description -> "- (1/2 M_PsiQ Tr(X X) + H.c.)  [X as 2x2 triplet matrix] our form (Eq. (3) prints only the interaction terms; masses, Higgs-portal and self-couplings are not printed); our default" },
+  GL11 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GLabs11 Exp[I GLph11],
+    InteractionOrder -> {QED, 1}, Description -> "GL = modulus x exp(i phase)" },
+  GL21 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GLabs21 Exp[I GLph21],
+    InteractionOrder -> {QED, 1}, Description -> "GL = modulus x exp(i phase)" },
+  GL31 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GLabs31 Exp[I GLph31],
+    InteractionOrder -> {QED, 1}, Description -> "GL = modulus x exp(i phase)" },
+  GQ11 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GQabs11 Exp[I GQph11],
+    InteractionOrder -> {QED, 1}, Description -> "GQ = modulus x exp(i phase)" },
+  GQ21 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GQabs21 Exp[I GQph21],
+    InteractionOrder -> {QED, 1}, Description -> "GQ = modulus x exp(i phase)" },
+  GQ31 == { ParameterType -> Internal, ComplexParameter -> True, Value -> GQabs31 Exp[I GQph31],
+    InteractionOrder -> {QED, 1}, Description -> "GQ = modulus x exp(i phase)" },
+  MPHU == { ParameterType -> Internal, Value -> Sqrt[MS2 + (1/2)*l1*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MPHD == { ParameterType -> Internal, Value -> Sqrt[MS2 + (1/2)*l1*vev^2 + (1/2)*l2*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MCHP == { ParameterType -> Internal, Value -> MX,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MCHI == { ParameterType -> Internal, Value -> MX,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MPSA == { ParameterType -> Internal, Value -> MF,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MPSB == { ParameterType -> Internal, Value -> MF,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" },
+  MPSC == { ParameterType -> Internal, Value -> MF,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" }
+};
+
+TS = {{{0, 1/2}, {1/2, 0}}, {{0, -1/2*I}, {(1/2)*I, 0}}, {{1/2, 0}, {0, -1/2}}};
+VS = {PHU, PHD};
+YS = 1/6;
+DS[i_, cc_, mu_] := DC[VS[[i]][cc], mu] - I g1 YS B[mu] VS[[i]][cc] - I gw Sum[TS[[aa, i, j]] VS[[j]][cc] Wi[mu, aa], {aa, 1, 3}, {j, 1, 2}];
+LKinS := Block[{mu, cc}, Sum[HC[DS[i, cc, mu]] DS[i, cc, mu], {i, 1, 2}]];
+LKinF := Block[{mu},
+  + I CHPbar.Ga[mu].del[CHP, mu]
+  + 1/2 I CHIbar.Ga[mu].del[CHI, mu]
+  + I PSAbar.Ga[mu].DC[PSA, mu]
+  + I PSBbar.Ga[mu].DC[PSB, mu]
+  + I PSCbar.Ga[mu].DC[PSC, mu]
+  + gw (1) HC[1] (1) CHPbar.Ga[mu].ProjM.CHP Wi[mu, 3]
+  + gw ((1/2)*2^(1/2)) HC[1] (1) CHPbar.Ga[mu].ProjM.CHI Wi[mu, 1]
+  + gw (-1/2*2^(1/2)*I) HC[1] (1) CHPbar.Ga[mu].ProjM.CHI Wi[mu, 2]
+  + gw ((1/2)*2^(1/2)) HC[1] (1) CHIbar.Ga[mu].ProjM.CHP Wi[mu, 1]
+  + gw ((1/2)*2^(1/2)*I) HC[1] (1) CHIbar.Ga[mu].ProjM.CHP Wi[mu, 2]
+  + gw ((1/2)*2^(1/2)) HC[1] (-1) (-CHPbar.Ga[mu].ProjP.CHI) Wi[mu, 1]
+  + gw (-1/2*2^(1/2)*I) HC[1] (-1) (-CHPbar.Ga[mu].ProjP.CHI) Wi[mu, 2]
+  + gw ((1/2)*2^(1/2)) HC[-1] (1) (-CHIbar.Ga[mu].ProjP.CHP) Wi[mu, 1]
+  + gw ((1/2)*2^(1/2)*I) HC[-1] (1) (-CHIbar.Ga[mu].ProjP.CHP) Wi[mu, 2]
+  + gw (-1) HC[-1] (-1) (-CHPbar.Ga[mu].ProjP.CHP) Wi[mu, 3]
+  + g1 (2/3) HC[1] (1) PSAbar.Ga[mu].ProjM.PSA B[mu]
+  + gw (1) HC[1] (1) PSAbar.Ga[mu].ProjM.PSA Wi[mu, 3]
+  + gw ((1/2)*2^(1/2)) HC[1] (1) PSAbar.Ga[mu].ProjM.PSB Wi[mu, 1]
+  + gw (-1/2*2^(1/2)*I) HC[1] (1) PSAbar.Ga[mu].ProjM.PSB Wi[mu, 2]
+  + gw ((1/2)*2^(1/2)) HC[1] (1) PSBbar.Ga[mu].ProjM.PSA Wi[mu, 1]
+  + gw ((1/2)*2^(1/2)*I) HC[1] (1) PSBbar.Ga[mu].ProjM.PSA Wi[mu, 2]
+  + g1 (2/3) HC[1] (1) PSBbar.Ga[mu].ProjM.PSB B[mu]
+  + gw ((1/2)*2^(1/2)) HC[1] (1) PSBbar.Ga[mu].ProjM.PSC Wi[mu, 1]
+  + gw (-1/2*2^(1/2)*I) HC[1] (1) PSBbar.Ga[mu].ProjM.PSC Wi[mu, 2]
+  + gw ((1/2)*2^(1/2)) HC[1] (1) PSCbar.Ga[mu].ProjM.PSB Wi[mu, 1]
+  + gw ((1/2)*2^(1/2)*I) HC[1] (1) PSCbar.Ga[mu].ProjM.PSB Wi[mu, 2]
+  + g1 (2/3) HC[1] (1) PSCbar.Ga[mu].ProjM.PSC B[mu]
+  + gw (-1) HC[1] (1) PSCbar.Ga[mu].ProjM.PSC Wi[mu, 3]
+  + g1 (-2/3) HC[-1] (-1) (-PSCbar.Ga[mu].ProjP.PSC) B[mu]
+  + gw (1) HC[-1] (-1) (-PSCbar.Ga[mu].ProjP.PSC) Wi[mu, 3]
+  + gw ((1/2)*2^(1/2)) HC[-1] (1) (-PSBbar.Ga[mu].ProjP.PSC) Wi[mu, 1]
+  + gw (-1/2*2^(1/2)*I) HC[-1] (1) (-PSBbar.Ga[mu].ProjP.PSC) Wi[mu, 2]
+  + gw ((1/2)*2^(1/2)) HC[1] (-1) (-PSCbar.Ga[mu].ProjP.PSB) Wi[mu, 1]
+  + gw ((1/2)*2^(1/2)*I) HC[1] (-1) (-PSCbar.Ga[mu].ProjP.PSB) Wi[mu, 2]
+  + g1 (-2/3) HC[1] (1) (-PSBbar.Ga[mu].ProjP.PSB) B[mu]
+  + gw ((1/2)*2^(1/2)) HC[1] (-1) (-PSAbar.Ga[mu].ProjP.PSB) Wi[mu, 1]
+  + gw (-1/2*2^(1/2)*I) HC[1] (-1) (-PSAbar.Ga[mu].ProjP.PSB) Wi[mu, 2]
+  + gw ((1/2)*2^(1/2)) HC[-1] (1) (-PSBbar.Ga[mu].ProjP.PSA) Wi[mu, 1]
+  + gw ((1/2)*2^(1/2)*I) HC[-1] (1) (-PSBbar.Ga[mu].ProjP.PSA) Wi[mu, 2]
+  + g1 (-2/3) HC[-1] (-1) (-PSAbar.Ga[mu].ProjP.PSA) B[mu]
+  + gw (-1) HC[-1] (-1) (-PSAbar.Ga[mu].ProjP.PSA) Wi[mu, 3]];
+
+feynmangaugerules := If[Not[FeynmanGauge], {G0|GP|GPbar -> 0}, {}];
+
+LPotNew := ( 0
+
+  - l1 (((Phibar[1])*(PHUbar[kc2])*(Phi[1])*(PHU[kc2]) + (Phibar[1])*(PHDbar[kc2])*(Phi[1])*(PHD[kc2]) + (Phibar[2])*(PHUbar[kc2])*(Phi[2])*(PHU[kc2]) + (Phibar[2])*(PHDbar[kc2])*(Phi[2])*(PHD[kc2])) )
+
+  - l2 (((Phibar[1])*(PHUbar[kc1])*(Phi[1])*(PHU[kc1]) + (Phibar[1])*(PHDbar[kc1])*(Phi[2])*(PHU[kc1]) + (Phibar[2])*(PHUbar[kc1])*(Phi[1])*(PHD[kc1]) + (Phibar[2])*(PHDbar[kc1])*(Phi[2])*(PHD[kc1])) )
+
+  - lS1 (((PHUbar[kc0])*(PHUbar[kc2])*(PHU[kc0])*(PHU[kc2]) + (PHUbar[kc0])*(PHDbar[kc2])*(PHU[kc0])*(PHD[kc2]) + (PHUbar[kc2])*(PHDbar[kc0])*(PHU[kc2])*(PHD[kc0]) + (PHDbar[kc0])*(PHDbar[kc2])*(PHD[kc0])*(PHD[kc2])) )
+
+  - lS2 (((PHUbar[kc0])*(PHUbar[kc1])*(PHU[kc1])*(PHU[kc0]) + (PHUbar[kc0])*(PHDbar[kc1])*(PHU[kc1])*(PHD[kc0]) + (PHUbar[kc1])*(PHDbar[kc0])*(PHU[kc0])*(PHD[kc1]) + (PHDbar[kc0])*(PHDbar[kc1])*(PHD[kc1])*(PHD[kc0])) )
+
+  - MS2 (((PHUbar[kc0])*(PHU[kc0]) + (PHDbar[kc0])*(PHD[kc0])) )
+ ) /. feynmangaugerules;
+
+LYukNew0 := ( 0
+
+  - (1) MF (1) (1) PSBbar.ProjM.PSB
+  - (-1) MF (-1) (1) PSAbar.ProjM.PSA
+  - (-1) MF (1) (-1) PSCbar.ProjM.PSC
+
+  - ((PHUbar[kc1])) GL11 (1) ProjM[sp1, sp2] CC[PSAbar][sp1, kc1].e[sp2]
+  - ((PHUbar[kc1])) GL21 (1) ProjM[sp1, sp2] CC[PSAbar][sp1, kc1].mu[sp2]
+  - ((PHUbar[kc1])) GL31 (1) ProjM[sp1, sp2] CC[PSAbar][sp1, kc1].ta[sp2]
+  - (-(PHDbar[kc1])) GL11 (1) ProjM[sp1, sp2] CC[PSCbar][sp1, kc1].ve[sp2]
+  - (-(PHDbar[kc1])) GL21 (1) ProjM[sp1, sp2] CC[PSCbar][sp1, kc1].vm[sp2]
+  - (-(PHDbar[kc1])) GL31 (1) ProjM[sp1, sp2] CC[PSCbar][sp1, kc1].vt[sp2]
+  - ((1/2)*2^(1/2)*(PHDbar[kc1])) GL11 (1) ProjM[sp1, sp2] CC[PSBbar][sp1, kc1].e[sp2]
+  - ((1/2)*2^(1/2)*(PHDbar[kc1])) GL21 (1) ProjM[sp1, sp2] CC[PSBbar][sp1, kc1].mu[sp2]
+  - ((1/2)*2^(1/2)*(PHDbar[kc1])) GL31 (1) ProjM[sp1, sp2] CC[PSBbar][sp1, kc1].ta[sp2]
+  - (-1/2*2^(1/2)*(PHUbar[kc1])) GL11 (1) ProjM[sp1, sp2] CC[PSBbar][sp1, kc1].ve[sp2]
+  - (-1/2*2^(1/2)*(PHUbar[kc1])) GL21 (1) ProjM[sp1, sp2] CC[PSBbar][sp1, kc1].vm[sp2]
+  - (-1/2*2^(1/2)*(PHUbar[kc1])) GL31 (1) ProjM[sp1, sp2] CC[PSBbar][sp1, kc1].vt[sp2]
+
+  - ((PHUbar[kc0])) GQ11 (1) ProjM[sp1, sp2] CC[CHPbar][sp1].QL[sp2, 2, 1, kc0]
+  - ((PHUbar[kc0])) GQ21 (1) ProjM[sp1, sp2] CC[CHPbar][sp1].QL[sp2, 2, 2, kc0]
+  - ((PHUbar[kc0])) GQ31 (1) ProjM[sp1, sp2] CC[CHPbar][sp1].QL[sp2, 2, 3, kc0]
+  - (-(PHDbar[kc0])) GQ11 (-1) ProjM[sp1, sp2] CHPbar[sp1].QL[sp2, 1, 1, kc0]
+  - (-(PHDbar[kc0])) GQ21 (-1) ProjM[sp1, sp2] CHPbar[sp1].QL[sp2, 1, 2, kc0]
+  - (-(PHDbar[kc0])) GQ31 (-1) ProjM[sp1, sp2] CHPbar[sp1].QL[sp2, 1, 3, kc0]
+  - ((1/2)*2^(1/2)*(PHDbar[kc0])) GQ11 (1) ProjM[sp1, sp2] CHIbar[sp1].QL[sp2, 2, 1, kc0]
+  - ((1/2)*2^(1/2)*(PHDbar[kc0])) GQ21 (1) ProjM[sp1, sp2] CHIbar[sp1].QL[sp2, 2, 2, kc0]
+  - ((1/2)*2^(1/2)*(PHDbar[kc0])) GQ31 (1) ProjM[sp1, sp2] CHIbar[sp1].QL[sp2, 2, 3, kc0]
+  - (-1/2*2^(1/2)*(PHUbar[kc0])) GQ11 (1) ProjM[sp1, sp2] CHIbar[sp1].QL[sp2, 1, 1, kc0]
+  - (-1/2*2^(1/2)*(PHUbar[kc0])) GQ21 (1) ProjM[sp1, sp2] CHIbar[sp1].QL[sp2, 1, 2, kc0]
+  - (-1/2*2^(1/2)*(PHUbar[kc0])) GQ31 (1) ProjM[sp1, sp2] CHIbar[sp1].QL[sp2, 1, 3, kc0]
+
+  - (1/2) MX (1) (1) CHIbar.ProjM.CHI
+  - (-1) MX (1) (-1) CHPbar.ProjM.CHP
+ );
+LYukNew := (LYukNew0 + HC[LYukNew0]) /. feynmangaugerules;
+
+LNew := LKinS + LKinF + LPotNew + LYukNew;
+LFull := LSM + LNew;

@@ -1,0 +1,204 @@
+{
+  "scope": "Default inputs. Compare by block and integer indices at the precision written. Generic cards add dependent masses and widths. Only new fermions are checked against physical QNUMBERS. No event generation.",
+  "history": "Only the two exception statements were translated for Python 3. The historical triplet helper pair was verified against the recorded tree digest.",
+  "python": "3.12.15",
+  "models": {
+    "quadruplet_ym1h": {
+      "external": {
+        "historical": {
+          "checked": 21,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "candidate": {
+          "checked": 21,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "changed_addresses": [],
+        "comparison": "equal"
+      },
+      "generic": {
+        "historical": {
+          "error": "NameError",
+          "missing_symbol": "complexconjugate"
+        },
+        "candidate": {
+          "checked": 73,
+          "mismatches": [
+            {
+              "address": "QNUMBERS 9904411 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904421 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904431 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904441 2",
+              "expected": 2,
+              "written": 5.0
+            }
+          ],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": false
+        },
+        "changed_addresses": null,
+        "comparison": "unavailable"
+      }
+    },
+    "quadruplet_ym3h": {
+      "external": {
+        "historical": {
+          "checked": 21,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "candidate": {
+          "checked": 21,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "changed_addresses": [],
+        "comparison": "equal"
+      },
+      "generic": {
+        "historical": {
+          "error": "NameError",
+          "missing_symbol": "complexconjugate"
+        },
+        "candidate": {
+          "checked": 73,
+          "mismatches": [
+            {
+              "address": "QNUMBERS 9904412 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904422 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904432 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904442 2",
+              "expected": 2,
+              "written": 5.0
+            }
+          ],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": false
+        },
+        "changed_addresses": null,
+        "comparison": "unavailable"
+      }
+    },
+    "doublet_ym3h_min": {
+      "external": {
+        "historical": {
+          "checked": 19,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "candidate": {
+          "checked": 19,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "changed_addresses": [],
+        "comparison": "equal"
+      },
+      "generic": {
+        "historical": {
+          "error": "NameError",
+          "missing_symbol": "complexconjugate"
+        },
+        "candidate": {
+          "checked": 61,
+          "mismatches": [
+            {
+              "address": "QNUMBERS 9904212 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904222 2",
+              "expected": 2,
+              "written": 5.0
+            }
+          ],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": false
+        },
+        "changed_addresses": null,
+        "comparison": "unavailable"
+      }
+    },
+    "triplet_ym1_min": {
+      "external": {
+        "historical": {
+          "checked": 20,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "candidate": {
+          "checked": 20,
+          "mismatches": [],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": null
+        },
+        "changed_addresses": [],
+        "comparison": "equal"
+      },
+      "generic": {
+        "historical": {
+          "error": "NameError",
+          "missing_symbol": "complexconjugate"
+        },
+        "candidate": {
+          "checked": 67,
+          "mismatches": [
+            {
+              "address": "QNUMBERS 9904312 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904322 2",
+              "expected": 2,
+              "written": 5.0
+            },
+            {
+              "address": "QNUMBERS 9904332 2",
+              "expected": 2,
+              "written": 5.0
+            }
+          ],
+          "parameters_match": true,
+          "multiplet_quantum_numbers_match": false
+        },
+        "changed_addresses": null,
+        "comparison": "unavailable"
+      }
+    }
+  }
+}

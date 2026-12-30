@@ -1,0 +1,17 @@
+{
+  "id": "vlq_xtb",
+  "model": "Particael_VLQ_XTB",
+  "version": "1.0",
+  "lagrangian": "LVLQXTB",
+  "source_sha256": "7a881c958dfc300daa414ba688fd2e63d0fba5d16acefd22668187eb850c15f7",
+  "distributed_sha256": "e796f45906a6603612125725d5020b2ad5e5f0d456c6dad3267b513090badad1",
+  "distributed_file": "vlq_xtb.fr.in",
+  "requires_assembly": true,
+  "restrictions": [],
+  "pdg_migrated": true,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "fc0f94371d1a62a7caef53ed4e59289030f76b516699bb60455494ed472edbfb",
+  "archive_sha256": "0f755f494bca7f32fba34bfc36aa579125b48900c784a2e7b9a6b89bdc525b13"
+}

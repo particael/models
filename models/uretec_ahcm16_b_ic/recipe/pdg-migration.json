@@ -1,0 +1,110 @@
+{
+  "diagrams": {
+    "diagrams_per_version": 7,
+    "direct_check_for_this_model": true,
+    "processes_per_version": 5,
+    "representative": "uretec_ahcm16_b_ic",
+    "scope": "Historical process and diagram counts only."
+  },
+  "model": "uretec_ahcm16_b_ic",
+  "numerical_validation": {
+    "rerun_after_renumbering": false,
+    "reuse": "Translate PDG identifiers in particle selections, mass and decay cards, and event analysis before comparison. Keep the original measurements and their verdict tied to the original particle table.",
+    "scope": "Earlier benchmark campaign only. See validation/pair.json and validation/tree.json for separate checks of the renumbered model."
+  },
+  "old_to_new_pdg": {
+    "9907621": 9907921,
+    "9907622": 9907922,
+    "9907623": 9907923,
+    "9907624": 9907924,
+    "9907625": 9907925
+  },
+  "original_verdict": {
+    "matches_original_raw_table": true,
+    "particles_sha256": "1d377c4756aeb52c04e3e6a274b8fd7aceb79ddcf88ba5b0c6a7f8b1209964ab"
+  },
+  "python3": {
+    "archived_comparison_passed": true,
+    "archived_comparison_sha256": "18842f63945610e560f8c1cf89cf53a8e93095e315897f06b7d57c37eaf8797c",
+    "archived_mapped_integer_count": 10,
+    "current_sha256": {
+      "CT_couplings.py": "4fea9e0d07f31aa80a5edf2419acc5b754f06f4887bad3ebdf83ef6edc77ca2b",
+      "__init__.py": "efeabe9b2b2416a3b3fa06d8d038f5017f56ec99894e9215e0d856a62907545e",
+      "coupling_orders.py": "19848a847435274bac5fd533583bb045a8179f11ae4f0c6feab86a7edc41708a",
+      "couplings.py": "91e3d2b634183da08aa059d52f4d19c3c95a6a593948139d995c26eea6faf34f",
+      "decays.py": "5d6607eb69e3eeed41a7ffd21ea23773b3f4e8d2ea4f16e8506db22a82ba30fe",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "c71e0c198ba7ffc1814a1ea3676a88415b84533d41980efdbee3a7b4ad70c370",
+      "object_library.py": "4bef9ba0a44b89048f5ed02f0c97f5937e1a2ce8a949574bdaa6f67ae80f9e11",
+      "parameters.py": "443dc9ad86f2beb2ead79e77e004612fcd09f72864b5dafac7808d88c74dc511",
+      "particles.py": "ac0944129274da92ea3a39b0dea01791f9201aaecbe362e69bfd058c254e1bd2",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "563913770c5194197838e80a17c167a6f99fbb6b7b424645399adc563e3ea380",
+      "write_param_card.py": "38ef99ae7eba1def565daebe0ec601d0f54c26368fced01718d50a83d195b3f2"
+    },
+    "limitation": "The location recorded for the earlier Python 3 copy now holds the renumbered version. The historical comparison is retained separately from the direct raw file comparison.",
+    "local_archive_matches_renumbered_files": true,
+    "original_python3_files_rechecked": false
+  },
+  "raw_ufo": {
+    "comparison": "Equal byte for byte after substituting the listed PDG integers and removing only the generated date comment.",
+    "files_with_changed_generation_date": [
+      "CT_couplings.py",
+      "coupling_orders.py",
+      "couplings.py",
+      "decays.py",
+      "lorentz.py",
+      "parameters.py",
+      "particles.py",
+      "vertices.py"
+    ],
+    "mapped_integer_counts": {
+      "parameters.py": 5,
+      "particles.py": 5
+    },
+    "original_sha256": {
+      "CT_couplings.py": "c498b1ff090fd355e41377d1d08b5d6dbcc3af90126565d30029d8b5b8504a10",
+      "__init__.py": "efeabe9b2b2416a3b3fa06d8d038f5017f56ec99894e9215e0d856a62907545e",
+      "coupling_orders.py": "0e4927f4fa0ba4a28cba10b063021432faf41e747d89914ecb102fa0d61e834b",
+      "couplings.py": "a83d1fbb546b673a05375a2a020e2b135d5e0a03a1bca36c522a7e696233cf5e",
+      "decays.py": "52a619a1efb6f6b5de99e271a18f261eeab1b2c57f5c5d798e8a99f3a041e966",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "ac8821f6e30d8135e7aea83a02614307e648bd803dc2446a79c00a3e48fbd822",
+      "object_library.py": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+      "parameters.py": "6def98f707a1d350dd1e9e05df0a04e46b43f2d67d3efdcc54f397ebc0e05cf6",
+      "particles.py": "1d377c4756aeb52c04e3e6a274b8fd7aceb79ddcf88ba5b0c6a7f8b1209964ab",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "c31d61dbdf89342254b51d030951e6f70affb843a6ed0b60550bebe0d5c77a80",
+      "write_param_card.py": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10"
+    },
+    "renumbered_sha256": {
+      "CT_couplings.py": "4fea9e0d07f31aa80a5edf2419acc5b754f06f4887bad3ebdf83ef6edc77ca2b",
+      "__init__.py": "efeabe9b2b2416a3b3fa06d8d038f5017f56ec99894e9215e0d856a62907545e",
+      "coupling_orders.py": "19848a847435274bac5fd533583bb045a8179f11ae4f0c6feab86a7edc41708a",
+      "couplings.py": "91e3d2b634183da08aa059d52f4d19c3c95a6a593948139d995c26eea6faf34f",
+      "decays.py": "5d6607eb69e3eeed41a7ffd21ea23773b3f4e8d2ea4f16e8506db22a82ba30fe",
+      "function_library.py": "596e28fed5966088b6ee1d193e4dfbfd0f59a5837b283bc0dbaacb18bab1510c",
+      "lorentz.py": "c71e0c198ba7ffc1814a1ea3676a88415b84533d41980efdbee3a7b4ad70c370",
+      "object_library.py": "71f4eb9d303bb3427a5de57d186ae52f377877425914d8f89d3e41953637983f",
+      "parameters.py": "443dc9ad86f2beb2ead79e77e004612fcd09f72864b5dafac7808d88c74dc511",
+      "particles.py": "ac0944129274da92ea3a39b0dea01791f9201aaecbe362e69bfd058c254e1bd2",
+      "propagators.py": "1a4495d00654b6de8044d7a993b798cb12ca7265199f8e25ce42abdfbc98384a",
+      "vertices.py": "563913770c5194197838e80a17c167a6f99fbb6b7b424645399adc563e3ea380",
+      "write_param_card.py": "cb9d9cd5639a3d3a8e50ae975325ca0ae99f533bc0afc71a88843e121b977f10"
+    }
+  },
+  "source": {
+    "changed_integer_tokens": 5,
+    "current_cleaned_input_sha256": "cc3bd8fe8d0abe1fa7ea7f18f14d5caf3b1224ee6b5f2bd199713c71fba0f541",
+    "feynrules": "2.3.49",
+    "lagrangians": [
+      "LFull"
+    ],
+    "only_mapped_codes_changed": true,
+    "only_mapped_codes_changed_after_cleanup": true,
+    "original_sha256": "b2398087ebb6b06456b3b2865d860e2a735bee014207ceb2015e2bc99afab67e",
+    "other_input_checksums_unchanged": true,
+    "previous_cleaned_input_sha256": "0c5a4d6552540806bb6379664c12cf820e5ddfde503a3d89d814815ad9433a24",
+    "renumbered_sha256": "f8f64e94b5ddee04a181a666b164e977ba36d2819f1534a0b5cad88489d2af67"
+  }
+}

@@ -1,0 +1,51 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Quadruplet_Dirac_Ym5h";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Ashanujjaman, Choudhury, Ghosh, arXiv:2201.09645v1 Table 1 (4F_5/2)", "McDonald, arXiv:1310.0609v3 Eq.(56)", "Amintaheri, arXiv:2211.11899v1 Eq.(1)", "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+TGEN = {
+  (1/2) {{0, Sqrt[3], 0, 0}, {Sqrt[3], 0, 2, 0}, {0, 2, 0, Sqrt[3]}, {0, 0, Sqrt[3], 0}},
+  (1/2) {{0, -I Sqrt[3], 0, 0}, {I Sqrt[3], 0, -2 I, 0}, {0, 2 I, 0, -Sqrt[3] I}, {0, 0, Sqrt[3] I, 0}},
+  DiagonalMatrix[{3/2, 1/2, -1/2, -3/2}] };
+YMULTQ4C = -5/2;
+Q4CF = {Q4C1, Q4C2, Q4C3, Q4C4};
+Q4CFbar = {Q4C1bar, Q4C2bar, Q4C3bar, Q4C4bar};
+
+M$ClassesDescription = {
+  F[281] == { ClassName -> Q4C1, SelfConjugate -> False, Mass -> {MQ4C1, Internal}, Width -> {WQ4C1, 0.}, QuantumNumbers -> {Q -> -1},
+    PropagatorLabel -> "Q4C1", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904413,
+    ParticleName -> "q4c1-", AntiParticleName -> "q4c1+", FullName -> "quadruplet_ym5h: T3 = 3/2, Q = -1" },
+  F[282] == { ClassName -> Q4C2, SelfConjugate -> False, Mass -> {MQ4C2, Internal}, Width -> {WQ4C2, 0.}, QuantumNumbers -> {Q -> -2},
+    PropagatorLabel -> "Q4C2", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904423,
+    ParticleName -> "q4c2--", AntiParticleName -> "q4c2++", FullName -> "quadruplet_ym5h: T3 = 1/2, Q = -2" },
+  F[283] == { ClassName -> Q4C3, SelfConjugate -> False, Mass -> {MQ4C3, Internal}, Width -> {WQ4C3, 0.}, QuantumNumbers -> {Q -> -3},
+    PropagatorLabel -> "Q4C3", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904433,
+    ParticleName -> "q4c3---", AntiParticleName -> "q4c3+++", FullName -> "quadruplet_ym5h: T3 = -1/2, Q = -3" },
+  F[284] == { ClassName -> Q4C4, SelfConjugate -> False, Mass -> {MQ4C4, Internal}, Width -> {WQ4C4, 0.}, QuantumNumbers -> {Q -> -4},
+    PropagatorLabel -> "Q4C4", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904443,
+    ParticleName -> "q4c4----", AntiParticleName -> "q4c4++++", FullName -> "quadruplet_ym5h: T3 = -3/2, Q = -4" }
+};
+
+M$Parameters = {
+  MQ4C == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "quadruplet_ym5h: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MQ4C1 == { ParameterType -> Internal, Value -> MQ4C, Description -> "Q4C1 mass = M (tree-level degenerate)" },
+  MQ4C2 == { ParameterType -> Internal, Value -> MQ4C, Description -> "Q4C2 mass = M (tree-level degenerate)" },
+  MQ4C3 == { ParameterType -> Internal, Value -> MQ4C, Description -> "Q4C3 mass = M (tree-level degenerate)" },
+  MQ4C4 == { ParameterType -> Internal, Value -> MQ4C, Description -> "Q4C4 mass = M (tree-level degenerate)" }
+};
+
+LQ4CKin := Block[{mu}, Sum[ I Q4CFbar[[i]].Ga[mu].del[Q4CF[[i]], mu] - MQ4C Q4CFbar[[i]].Q4CF[[i]], {i, 1, 4}] ];
+
+LQ4CGauge := Block[{mu},
+   Sum[ gw TGEN[[aa, i, j]] Q4CFbar[[i]].Ga[mu].Q4CF[[j]] Wi[mu, aa], {aa, 1, 3}, {i, 1, 4}, {j, 1, 4}]
+ + Sum[ g1 YMULTQ4C Q4CFbar[[i]].Ga[mu].Q4CF[[i]] B[mu], {i, 1, 4}] ];
+
+LQ4C := LSM + LQ4CKin + LQ4CGauge;

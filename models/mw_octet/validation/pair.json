@@ -1,0 +1,35 @@
+{
+  "model": "mw_octet",
+  "version": "pair-2",
+  "process": "a a > s8p s8m",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 789.382396962886,
+    "twice_spin": 0,
+    "charge": 1.0,
+    "colour_dimension": 8,
+    "external_widths_GeV": 0,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 3,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 1973.4559924072148,
+      "expected_pb": 0.11695323064361157,
+      "observed_pb": 0.11695323064361152,
+      "relative_error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 2631.274656542954,
+      "expected_pb": 0.07592921875002108,
+      "observed_pb": 0.07592921875001159,
+      "relative_error": 1.2501111257279263e-13,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sextet_dirac_ym1h",
+  "model": "Particael_VLL_Sextet_Dirac_Ym1h",
+  "version": "1.0",
+  "lagrangian": "LFull",
+  "source_sha256": "ad5db293cf5f462aa413b06b2247b5277a8b058e2a1a345a87c28fa6ccda54de",
+  "distributed_sha256": "5c8b5ca7d7d8bbd35cea38a75d723529b72f7b0c69e351ddeebb802390ad8c7e",
+  "distributed_file": "sextet_dirac_ym1h.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "d8bcd6cdb0e0ca800481bb7c69b14de435e703e6db945587b5beef8917e95d8c",
+  "archive_sha256": "e23ef98831065640c84ab66c4c93f17a97350094912162b2057aa53f15ff0d1a"
+}

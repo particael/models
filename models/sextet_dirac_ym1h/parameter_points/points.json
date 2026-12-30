@@ -1,0 +1,62 @@
+{
+  "model": "sextet_dirac_ym1h",
+  "shared_inputs": {
+    "MW": 79.82435974619784,
+    "SW2": 0.23369913342182447,
+    "E2": 0.09825152943204982,
+    "GW": 0.6483971671950268
+  },
+  "points": {
+    "NC_x6c6": {
+      "process": "u u~ > x6c6--- x6c6+++",
+      "parameters": {
+        "MX6C": 400.0
+      },
+      "seed": 99083501,
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "T3": -2.5,
+      "Q": -3.0
+    },
+    "NC_x6c1": {
+      "process": "u u~ > x6c1++ x6c1--",
+      "parameters": {
+        "MX6C": 400.0
+      },
+      "seed": 99083502,
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "T3": 2.5,
+      "Q": 2.0
+    },
+    "NC_x6c3": {
+      "process": "u u~ > x6c30 x6c30~",
+      "parameters": {
+        "MX6C": 400.0
+      },
+      "seed": 99083503,
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "T3": 0.5,
+      "Q": 0.0
+    },
+    "CC_k2_8": {
+      "process": "u d~ > x6c2+ x6c30~",
+      "parameters": {
+        "MX6C": 400.0
+      },
+      "seed": 99083504,
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0
+    },
+    "CC_k2_5": {
+      "process": "u d~ > x6c1++ x6c2-",
+      "parameters": {
+        "MX6C": 400.0
+      },
+      "seed": 99083505,
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0
+    }
+  }
+}

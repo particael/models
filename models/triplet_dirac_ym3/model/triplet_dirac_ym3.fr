@@ -1,0 +1,46 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLL_Triplet_Dirac_Ym3";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Cepedello, Hirsch, Helo, arXiv:1705.01489v1 (field chi2, 3F_3)", "Baumgart et al., arXiv:2309.11562v2 Eqs.(A.3),(A.6),(A.8)", "Amintaheri, arXiv:2211.11899v1 Eq.(1)", "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+T3PLUS = {{0, 1, 0}, {0, 0, 1}, {0, 0, 0}};
+T3MINUS = Transpose[T3PLUS];
+TGEN = { (T3PLUS + T3MINUS)/Sqrt[2], (T3PLUS - T3MINUS)/(I Sqrt[2]), DiagonalMatrix[{1, 0, -1}] };
+YMULTQ3F = -3;
+Q3FF = {Q3F1, Q3F2, Q3F3};
+Q3FFbar = {Q3F1bar, Q3F2bar, Q3F3bar};
+
+M$ClassesDescription = {
+  F[271] == { ClassName -> Q3F1, SelfConjugate -> False, Mass -> {MQ3F1, Internal}, Width -> {WQ3F1, 0.}, QuantumNumbers -> {Q -> -2},
+    PropagatorLabel -> "Q3F1", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904315,
+    ParticleName -> "q3f1--", AntiParticleName -> "q3f1++", FullName -> "triplet_dirac_ym3: T3 = 1, Q = -2" },
+  F[272] == { ClassName -> Q3F2, SelfConjugate -> False, Mass -> {MQ3F2, Internal}, Width -> {WQ3F2, 0.}, QuantumNumbers -> {Q -> -3},
+    PropagatorLabel -> "Q3F2", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904325,
+    ParticleName -> "q3f2---", AntiParticleName -> "q3f2+++", FullName -> "triplet_dirac_ym3: T3 = 0, Q = -3" },
+  F[273] == { ClassName -> Q3F3, SelfConjugate -> False, Mass -> {MQ3F3, Internal}, Width -> {WQ3F3, 0.}, QuantumNumbers -> {Q -> -4},
+    PropagatorLabel -> "Q3F3", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9904335,
+    ParticleName -> "q3f3----", AntiParticleName -> "q3f3++++", FullName -> "triplet_dirac_ym3: T3 = -1, Q = -4" }
+};
+
+M$Parameters = {
+  MQ3F == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "triplet_dirac_ym3: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MQ3F1 == { ParameterType -> Internal, Value -> MQ3F, Description -> "Q3F1 mass = M (tree-level degenerate)" },
+  MQ3F2 == { ParameterType -> Internal, Value -> MQ3F, Description -> "Q3F2 mass = M (tree-level degenerate)" },
+  MQ3F3 == { ParameterType -> Internal, Value -> MQ3F, Description -> "Q3F3 mass = M (tree-level degenerate)" }
+};
+
+LQ3FKin := Block[{mu}, Sum[ I Q3FFbar[[i]].Ga[mu].del[Q3FF[[i]], mu] - MQ3F Q3FFbar[[i]].Q3FF[[i]], {i, 1, 3}] ];
+
+LQ3FGauge := Block[{mu},
+   Sum[ gw TGEN[[aa, i, j]] Q3FFbar[[i]].Ga[mu].Q3FF[[j]] Wi[mu, aa], {aa, 1, 3}, {i, 1, 3}, {j, 1, 3}]
+ + Sum[ g1 YMULTQ3F Q3FFbar[[i]].Ga[mu].Q3FF[[i]] B[mu], {i, 1, 3}] ];
+
+LQ3F := LSM + LQ3FKin + LQ3FGauge;

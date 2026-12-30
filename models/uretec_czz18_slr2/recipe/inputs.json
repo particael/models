@@ -1,0 +1,20 @@
+{
+  "id": "uretec_czz18_slr2",
+  "model": "Particael_CZZ18_SLR2",
+  "version": "2.4",
+  "lagrangian": "LFull",
+  "source_sha256": "62b4f54e5a009677f6b1d2ce1d5cbd412c62d179fa50faffdff17e95eff51c50",
+  "distributed_sha256": "d302be3d7bb210b099540000735baa43161677fd3e650416022cb9988bc10d37",
+  "distributed_file": "uretec_czz18_slr2.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "bb0a1fcd94e30189765d460b08afdf5913b54ca167b04276a0f063f338faac5b",
+  "archive_sha256": "60810664b9046bfaad2277cb01f7d4e48edcd344c5539a1289d8d1a59f981eef"
+}

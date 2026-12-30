@@ -1,0 +1,35 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_Singlet_Z3";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Athron, Cornell, Kahlhoefer, McKay, Scott, Wild, arXiv:1806.11281v2 Eqs.(4),(11),(17)"}
+};
+
+M$ClassesDescription = {
+  S[191] == { ClassName -> SZ3, SelfConjugate -> False, Mass -> {MSZ3, 50.}, Width -> {WSZ3, 0.}, QuantumNumbers -> {Q -> 0},
+    PropagatorLabel -> "SZ3", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905191,
+    ParticleName -> "sz3", AntiParticleName -> "sz3~", FullName -> "scalar_singlet_z3: Z3-charged complex singlet" }
+};
+
+M$Parameters = {
+  lamHS == { ParameterType -> External, BlockName -> Z3SINGLET, OrderBlock -> 1, Value -> 0.01, InteractionOrder -> {QED, 2},
+    TeX -> Subscript[\[Lambda], hS], Description -> "Higgs-portal coupling lambda_hS of 1806.11281 Eq.(4)" },
+  lamS == { ParameterType -> External, BlockName -> Z3SINGLET, OrderBlock -> 2, Value -> 0.1, InteractionOrder -> {QED, 2},
+    TeX -> Subscript[\[Lambda], S], Description -> "quartic self-coupling lambda_S of 1806.11281 Eq.(4)" },
+  mu3 == { ParameterType -> External, BlockName -> Z3SINGLET, OrderBlock -> 3, Value -> 10., InteractionOrder -> {QED, 1},
+    TeX -> Subscript[\[Mu], 3], Description -> "cubic coupling mu_3 (GeV) of 1806.11281 Eq.(4)" },
+  muS2 == { ParameterType -> Internal, Value -> MSZ3^2 - lamHS vev^2/2,
+    Description -> "bare mass^2 mu_S^2 = m_S^2 - lambda_hS v^2/2 (algebra of Eq.(4) after EWSB)" }
+};
+
+LSZ3Kin := Block[{mu}, del[SZ3bar, mu] del[SZ3, mu] - muS2 SZ3bar SZ3 - lamS SZ3bar SZ3 SZ3bar SZ3 - mu3/2 (SZ3 SZ3 SZ3 + SZ3bar SZ3bar SZ3bar) ];
+
+LSZ3Portal := Block[{ii, feynmangaugerules},
+  feynmangaugerules = If[Not[FeynmanGauge], {G0|GP|GPbar -> 0}, {}];
+  ExpandIndices[ - lamHS SZ3bar SZ3 Phibar[ii] Phi[ii], FlavorExpand -> {SU2D}] /. feynmangaugerules ];
+
+LSZ3 := LSM + LSZ3Kin + LSZ3Portal;

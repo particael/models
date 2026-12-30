@@ -1,0 +1,52 @@
+{
+  "model": "scalar_sextuplet_y1h",
+  "shared_inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "MW": 79.82435974619784,
+    "sw2": 0.23369913342182447,
+    "vev": 246.2205690734859,
+    "MH": 125.0,
+    "sqrt_s": 1000.0
+  },
+  "points": {
+    "s6y1h_NC_s6a1": {
+      "process": "u u~ > s6a1+++ s6a1---",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7240019,
+      "Q": 3.0,
+      "T3": 2.5,
+      "kind": "NC"
+    },
+    "s6y1h_NC_s6a6": {
+      "process": "u u~ > s6a6-- s6a6++",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7240020,
+      "Q": -2.0,
+      "T3": -2.5,
+      "kind": "NC"
+    },
+    "s6y1h_NC_s6a4": {
+      "process": "u u~ > s6a40 s6a40~",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7240021,
+      "Q": 0.0,
+      "T3": -0.5,
+      "kind": "NC"
+    },
+    "s6y1h_CC_s6a3_s6a4": {
+      "process": "u d~ > s6a3+ s6a40~",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7240022,
+      "k2": 9.0,
+      "kind": "CC"
+    }
+  }
+}

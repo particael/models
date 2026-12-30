@@ -1,0 +1,142 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Excited_Leptons_emu_CI_GM";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "0.1",
+  Date       -> "29.10.2026",
+  References -> {"CMS, arXiv:1511.01407v2 Eqs.(1)-(2), Table 2", "CMS, arXiv:2410.21137v2 Eqs.(1)-(2)",
+                 "ATLAS, arXiv:1906.03204v2 Eqs.(1)-(3)", "Kirca, Cakir, Aydin, hep-ph/0208041v2 Eqs.(1)-(14)",
+                 "PYTHIA 8.153 src/SigmaCompositeness.cc Sigma2qqbar2lStarlbar"}
+};
+
+M$InteractionOrderHierarchy = {
+  {QCD, 1},
+  {QED, 2},
+  {NPM, 1},
+  {NPC, 1}
+};
+
+TAUH = {PauliMatrix[1], PauliMatrix[2], PauliMatrix[3]}/2;
+YLSD = -1/2;
+
+M$ClassesDescription = {
+  F[401] == {
+    ClassName        -> XSNE,
+    SelfConjugate    -> False,
+    Mass             -> {MXSNE, Internal},
+    Width            -> {WXSNE, 0.0683666},
+    QuantumNumbers   -> {LeptonNumber -> 1},
+    PropagatorLabel  -> "XSNE",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 4000012,
+    ParticleName     -> "vex",
+    AntiParticleName -> "vex~",
+    FullName         -> "excited electron neutrino nu_e*"
+  },
+  F[402] == {
+    ClassName        -> XSE,
+    SelfConjugate    -> False,
+    Mass             -> {MXSE, Internal},
+    Width            -> {WXSE, 0.0686104},
+    QuantumNumbers   -> {Q -> -1, LeptonNumber -> 1},
+    PropagatorLabel  -> "XSE",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 4000011,
+    ParticleName     -> "ex-",
+    AntiParticleName -> "ex+",
+    FullName         -> "excited electron e*"
+  },
+  F[403] == {
+    ClassName        -> XSNM,
+    SelfConjugate    -> False,
+    Mass             -> {MXSNM, Internal},
+    Width            -> {WXSNM, 0.0683666},
+    QuantumNumbers   -> {LeptonNumber -> 1},
+    PropagatorLabel  -> "XSNM",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 4000014,
+    ParticleName     -> "vmx",
+    AntiParticleName -> "vmx~",
+    FullName         -> "excited muon neutrino nu_mu*"
+  },
+  F[404] == {
+    ClassName        -> XSM,
+    SelfConjugate    -> False,
+    Mass             -> {MXSM, Internal},
+    Width            -> {WXSM, 0.0686104},
+    QuantumNumbers   -> {Q -> -1, LeptonNumber -> 1},
+    PropagatorLabel  -> "XSM",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 4000013,
+    ParticleName     -> "mux-",
+    AntiParticleName -> "mux+",
+    FullName         -> "excited muon mu*"
+  }
+};
+
+M$Parameters = {
+  MLSE == {
+    ParameterType -> External, BlockName -> LSTAR, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "excited electron doublet (nu_e*, e*) common tree-level mass M* (GeV) [CMS15] Table 2" },
+  MLSM == {
+    ParameterType -> External, BlockName -> LSTAR, OrderBlock -> 2, Value -> 1000.,
+    Description   -> "excited muon doublet (nu_mu*, mu*) common tree-level mass M* (GeV) [CMS15] Table 2" },
+  LAMLS == {
+    ParameterType -> External, BlockName -> LSTAR, OrderBlock -> 3, Value -> 10000.,
+    Description   -> "compositeness scale Lambda (GeV), shared by CI and GM [CMS15] p.3-5" },
+  FLS == {
+    ParameterType -> External, BlockName -> LSTAR, OrderBlock -> 4, Value -> 1.,
+    Description   -> "SU(2) weight factor f [CMS15] Eq. (2), p.4" },
+  FPLS == {
+    ParameterType -> External, BlockName -> LSTAR, OrderBlock -> 5, Value -> 1.,
+    Description   -> "U(1) weight factor f' [CMS15] Eq. (2), p.4" },
+  MXSNE == { ParameterType -> Internal, Value -> MLSE, Description -> "nu_e* mass = M* (tree-level doublet degeneracy [MDM] p.4)" },
+  MXSE  == { ParameterType -> Internal, Value -> MLSE, Description -> "e* mass = M*" },
+  MXSNM == { ParameterType -> Internal, Value -> MLSM, Description -> "nu_mu* mass = M*" },
+  MXSM  == { ParameterType -> Internal, Value -> MLSM, Description -> "mu* mass = M*" },
+  GSTAR2 == { ParameterType -> Internal, Value -> 4 Pi, Description -> "g*^2 = 4 pi [CMS15] p.3, [CMS24] Eq. (1)" },
+  KGM == { ParameterType -> Internal, Value -> 1/(2 LAMLS), InteractionOrder -> {NPM, 1},
+           Description -> "magnetic transition prefactor 1/(2 Lambda) [CMS15] Eq. (2)" },
+  KCI == { ParameterType -> Internal, Value -> GSTAR2/(2 LAMLS^2), InteractionOrder -> {NPC, 1},
+           Description -> "contact prefactor g*^2/(2 Lambda^2) [CMS15] Eq. (1)" }
+};
+
+DLSE    = {XSNE, XSE};    DLSEbar = {XSNEbar, XSEbar};    LSME = {ve, e};
+DLSM    = {XSNM, XSM};    DLSMbar = {XSNMbar, XSMbar};    LSMM = {vm, mu};
+
+LLSKin := Block[{m1},
+   Sum[ I DLSEbar[[i]].Ga[m1].del[DLSE[[i]], m1] - MLSE DLSEbar[[i]].DLSE[[i]]
+      + I DLSMbar[[i]].Ga[m1].del[DLSM[[i]], m1] - MLSM DLSMbar[[i]].DLSM[[i]], {i, 1, 2}] ];
+
+LLSGauge := Block[{m1},
+   Sum[ gw TAUH[[aa, i, j]] ( DLSEbar[[i]].Ga[m1].DLSE[[j]] + DLSMbar[[i]].Ga[m1].DLSM[[j]] ) Wi[m1, aa], {aa, 1, 3}, {i, 1, 2}, {j, 1, 2}]
+ + Sum[ g1 YLSD ( DLSEbar[[i]].Ga[m1].DLSE[[i]] + DLSMbar[[i]].Ga[m1].DLSM[[i]] ) B[m1], {i, 1, 2}] ];
+
+SIGCH[pb_, ps_, m1_, n1_] := (I/2) ( pb.Ga[m1].Ga[n1].ProjM.ps - pb.Ga[n1].Ga[m1].ProjM.ps );
+
+LLSGM0 := Block[{m1, n1}, ExpandIndices[
+   KGM Sum[ ( SIGCH[DLSEbar[[i]], LSME[[j]], m1, n1] + SIGCH[DLSMbar[[i]], LSMM[[j]], m1, n1] )
+            ( gw FLS Sum[ TAUH[[aa, i, j]] FS[Wi, m1, n1, aa], {aa, 1, 3}] + g1 FPLS YLSD KroneckerDelta[i, j] FS[B, m1, n1] ),
+            {i, 1, 2}, {j, 1, 2}], FlavorExpand -> SU2W ] ];
+
+LLSGM := LLSGM0 + HC[LLSGM0];
+
+JQLSL[m1_] := { ubar.Ga[m1].ProjM.u, cbar.Ga[m1].ProjM.c, tbar.Ga[m1].ProjM.t,
+                dbar.Ga[m1].ProjM.d, sbar.Ga[m1].ProjM.s, bbar.Ga[m1].ProjM.b };
+
+JTLSL[m1_] := { XSEbar.Ga[m1].ProjM.e,   ebar.Ga[m1].ProjM.XSE,
+                XSNEbar.Ga[m1].ProjM.ve, vebar.Ga[m1].ProjM.XSNE,
+                XSMbar.Ga[m1].ProjM.mu,  mubar.Ga[m1].ProjM.XSM,
+                XSNMbar.Ga[m1].ProjM.vm, vmbar.Ga[m1].ProjM.XSNM };
+
+LLSCI := Block[{m1}, Sum[ KCI ( JQLSL[m1][[iq]] JTLSL[m1][[it]] + JTLSL[m1][[it]] JQLSL[m1][[iq]] ), {iq, 1, 6}, {it, 1, 8}] ];
+
+LNuR := Block[{m1}, I*( vebar.Ga[m1].ProjP.del[ve,m1] + vmbar.Ga[m1].ProjP.del[vm,m1] + vtbar.Ga[m1].ProjP.del[vt,m1] )];
+
+LLSTAR := LSM + LLSKin + LLSGauge + LLSGM + LLSCI + LNuR;

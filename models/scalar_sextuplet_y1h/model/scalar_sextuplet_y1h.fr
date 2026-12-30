@@ -1,0 +1,56 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_6plet_Y1o2";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Cirelli, Strumia, arXiv:0903.3381v1 Eq.(1), Table 1", "Liu, Cai, Yu, Zeng, Zhang, arXiv:2008.06821v2 Eqs.(1),(4),(5),(A1)", "Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)"}
+};
+
+TGEN = {
+  {{0, Sqrt[5]/2, 0, 0, 0, 0}, {Sqrt[5]/2, 0, Sqrt[8]/2, 0, 0, 0}, {0, Sqrt[8]/2, 0, 3/2, 0, 0}, {0, 0, 3/2, 0, Sqrt[8]/2, 0}, {0, 0, 0, Sqrt[8]/2, 0, Sqrt[5]/2}, {0, 0, 0, 0, Sqrt[5]/2, 0}},
+  {{0, -I Sqrt[5]/2, 0, 0, 0, 0}, {I Sqrt[5]/2, 0, -I Sqrt[8]/2, 0, 0, 0}, {0, I Sqrt[8]/2, 0, -I 3/2, 0, 0}, {0, 0, I 3/2, 0, -I Sqrt[8]/2, 0}, {0, 0, 0, I Sqrt[8]/2, 0, -I Sqrt[5]/2}, {0, 0, 0, 0, I Sqrt[5]/2, 0}},
+  DiagonalMatrix[{5/2, 3/2, 1/2, -1/2, -3/2, -5/2}] };
+YMULTS6A = 1/2;
+S6AF = {S6A1, S6A2, S6A3, S6A4, S6A5, S6A6};
+
+M$ClassesDescription = {
+  S[611] == { ClassName -> S6A1, SelfConjugate -> False, Mass -> {MS6A1, Internal}, Width -> {WS6A1, 0.}, QuantumNumbers -> {Q -> 3},
+    PropagatorLabel -> "S6A1", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905611,
+    ParticleName -> "s6a1+++", AntiParticleName -> "s6a1---", FullName -> "scalar_sextuplet_y1h: T3 = 5/2, Q = 3" },
+  S[612] == { ClassName -> S6A2, SelfConjugate -> False, Mass -> {MS6A2, Internal}, Width -> {WS6A2, 0.}, QuantumNumbers -> {Q -> 2},
+    PropagatorLabel -> "S6A2", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905621,
+    ParticleName -> "s6a2++", AntiParticleName -> "s6a2--", FullName -> "scalar_sextuplet_y1h: T3 = 3/2, Q = 2" },
+  S[613] == { ClassName -> S6A3, SelfConjugate -> False, Mass -> {MS6A3, Internal}, Width -> {WS6A3, 0.}, QuantumNumbers -> {Q -> 1},
+    PropagatorLabel -> "S6A3", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905631,
+    ParticleName -> "s6a3+", AntiParticleName -> "s6a3-", FullName -> "scalar_sextuplet_y1h: T3 = 1/2, Q = 1" },
+  S[614] == { ClassName -> S6A4, SelfConjugate -> False, Mass -> {MS6A4, Internal}, Width -> {WS6A4, 0.}, QuantumNumbers -> {Q -> 0},
+    PropagatorLabel -> "S6A4", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905641,
+    ParticleName -> "s6a40", AntiParticleName -> "s6a40~", FullName -> "scalar_sextuplet_y1h: T3 = -1/2, Q = 0" },
+  S[615] == { ClassName -> S6A5, SelfConjugate -> False, Mass -> {MS6A5, Internal}, Width -> {WS6A5, 0.}, QuantumNumbers -> {Q -> -1},
+    PropagatorLabel -> "S6A5", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905651,
+    ParticleName -> "s6a5-", AntiParticleName -> "s6a5+", FullName -> "scalar_sextuplet_y1h: T3 = -3/2, Q = -1" },
+  S[616] == { ClassName -> S6A6, SelfConjugate -> False, Mass -> {MS6A6, Internal}, Width -> {WS6A6, 0.}, QuantumNumbers -> {Q -> -2},
+    PropagatorLabel -> "S6A6", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905661,
+    ParticleName -> "s6a6--", AntiParticleName -> "s6a6++", FullName -> "scalar_sextuplet_y1h: T3 = -5/2, Q = -2" }
+};
+
+M$Parameters = {
+  MS6A == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_sextuplet_y1h: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MS6A1 == { ParameterType -> Internal, Value -> MS6A, Description -> "S6A1 mass = M (tree-level degenerate)" },
+  MS6A2 == { ParameterType -> Internal, Value -> MS6A, Description -> "S6A2 mass = M (tree-level degenerate)" },
+  MS6A3 == { ParameterType -> Internal, Value -> MS6A, Description -> "S6A3 mass = M (tree-level degenerate)" },
+  MS6A4 == { ParameterType -> Internal, Value -> MS6A, Description -> "S6A4 mass = M (tree-level degenerate)" },
+  MS6A5 == { ParameterType -> Internal, Value -> MS6A, Description -> "S6A5 mass = M (tree-level degenerate)" },
+  MS6A6 == { ParameterType -> Internal, Value -> MS6A, Description -> "S6A6 mass = M (tree-level degenerate)" }
+};
+
+DS6A[i_, mu_] := del[S6AF[[i]], mu] - I g1 YMULTS6A B[mu] S6AF[[i]] - I gw Sum[TGEN[[aa, i, j]] S6AF[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 6}];
+
+LS6AKin := Block[{mu}, Sum[ HC[DS6A[i, mu]] DS6A[i, mu], {i, 1, 6}] - MS6A^2 Sum[ HC[S6AF[[i]]] S6AF[[i]], {i, 1, 6}] ];
+
+LS6A := LSM + LS6AKin;

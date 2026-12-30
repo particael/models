@@ -1,0 +1,20 @@
+{
+  "id": "higgs_portal_vector",
+  "model": "Particael_Higgs_Portal_Vector_DM",
+  "version": "1.0",
+  "lagrangian": "LVD",
+  "source_sha256": "141c83747bc53478eb8531cf4991b761bba92806d9a24104e3e4f7c299d4e420",
+  "distributed_sha256": "f06c08953bb68e3178b042995246c0c0a2c25c0eab6271b3b9164f9016bd7650",
+  "distributed_file": "higgs_portal_vector.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "78f03a0193e33d26cc2af8ddeb5df9f2ab82da06577c82dc5080697735a2b200",
+  "archive_sha256": "177be269a9e5eee48774d9ff32f98a4a401c4a11300f8f72e2bd36c4b63f1f43"
+}

@@ -1,0 +1,80 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "VLL_Quintuplet_Majorana_Y0";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "0.1",
+  Date       -> "29.10.2026",
+  References -> {"Baumgart, Rodd, Slatyer, Vaidya, arXiv:2309.11562v2 Eqs.(A.1)-(A.3),(A.9)-(A.11)",
+                 "Kumericki, Picek, Radovcic, arXiv:1204.6599v2 Eqs.(6),(7),(23),(28), Table 1",
+                 "Ostdiek, arXiv:1506.03445v1 Eq.(2)"}
+};
+
+M$ClassesDescription = {
+  F[241] == {
+    ClassName        -> Q5M2,
+    SelfConjugate    -> False,
+    Mass             -> {MQ5M2, Internal},
+    Width            -> {WQ5M2, 0.},
+    QuantumNumbers   -> {Q -> 2},
+    PropagatorLabel  -> "Q5M2",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904513,
+    ParticleName     -> "q5m++",
+    AntiParticleName -> "q5m--",
+    FullName         -> "Majorana quintuplet: Dirac chi++ ([BAU] s.56)"
+  },
+  F[242] == {
+    ClassName        -> Q5M1,
+    SelfConjugate    -> False,
+    Mass             -> {MQ5M1, Internal},
+    Width            -> {WQ5M1, 0.},
+    QuantumNumbers   -> {Q -> 1},
+    PropagatorLabel  -> "Q5M1",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904523,
+    ParticleName     -> "q5m+",
+    AntiParticleName -> "q5m-",
+    FullName         -> "Majorana quintuplet: Dirac chi+ ([BAU] s.56)"
+  },
+  F[243] == {
+    ClassName        -> Q5M0,
+    SelfConjugate    -> True,
+    Mass             -> {MQ5M0, Internal},
+    Width            -> {WQ5M0, 0.},
+    QuantumNumbers   -> {Q -> 0},
+    PropagatorLabel  -> "Q5M0",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> None,
+    PDG              -> 9904533,
+    ParticleName     -> "q5m0",
+    FullName         -> "Majorana quintuplet: Majorana chi0 ([BAU] s.55)"
+  }
+};
+
+M$Parameters = {
+  MQ5M == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 400.,
+    Description   -> "Majorana quintuplet common tree-level mass Mchi (GeV) [BAU] Eq. (A.1)" },
+  MQ5M2 == { ParameterType -> Internal, Value -> MQ5M, Description -> "chi++ mass = Mchi (tree level)" },
+  MQ5M1 == { ParameterType -> Internal, Value -> MQ5M, Description -> "chi+ mass = Mchi (tree level)" },
+  MQ5M0 == { ParameterType -> Internal, Value -> MQ5M, Description -> "chi0 mass = Mchi (tree level)" }
+};
+
+LQ5MKin := Block[{mu},
+   I Q5M2bar.Ga[mu].del[Q5M2, mu] - MQ5M Q5M2bar.Q5M2
+ + I Q5M1bar.Ga[mu].del[Q5M1, mu] - MQ5M Q5M1bar.Q5M1
+ + (1/2) ( I Q5M0bar.Ga[mu].del[Q5M0, mu] - MQ5M Q5M0bar.Q5M0 ) ];
+
+LQ5MW := Block[{mu}, gw ( Sqrt[2] Q5M1bar.Ga[mu].Q5M2 + Sqrt[3] Q5M0bar.Ga[mu].Q5M1 ) Wbar[mu] ];
+LQ5MGauge := Block[{mu},
+   ee ( 2 Q5M2bar.Ga[mu].Q5M2 + Q5M1bar.Ga[mu].Q5M1 ) A[mu]
+ + gw cw ( 2 Q5M2bar.Ga[mu].Q5M2 + Q5M1bar.Ga[mu].Q5M1 ) Z[mu]
+ + LQ5MW + HC[LQ5MW] ];
+
+LNuR := Block[{mu}, I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LQ5M := LSM + LQ5MKin + LQ5MGauge + LNuR;

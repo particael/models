@@ -1,0 +1,20 @@
+{
+  "id": "scalar_quadruplet_y3h",
+  "model": "Particael_Scalar_4plet_Y3o2",
+  "version": "1.0",
+  "lagrangian": "LS4A",
+  "source_sha256": "7a49cd87988757295d91a065d026be5deec555bd7c68ef2bb7a0c0835e2025bc",
+  "distributed_sha256": "cb1f226380ce9e3d52d3c6c21c32f90e72bcc40010f4224e4a530d1c52ed2362",
+  "distributed_file": "scalar_quadruplet_y3h.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "ebd46de7604a3b7d8192a8ccc4cd5c94c9c6bf6539b72c474e6f0fd9d7e5a72a",
+  "archive_sha256": "6d8bc2f4b5e47326fcec817539a3878ac141800bab5b69ac20ceea83d1521588"
+}

@@ -1,0 +1,111 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "VLL_Quintuplet_Dirac_Y0";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "0.1",
+  Date       -> "29.10.2026",
+  References -> {"Ostdiek, arXiv:1506.03445v1 Eqs.(1)-(2)", "Ismail, Izaguirre, Shuve, arXiv:1605.00658v2 Sec.II", "Baumgart et al., arXiv:2309.11562v2 Eqs.(A.3),(A.10),(A.11)"}
+};
+
+T5PLUS = {{0, Sqrt[2], 0, 0, 0}, {0, 0, Sqrt[3], 0, 0}, {0, 0, 0, Sqrt[3], 0}, {0, 0, 0, 0, Sqrt[2]}, {0, 0, 0, 0, 0}};
+T5MINUS = Transpose[T5PLUS];
+TGEN = { (T5PLUS + T5MINUS)/Sqrt[2], (T5PLUS - T5MINUS)/(I Sqrt[2]), DiagonalMatrix[{2, 1, 0, -1, -2}] };
+YMULTQ5A = 0;
+Q5AF = {Q5A1, Q5A2, Q5A3, Q5A4, Q5A5};
+Q5AFbar = {Q5A1bar, Q5A2bar, Q5A3bar, Q5A4bar, Q5A5bar};
+
+M$ClassesDescription = {
+  F[221] == {
+    ClassName        -> Q5A1,
+    SelfConjugate    -> False,
+    Mass             -> {MQ5A1, Internal},
+    Width            -> {WQ5A1, 0.},
+    QuantumNumbers   -> {Q -> 2},
+    PropagatorLabel  -> "Q5A1",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904511,
+    ParticleName     -> "q5a1++",
+    AntiParticleName -> "q5a1--",
+    FullName         -> "quintuplet_dirac_y0: T3 = 2, Q = 2"
+  },
+  F[222] == {
+    ClassName        -> Q5A2,
+    SelfConjugate    -> False,
+    Mass             -> {MQ5A2, Internal},
+    Width            -> {WQ5A2, 0.},
+    QuantumNumbers   -> {Q -> 1},
+    PropagatorLabel  -> "Q5A2",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904521,
+    ParticleName     -> "q5a2+",
+    AntiParticleName -> "q5a2-",
+    FullName         -> "quintuplet_dirac_y0: T3 = 1, Q = 1"
+  },
+  F[223] == {
+    ClassName        -> Q5A3,
+    SelfConjugate    -> False,
+    Mass             -> {MQ5A3, Internal},
+    Width            -> {WQ5A3, 0.},
+    QuantumNumbers   -> {Q -> 0},
+    PropagatorLabel  -> "Q5A3",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904531,
+    ParticleName     -> "q5a30",
+    AntiParticleName -> "q5a30~",
+    FullName         -> "quintuplet_dirac_y0: T3 = 0, Q = 0"
+  },
+  F[224] == {
+    ClassName        -> Q5A4,
+    SelfConjugate    -> False,
+    Mass             -> {MQ5A4, Internal},
+    Width            -> {WQ5A4, 0.},
+    QuantumNumbers   -> {Q -> -1},
+    PropagatorLabel  -> "Q5A4",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904541,
+    ParticleName     -> "q5a4-",
+    AntiParticleName -> "q5a4+",
+    FullName         -> "quintuplet_dirac_y0: T3 = -1, Q = -1"
+  },
+  F[225] == {
+    ClassName        -> Q5A5,
+    SelfConjugate    -> False,
+    Mass             -> {MQ5A5, Internal},
+    Width            -> {WQ5A5, 0.},
+    QuantumNumbers   -> {Q -> -2},
+    PropagatorLabel  -> "Q5A5",
+    PropagatorType   -> Straight,
+    PropagatorArrow  -> Forward,
+    PDG              -> 9904551,
+    ParticleName     -> "q5a5--",
+    AntiParticleName -> "q5a5++",
+    FullName         -> "quintuplet_dirac_y0: T3 = -2, Q = -2"
+  }
+};
+
+M$Parameters = {
+  MQ5A == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 599.,
+    Description   -> "quintuplet_dirac_y0: common tree-level multiplet mass M (GeV) [MDM] Eq. (1)" },
+  MQ5A1 == { ParameterType -> Internal, Value -> MQ5A, Description -> "Q5A1 mass = M (tree-level degeneracy)" },
+  MQ5A2 == { ParameterType -> Internal, Value -> MQ5A, Description -> "Q5A2 mass = M (tree-level degeneracy)" },
+  MQ5A3 == { ParameterType -> Internal, Value -> MQ5A, Description -> "Q5A3 mass = M (tree-level degeneracy)" },
+  MQ5A4 == { ParameterType -> Internal, Value -> MQ5A, Description -> "Q5A4 mass = M (tree-level degeneracy)" },
+  MQ5A5 == { ParameterType -> Internal, Value -> MQ5A, Description -> "Q5A5 mass = M (tree-level degeneracy)" }
+};
+
+LQ5AKin := Block[{mu}, Sum[ I Q5AFbar[[i]].Ga[mu].del[Q5AF[[i]], mu] - MQ5A Q5AFbar[[i]].Q5AF[[i]], {i, 1, 5}] ];
+
+LQ5AGauge := Block[{mu},
+   Sum[ gw TGEN[[aa, i, j]] Q5AFbar[[i]].Ga[mu].Q5AF[[j]] Wi[mu, aa], {aa, 1, 3}, {i, 1, 5}, {j, 1, 5}]
+ + Sum[ g1 YMULTQ5A Q5AFbar[[i]].Ga[mu].Q5AF[[i]] B[mu], {i, 1, 5}] ];
+
+LNuR := Block[{mu}, I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LQ5A := LSM + LQ5AKin + LQ5AGauge + LNuR;

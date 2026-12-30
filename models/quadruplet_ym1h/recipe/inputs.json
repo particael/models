@@ -1,0 +1,20 @@
+{
+  "id": "quadruplet_ym1h",
+  "model": "VLL_Quadruplet_Ym1h",
+  "version": "0.1",
+  "lagrangian": "LQ4A",
+  "source_sha256": "162fb8e1609291ce08d8250941f6327b584c9d52dd2e01679d913c4b8cc4174e",
+  "distributed_sha256": "0504a0d36c532a62e35d36fd5fc0e3bc1d172bb01522716c15496b950791d487",
+  "distributed_file": "quadruplet_ym1h.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": false,
+  "historical_summary_sha256": "6ce452ef6d7a2991c854ae8132c14f0f18ab3e6256cb86892e7a4a3ee011eac7",
+  "archive_sha256": "fb70f9a9f83654a24bace890cade18a2aff8696d066395718f8abc9a667f2742",
+  "historical_sha256_prefix": "162fb8e1609291ce"
+}

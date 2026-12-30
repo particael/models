@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the underlying physics papers first, then identify the Particael record by commit."
+title: "Particael model record for doublet_ym3h_min"
+type: software
+authors:
+  - name: "Particael"
+license: MIT
+repository-code: "https://github.com/particael/models"

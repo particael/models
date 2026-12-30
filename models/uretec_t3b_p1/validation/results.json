@@ -1,0 +1,648 @@
+{
+  "model": "uretec_t3b_p1",
+  "archived_verdict": "pass",
+  "date": "2026-11-25T08:25:42",
+  "identity": {
+    "tested_particle_table_sha256": "f994f8718af64f6a15f024cf217253f76b6d794d027a522b0b90ce7e545c9e5d",
+    "archived_particle_table_sha256": "f994f8718af64f6a15f024cf217253f76b6d794d027a522b0b90ce7e545c9e5d"
+  },
+  "previous_attempts": [
+    {
+      "original_point": "T3Bp1_default",
+      "decision": "fail",
+      "amendment": "T3Bp1_default_amended",
+      "later_decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default",
+      "decision": "unlisted channel",
+      "process": "s0i > s0r Z",
+      "observed_GeV": 0.03144083
+    },
+    {
+      "point": "T3Bp1_default",
+      "decision": "unlisted channel",
+      "process": "s1+ > s0r W+",
+      "observed_GeV": 0.1194578
+    },
+    {
+      "point": "T3Bp1_default",
+      "decision": "unlisted channel",
+      "process": "s2+ > s0r W+",
+      "observed_GeV": 0.001305949
+    },
+    {
+      "point": "T3Bp1_default",
+      "decision": "unlisted channel",
+      "process": "s++ > s2+ W+",
+      "observed_GeV": 0.00040731414991152003
+    },
+    {
+      "point": "T3Bp1_default",
+      "decision": "unlisted channel",
+      "process": "s++ > s1+ W+",
+      "observed_GeV": 7.108505008848001e-05
+    }
+  ],
+  "width_point_decisions": {
+    "T3Bp1_default": "fail",
+    "T3Bp1_f_14": "pass",
+    "T3Bp1_f_15": "pass",
+    "T3Bp1_f_tau_ikisi": "pass",
+    "T3Bp1_f_closed": "pass",
+    "T3Bp1_B3_gen_dej_b": "pass",
+    "T3Bp1_B3_gen_dej_0": "pass"
+  },
+  "comparisons": [
+    {
+      "point": "T3Bp1_e_E",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.012636149844691788,
+      "observed": 0.01264,
+      "source": "verdict",
+      "relative_tolerance": 0.0013652689873417721,
+      "decision": "pass",
+      "error_pb": 1.539e-06
+    },
+    {
+      "point": "T3Bp1_e_SPP",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.007769276579343176,
+      "observed": 0.00777,
+      "source": "verdict",
+      "relative_tolerance": 0.002218146718146718,
+      "decision": "pass",
+      "error_pb": 3.155e-06
+    },
+    {
+      "point": "T3Bp1_e_N",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.0024067306732458494,
+      "observed": 0.002406,
+      "source": "verdict",
+      "relative_tolerance": 0.0022842892768079803,
+      "decision": "pass",
+      "error_pb": 1.03e-06
+    },
+    {
+      "point": "T3Bp1_e_S1_mixed",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.0025316192888793325,
+      "observed": 0.002532,
+      "source": "verdict",
+      "relative_tolerance": 0.0022559241706161135,
+      "decision": "pass",
+      "error_pb": 1.06e-06
+    },
+    {
+      "point": "T3Bp1_e_S2_mixed",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.002332878377247652,
+      "observed": 0.002334,
+      "source": "verdict",
+      "relative_tolerance": 0.0023419023136246786,
+      "decision": "pass",
+      "error_pb": 1.044e-06
+    },
+    {
+      "point": "T3Bp1_B3_dej_b",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.0014757843275416118,
+      "observed": 0.001475,
+      "source": "verdict",
+      "relative_tolerance": 0.002271593220338983,
+      "decision": "pass",
+      "error_pb": 6.252e-07
+    },
+    {
+      "point": "T3Bp1_B3_dej_0",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.003374627376166813,
+      "observed": 0.003376,
+      "source": "verdict",
+      "relative_tolerance": 0.002316054502369668,
+      "decision": "pass",
+      "error_pb": 1.481e-06
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "s0i > s0r z",
+      "unit": "GeV",
+      "expected": 0.007860207981062215,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "fail"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "s1+ > s0r w+",
+      "unit": "GeV",
+      "expected": 0.029864457067522637,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "fail"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "s2+ > s0r w+",
+      "unit": "GeV",
+      "expected": 0.0003264873063903292,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "fail"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "s++ > s1+ w+",
+      "unit": "GeV",
+      "expected": 1.7771263705344335e-05,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "fail"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "s++ > s2+ w+",
+      "unit": "GeV",
+      "expected": 0.00010182852469488262,
+      "observed": 0.0,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "fail"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "e4+ > e+ s0r",
+      "unit": "GeV",
+      "expected": 1.927752591344399e-06,
+      "observed": 1.927753274638e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "e4+ > e+ s0i",
+      "unit": "GeV",
+      "expected": 1.4756464290224342e-06,
+      "observed": 1.4756472774100001e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "e4+ > ve(~) s1+",
+      "unit": "GeV",
+      "expected": 2.9512928580448683e-06,
+      "observed": 2.9512936576656203e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "e4+ > ve(~) s2+",
+      "unit": "GeV",
+      "expected": 2.9384991629210412e-06,
+      "observed": 2.9384996602558602e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default",
+      "quantity": "e4+ > e- s++",
+      "unit": "GeV",
+      "expected": 1.7827855964753e-06,
+      "observed": 1.7827864180060001e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_14",
+      "quantity": "e4+ > e+ s0r",
+      "unit": "GeV",
+      "expected": 0.2122065907891937,
+      "observed": 0.21220657707016,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_14",
+      "quantity": "e4+ > e+ s0i",
+      "unit": "GeV",
+      "expected": 0.2122065907891937,
+      "observed": 0.21220657707016,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_14",
+      "quantity": "e4+ > ve(~) s1+",
+      "unit": "GeV",
+      "expected": 0.35501949836283697,
+      "observed": 0.35501948519576004,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_14",
+      "quantity": "e4+ > ve(~) s2+",
+      "unit": "GeV",
+      "expected": 0.07034574744326456,
+      "observed": 0.070345743668352,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_15",
+      "quantity": "e4+ > vm(~) s1+",
+      "unit": "GeV",
+      "expected": 0.1597528784826313,
+      "observed": 0.159752902575,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_15",
+      "quantity": "e4+ > vm(~) s2+",
+      "unit": "GeV",
+      "expected": 0.4940789015345576,
+      "observed": 0.49407886663300005,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_15",
+      "quantity": "e4+ > mu- s++",
+      "unit": "GeV",
+      "expected": 0.6521392213901418,
+      "observed": 0.652139230792,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_tau_ikisi",
+      "quantity": "e4+ > ta+ s0r",
+      "unit": "GeV",
+      "expected": 0.09431380766623655,
+      "observed": 0.0943138387093,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_tau_ikisi",
+      "quantity": "e4+ > ta+ s0i",
+      "unit": "GeV",
+      "expected": 0.09431380766623655,
+      "observed": 0.0943138387093,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_tau_ikisi",
+      "quantity": "e4+ > vt(~) s1+",
+      "unit": "GeV",
+      "expected": 0.22018991187409429,
+      "observed": 0.220189877387312,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_tau_ikisi",
+      "quantity": "e4+ > vt(~) s2+",
+      "unit": "GeV",
+      "expected": 0.22426434755338753,
+      "observed": 0.224264361645492,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_f_tau_ikisi",
+      "quantity": "e4+ > ta- s++",
+      "unit": "GeV",
+      "expected": 0.2547407472139753,
+      "observed": 0.25474071906150003,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_b",
+      "quantity": "e4+ > vm(~) s1+",
+      "unit": "GeV",
+      "expected": 0.2392680589965544,
+      "observed": 0.239267989554,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_b",
+      "quantity": "e4+ > vm(~) s2+",
+      "unit": "GeV",
+      "expected": 0.29957243256563976,
+      "observed": 0.299572275008,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_b",
+      "quantity": "e4+ > mu- s++",
+      "unit": "GeV",
+      "expected": 0.5371479329351468,
+      "observed": 0.537147735438,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_0",
+      "quantity": "e4+ > mu+ s0r",
+      "unit": "GeV",
+      "expected": 0.15107285613800997,
+      "observed": 0.15107283,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_0",
+      "quantity": "e4+ > mu+ s0i",
+      "unit": "GeV",
+      "expected": 0.15107285613800997,
+      "observed": 0.15107283,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_0",
+      "quantity": "e4+ > vm(~) s1+",
+      "unit": "GeV",
+      "expected": 0.30214571227602005,
+      "observed": 0.30214566,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_0",
+      "quantity": "e4+ > vm(~) s2+",
+      "unit": "GeV",
+      "expected": 0.5371479329351468,
+      "observed": 0.53714784,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_B3_gen_dej_0",
+      "quantity": "e4+ > mu- s++",
+      "unit": "GeV",
+      "expected": 0.5371479329351468,
+      "observed": 0.53714784,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s0i > s0r Z",
+      "unit": "GeV",
+      "expected": 0.03144083192424886,
+      "observed": 0.03144083,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s1+ > s0r W+",
+      "unit": "GeV",
+      "expected": 0.11945782827009055,
+      "observed": 0.1194578,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s2+ > s0r W+",
+      "unit": "GeV",
+      "expected": 0.0013059492255613168,
+      "observed": 0.001305949,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s++ > s1+ W+",
+      "unit": "GeV",
+      "expected": 7.108505482137734e-05,
+      "observed": 7.108505008848001e-05,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s++ > s2+ W+",
+      "unit": "GeV",
+      "expected": 0.0004073140987795305,
+      "observed": 0.00040731414991152003,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > e+ s0r",
+      "unit": "GeV",
+      "expected": 1.927752591344399e-06,
+      "observed": 1.927753274638e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > e+ s0i",
+      "unit": "GeV",
+      "expected": 1.4756464290224342e-06,
+      "observed": 1.4756472774100001e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > ve(~) s1+",
+      "unit": "GeV",
+      "expected": 2.9512928580448683e-06,
+      "observed": 2.9512936576656203e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > ve(~) s2+",
+      "unit": "GeV",
+      "expected": 2.9384991629210412e-06,
+      "observed": 2.9384996602558602e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > e- s++",
+      "unit": "GeV",
+      "expected": 1.7827855964753e-06,
+      "observed": 1.7827864180060001e-06,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s0i > s0r Z",
+      "unit": "GeV",
+      "expected": 0.03144083192424886,
+      "observed": 0.03144083,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s1+ > s0r W+",
+      "unit": "GeV",
+      "expected": 0.11945782827009055,
+      "observed": 0.1194578,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s2+ > s0r W+",
+      "unit": "GeV",
+      "expected": 0.0013059492255613168,
+      "observed": 0.001305949,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s++ > s1+ W+",
+      "unit": "GeV",
+      "expected": 7.108505482137734e-05,
+      "observed": 7.108505008848001e-05,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "s++ > s2+ W+",
+      "unit": "GeV",
+      "expected": 0.0004073140987795305,
+      "observed": 0.00040731414991152003,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > e+ s0r",
+      "unit": "GeV",
+      "expected": 1.927752591344399e-06,
+      "observed": 1.927753274638e-06,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > e+ s0i",
+      "unit": "GeV",
+      "expected": 1.4756464290224342e-06,
+      "observed": 1.4756472774100001e-06,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > ve(~) s1+",
+      "unit": "GeV",
+      "expected": 2.9512928580448683e-06,
+      "observed": 2.9512936576656203e-06,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > ve(~) s2+",
+      "unit": "GeV",
+      "expected": 2.9384991629210412e-06,
+      "observed": 2.9384996602558602e-06,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "T3Bp1_default_amended",
+      "quantity": "e4+ > e- s++",
+      "unit": "GeV",
+      "expected": 1.7827855964753e-06,
+      "observed": 1.7827864180060001e-06,
+      "source": "amended_width_verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    }
+  ],
+  "criteria_sha256": {
+    "additional_criteria": "8f61376ccafe97b560c525d9edd510ea8f06e65c8d026c20f2bca5e688bbb1e9",
+    "additional_criteria_2": "0f074eda3c7bf83b2d5a44ead9e955ff2c72c01db8b1c5fb1a1446a34bc4d85f",
+    "acceptance_criteria": "0713330d180ff3048fb8d4678c7351131c60c8abecac367e84d0ef5a6f9aa16f",
+    "clarification_S1": "a8da765782942038fa0dd33b102f66067cbe4ff2eca1f1ad0556da7c713ea1ee"
+  },
+  "records_sha256": {
+    "verdict": "ec79f672a1061a507795a6fbb7d31be67ddfe550ce578ba6fbd6275e8ae5e855",
+    "model_specification": "a1e0c8ecc827815c83d14dbc2661f4275beb75163f09b931256a17a2ad32eaf2",
+    "reference": "fa97d6c6bb75df2296ca7354cbb18032c01e9d8ffcabdfe296950669e271d226",
+    "reference_amendment": "d419e40edb7cb521351deaec866922df77a114b01bf743b444dbfb5f2646be9e",
+    "amended_width_verdict": "faa3ed1f1dc6e69df2567e92448178d84ec330cb874d73d350da77b922c8af65"
+  }
+}

@@ -1,0 +1,48 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_4plet_Y3o2";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1), Table 1", "Koren, Martin, arXiv:2406.17850v2 Eq.(A.4) (SU(2) factor)", "McDonald, arXiv:1310.0609v3 Eq.(56)"}
+};
+
+TGEN = {
+  {{0, Sqrt[3]/2, 0, 0}, {Sqrt[3]/2, 0, 2/2, 0}, {0, 2/2, 0, Sqrt[3]/2}, {0, 0, Sqrt[3]/2, 0}},
+  {{0, -I Sqrt[3]/2, 0, 0}, {I Sqrt[3]/2, 0, -I 2/2, 0}, {0, I 2/2, 0, -I Sqrt[3]/2}, {0, 0, I Sqrt[3]/2, 0}},
+  DiagonalMatrix[{3/2, 1/2, -1/2, -3/2}] };
+YMULTS4A = 3/2;
+S4AF = {S4A1, S4A2, S4A3, S4A4};
+
+M$ClassesDescription = {
+  S[411] == { ClassName -> S4A1, SelfConjugate -> False, Mass -> {MS4A1, Internal}, Width -> {WS4A1, 0.}, QuantumNumbers -> {Q -> 3},
+    PropagatorLabel -> "S4A1", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905411,
+    ParticleName -> "s4a1+++", AntiParticleName -> "s4a1---", FullName -> "scalar_quadruplet_y3h: T3 = 3/2, Q = 3" },
+  S[412] == { ClassName -> S4A2, SelfConjugate -> False, Mass -> {MS4A2, Internal}, Width -> {WS4A2, 0.}, QuantumNumbers -> {Q -> 2},
+    PropagatorLabel -> "S4A2", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905421,
+    ParticleName -> "s4a2++", AntiParticleName -> "s4a2--", FullName -> "scalar_quadruplet_y3h: T3 = 1/2, Q = 2" },
+  S[413] == { ClassName -> S4A3, SelfConjugate -> False, Mass -> {MS4A3, Internal}, Width -> {WS4A3, 0.}, QuantumNumbers -> {Q -> 1},
+    PropagatorLabel -> "S4A3", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905431,
+    ParticleName -> "s4a3+", AntiParticleName -> "s4a3-", FullName -> "scalar_quadruplet_y3h: T3 = -1/2, Q = 1" },
+  S[414] == { ClassName -> S4A4, SelfConjugate -> False, Mass -> {MS4A4, Internal}, Width -> {WS4A4, 0.}, QuantumNumbers -> {Q -> 0},
+    PropagatorLabel -> "S4A4", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905441,
+    ParticleName -> "s4a40", AntiParticleName -> "s4a40~", FullName -> "scalar_quadruplet_y3h: T3 = -3/2, Q = 0" }
+};
+
+M$Parameters = {
+  MS4A == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_quadruplet_y3h: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MS4A1 == { ParameterType -> Internal, Value -> MS4A, Description -> "S4A1 mass = M (tree-level degenerate)" },
+  MS4A2 == { ParameterType -> Internal, Value -> MS4A, Description -> "S4A2 mass = M (tree-level degenerate)" },
+  MS4A3 == { ParameterType -> Internal, Value -> MS4A, Description -> "S4A3 mass = M (tree-level degenerate)" },
+  MS4A4 == { ParameterType -> Internal, Value -> MS4A, Description -> "S4A4 mass = M (tree-level degenerate)" }
+};
+
+DS4A[i_, mu_] := del[S4AF[[i]], mu] - I g1 YMULTS4A B[mu] S4AF[[i]] - I gw Sum[TGEN[[aa, i, j]] S4AF[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 4}];
+
+LS4AKin := Block[{mu}, Sum[ HC[DS4A[i, mu]] DS4A[i, mu], {i, 1, 4}] - MS4A^2 Sum[ HC[S4AF[[i]]] S4AF[[i]], {i, 1, 4}] ];
+
+LS4A := LSM + LS4AKin;

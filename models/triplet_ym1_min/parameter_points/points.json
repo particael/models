@@ -1,0 +1,43 @@
+{
+  "version": "EW16-1",
+  "inputs": {
+    "aEWM1": 127.9,
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "WZ": 2.4952,
+    "WW": 2.085,
+    "Vud": 1
+  },
+  "sqrt_s_GeV": 1000,
+  "mass_GeV": 400,
+  "cos_theta": [
+    -0.5773502691896258,
+    0.5773502691896258
+  ],
+  "weights": [
+    1,
+    1
+  ],
+  "relative_tolerance": 1e-06,
+  "id": "triplet_ym1_min",
+  "dimension": 3,
+  "Y": -1,
+  "block": "MULTIPLET",
+  "parameter_order": [
+    "MX3T"
+  ],
+  "defaults": [
+    596.8
+  ],
+  "point": [
+    400
+  ],
+  "nc": {
+    "process": "u u~ > x3t3-- x3t3++",
+    "T3": -1
+  },
+  "cc": {
+    "process": "u d~ > x3t2- x3t3++",
+    "lower_T3": -1
+  }
+}

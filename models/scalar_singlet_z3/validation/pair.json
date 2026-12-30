@@ -1,0 +1,38 @@
+{
+  "model": "scalar_singlet_z3",
+  "version": "pair-2",
+  "process": "t t~ > sz3 sz3~",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 50.0,
+    "twice_spin": 0,
+    "charge": 0.0,
+    "colour_dimension": 1,
+    "initial": "top",
+    "MT": 172.0,
+    "ymt": 172.0,
+    "MH": 125.0,
+    "WH": 0.00407,
+    "lamHS": 0.01
+  },
+  "diagrams": 1,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 500,
+      "expected_pb": 4.9440776818623486e-05,
+      "observed_pb": 4.944077681862349e-05,
+      "relative_error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 1000,
+      "expected_pb": 3.682618424888927e-06,
+      "observed_pb": 3.682618424888925e-06,
+      "relative_error": 4.440892098500626e-16,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

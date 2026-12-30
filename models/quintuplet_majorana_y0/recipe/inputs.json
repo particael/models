@@ -1,0 +1,20 @@
+{
+  "id": "quintuplet_majorana_y0",
+  "model": "VLL_Quintuplet_Majorana_Y0",
+  "version": "0.1",
+  "lagrangian": "LQ5M",
+  "source_sha256": "d54f84b376f09050f6cd5838e0df7b39f4c5d48419a236657b0be738132a997a",
+  "distributed_sha256": "72a181d6753b7805c159832095f8c288293c17b6cdd63f88962b79392ec33f60",
+  "distributed_file": "quintuplet_majorana_y0.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": false,
+  "historical_summary_sha256": "21521a9c255b0ee3bd599dccf863af93def17d812d0333ba9fc671bcd26b0eae",
+  "archive_sha256": "38aea938658766b43c212697a6f8d896c156d4584ee9049e74945f5c6a07511f",
+  "historical_sha256_prefix": "d54f84b376f09050"
+}

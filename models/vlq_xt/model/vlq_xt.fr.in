@@ -1,0 +1,80 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_VLQ_XT"@@SM_1@@"Particael"},
+  Version    -> "1.0",
+  Date       -> "25.11.2026",
+  References -> {"J. A. Aguilar-Saavedra, R. Benbrik, S. Heinemeyer, M. Perez-Victoria, arXiv:1306.0572 Eqs.(1),(2),(4)-(7), Table 1, App. A, B"}
+};
+
+IndexRange[Index[UGen]] = Range[4];  IndexStyle[UGen, f];
+
+M$ClassesDescription = {
+
+  @@SM_2@@, VLT@@SM_3@@UGen@@SM_4@@ UGen@@SM_5@@ 0}, {MC, 0}, {MT, 172}, {MVT, 1000.@@SM_6@@, {WVT, 3.5526855643316853@@SM_7@@, "T"@@SM_8@@, 9907003@@SM_9@@, "vlt" @@SM_10@@, "vlt~"@@SM_11@@, "vector-like T (charge 2/3)"@@SM_12@@ 0}, {MS, 0@@SM_13@@ {0, 0, 0@@SM_14@@ @@SM_15@@100] == {
+    ClassName        -> VLX,
+    Indices          -> {Index[Colour]}@@SM_16@@MVX@@SM_17@@WVX, 3.033257079405257@@SM_18@@ 5/3},
+    PropagatorLabel  -> "X"@@SM_19@@ 9907004,
+    ParticleName     -> "vlx",
+    AntiParticleName -> "vlx~",
+    FullName         -> "vector-like X (charge 5/3)"
+  @@SM_20@@,ff2@@SM_21@@ UUL3[ff,ff2] uq@@SM_22@@@@SM_23@@@@SM_24@@ @@SM_25@@
+  @@SM_26@@,ff2@@SM_27@@ UUR3[ff,ff2] uq@@SM_28@@@@SM_29@@
+
+  F[101] == {
+    ClassName      -> QXT@@SM_30@@@@SM_31@@ 7@@SM_32@@
+      QXT[sp1_,1,cc_] :> VLX[sp1,cc],
+      QXT[sp1_,2@@SM_33@@ (ProjM[sp1,sp2] UUL4[ff2] + ProjP[sp1,sp2] UUR4[ff2]) uq@@SM_34@@
+};
+
+M$Parameters = {
+  sRu @@SM_35@@ ComplexParameter -> False, BlockName -> VLQXT@@SM_36@@10,
+    Description   -> "sin thetaR^u, dominant t-T mixing of the (X T) doublet ([AS] Eq.(2),(7))" },
+  cRu @@SM_37@@ ComplexParameter -> False@@SM_38@@ sRu^2],
+    Description -> "cos thetaR^u" },
+  tLu @@SM_39@@ ComplexParameter -> False, Value -> MT sRu/(MVT cRu),
+    Description -> "tan thetaL^u = (m_t/m_T) tan thetaR^u ([AS] Eq.(7), doublets)" },
+  cLu @@SM_40@@ ComplexParameter -> False, Value -> 1/Sqrt[1 + tLu^2],
+    Description -> "cos thetaL^u" },
+  sLu @@SM_41@@ ComplexParameter -> False, Value -> tLu cLu,
+    Description -> "sin thetaL^u" },
+  MVX @@SM_42@@ ComplexParameter -> False, Value -> Sqrt[MVT^2 cRu^2 + MT^2 sRu^2],
+    Description -> "X mass = bare mass M0 ([AS] Table 1, (X T))" },
+  m33u @@SM_43@@ ComplexParameter -> False, Value -> cLu cRu MT + sLu sRu MVT,
+    Description -> "gauge-basis entry y33 v/Sqrt2 ([AS] Eq.(4),(5))" },
+  m43u @@SM_44@@ ComplexParameter -> False, Value -> -sLu cRu MT + cLu sRu MVT,
+    Description -> "gauge-basis entry y43 v/Sqrt2 ([AS] Eq.(4),(5))" },
+  y43u @@SM_45@@ ComplexParameter -> False, Value -> Sqrt[2] m43u/vev@@SM_46@@ Description -> "mixing Yukawa y43 ([AS] Eq.(4))" },
+  yuq @@SM_47@@ ComplexParameter @@SM_48@@Generation]}, AllowSummation -> True@@SM_49@@ Value -> {yuq[1] -> 0, yuq[2] -> 0, yuq[@@SM_50@@ m33u/vev},
+    Description -> "gauge-basis up Yukawas (u, c massless; y33 from [AS] Eq.(4),(5))" },
+  ydq @@SM_51@@ ComplexParameter @@SM_52@@Generation]}, AllowSummation -> True@@SM_53@@ Value -> {ydq[1] -> 0, ydq[2] -> 0, ydq[@@SM_54@@ MB/vev},
+    Description -> "gauge-basis down Yukawas (d, s massless; b as SM.fr)" },
+  UUL3 @@SM_55@@ ComplexParameter @@SM_56@@Generation], Index[UGen]},
+    Value -> {UUL3[1,1] -> 1, UUL3[1,2] -> 0, UUL3@@SM_57@@ UUL3[1,4] -> 0,
+              UUL3[2,1] -> 0, UUL3[2,2] -> 1, UUL3@@SM_58@@ UUL3[2,4] -> 0,
+              UUL3@@SM_59@@ UUL3@@SM_60@@ UUL3[3,3] -> cLu, UUL3[3,4] -> sLu},
+    Description -> "left mixing: gauge u_L, c_L, t0_L rows ([AS] Eq.(2) inverted, phi = 0)" },
+  UUL4 @@SM_61@@ ComplexParameter @@SM_62@@UGen]},
+    Value -> {UUL4[1] -> 0, UUL4[2] -> 0, UUL4[3] -> -sLu, UUL4[4] -> cLu},
+    Description -> "left mixing: gauge T0_L row" },
+  UUR3 @@SM_63@@ ComplexParameter @@SM_64@@Generation], Index[UGen]},
+    Value -> {UUR3[1,1] -> 1, UUR3[1,2] -> 0, UUR3@@SM_65@@ UUR3[1,4] -> 0,
+              UUR3[2,1] -> 0, UUR3[2,2] -> 1, UUR3@@SM_66@@ UUR3[2,4] -> 0,
+              UUR3@@SM_67@@ UUR3@@SM_68@@ UUR3[3,3] -> cRu, UUR3[3,4] -> sRu},
+    Description -> "right mixing: gauge u_R, c_R, t0_R rows" },
+  UUR4 @@SM_69@@ ComplexParameter @@SM_70@@UGen]},
+    Value -> {UUR4[1] -> 0, UUR4[2] -> 0, UUR4[3] -> -sRu, UUR4[4] -> cRu},
+    Description -> "right mixing: gauge T0_R row" }
+};
+
+LQKin @@SM_71@@ @@SM_72@@ QXTbar@@SM_73@@QXT@@SM_74@@];
+
+LXTMass @@SM_75@@ cc},
+  ExpandIndices[ -MVX QXTbar[sp,ii,cc].QXT[sp,ii,cc], FlavorExpand -> SU2D]];
+
+LQYuk @@SM_76@@ ff@@SM_77@@ ydq[ff] QLbar[sp,ii,ff@@SM_78@@ff@@SM_79@@ yuq[ff] QLbar[sp,ii,ff@@SM_80@@ff@@SM_81@@
+     - y43u QXTbar[sp,ii@@SM_82@@3,cc] Phi[ii@@SM_83@@
+  (yuk + HC[yuk]) /. feynmangaugerules];
+
+LNuR @@SM_84@@ I*( vebar.Ga[mu].ProjP.del[ve,mu] + vmbar.Ga[mu].ProjP.del[vm,mu] + vtbar.Ga[mu].ProjP.del[vt,mu] )];
+
+LVLQXT := LSM + LQKin + LXTMass + LQYuk + LNuR;

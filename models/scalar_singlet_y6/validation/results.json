@@ -1,0 +1,45 @@
+{
+  "model": "scalar_singlet_y6",
+  "archived_verdict": "pass",
+  "date": "2026-11-23",
+  "identity": {
+    "tested_particle_table_sha256": "a8254b4c93541a83e628c43949788941972f301f670382167fc87fed1ffda7f5",
+    "archived_particle_table_sha256": "a8254b4c93541a83e628c43949788941972f301f670382167fc87fed1ffda7f5"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "s1y6_NC_M400",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.026021901798814445,
+      "observed": 0.026036,
+      "source": "verdict",
+      "relative_tolerance": 0.002246504839453065,
+      "decision": "pass",
+      "error_pb": 1.0818e-05,
+      "ratio": 1.000541782122404
+    },
+    {
+      "point": "s1y6_NC_M300",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.06168154500459721,
+      "observed": 0.061704,
+      "source": "verdict",
+      "relative_tolerance": 0.0023259918319719955,
+      "decision": "pass",
+      "error_pb": 2.7273e-05,
+      "ratio": 1.0003640472267858
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "e43ca5fcafdc0ab0b19345def31aab215d311f492591be676ea320f50c840383",
+    "acceptance_clarification_2026-11-24": "c2cf583a3b119d4c679de754bfdc3beb3a6cf18de427f68a4c5e72a839c07a14"
+  },
+  "records_sha256": {
+    "verdict": "ba7ec6a8eaced63db182e029f8080129c2a83a8b020dd72ba9700028e75d9950",
+    "reference": "5f837f1ef38e48a54912fce9ad9a39980d7e74c8c107353f222013d2d77a0c24"
+  }
+}

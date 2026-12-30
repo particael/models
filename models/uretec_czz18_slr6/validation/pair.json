@@ -1,0 +1,35 @@
+{
+  "model": "uretec_czz18_slr6",
+  "version": "pair-2",
+  "process": "a a > sp1+ sp1-",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 604.8845795169345,
+    "twice_spin": 0,
+    "charge": 1.0,
+    "colour_dimension": 1,
+    "external_widths_GeV": 0,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 3,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 1512.2114487923363,
+      "expected_pb": 0.02489729039831316,
+      "observed_pb": 0.024897290398313145,
+      "relative_error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 2016.2819317231156,
+      "expected_pb": 0.01616399819426093,
+      "observed_pb": 0.016163998194258903,
+      "relative_error": 1.2534417948018017e-13,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

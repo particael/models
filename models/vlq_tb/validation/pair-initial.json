@@ -1,0 +1,34 @@
+{
+  "model": "vlq_tb",
+  "version": "pair-1",
+  "process": "a a > vlb vlb~",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 1000.1492914317918,
+    "twice_spin": 1,
+    "charge": 0.3333333333333333,
+    "colour_dimension": 3,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 8,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 2500.3732285794795,
+      "expected_pb": 0.0017819589827313754,
+      "observed_pb": 0.0017819423903605045,
+      "relative_error": 9.31130908832234e-06,
+      "passed": false
+    },
+    {
+      "energy_GeV": 3333.8309714393067,
+      "expected_pb": 0.0017521506160776798,
+      "observed_pb": 0.0017521363987291795,
+      "relative_error": 8.114227378563932e-06,
+      "passed": false
+    }
+  ],
+  "passed": false
+}

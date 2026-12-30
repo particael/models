@@ -1,0 +1,179 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_RZY13_T3B_ap1";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version -> "2.1",
+  Date -> "25.11.2026",
+  References -> {"D. Restrepo, O. Zapata, C. E. Yaguna, arXiv:1308.3655v2, Table 29 (Model T3-B), summary Table 33 (PDF p.25)", "S. May, arXiv:2003.04157v1, Appendix E, Eq. (E.32) (PDF p.189)"}
+};
+
+M$ClassesDescription = {
+  S[601] == { ClassName -> PHR, SelfConjugate -> True, Mass -> {MPHR, Internal}, Width -> {WPHR, 0.0},
+    PropagatorLabel -> "PHR", PropagatorType -> D, PropagatorArrow -> None, PDG -> 9906411, ParticleName -> "s0r",
+    FullName -> "scalar mass eigenstate (rxphipx1R)" },
+  S[602] == { ClassName -> PHI, SelfConjugate -> True, Mass -> {MPHI, Internal}, Width -> {WPHI, 0.03144083192424886},
+    PropagatorLabel -> "PHI", PropagatorType -> D, PropagatorArrow -> None, PDG -> 9906412, ParticleName -> "s0i",
+    FullName -> "scalar mass eigenstate (rxphipx1I)" },
+  S[603] == { ClassName -> SP1, SelfConjugate -> False, Mass -> {MSP1, Internal}, Width -> {WSP1, 0.11945782827009055},
+    QuantumNumbers -> {Q -> 1}, PropagatorLabel -> "SP1", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9906413,
+    ParticleName -> "s1+", AntiParticleName -> "s1-", FullName -> "scalar mass eigenstate (2x2 [('phip', 0), ('phi', 1)])" },
+  S[604] == { ClassName -> SP2, SelfConjugate -> False, Mass -> {MSP2, Internal}, Width -> {WSP2, 0.0013059492255613168},
+    QuantumNumbers -> {Q -> 1}, PropagatorLabel -> "SP2", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9906414,
+    ParticleName -> "s2+", AntiParticleName -> "s2-", FullName -> "scalar mass eigenstate (2x2 [('phip', 0), ('phi', 1)])" },
+  S[605] == { ClassName -> SPP, SelfConjugate -> False, Mass -> {MSPP, Internal}, Width -> {WSPP, 0.00047839915360090783},
+    QuantumNumbers -> {Q -> 2}, PropagatorLabel -> "SPP", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9906415,
+    ParticleName -> "s++", AntiParticleName -> "s--", FullName -> "scalar mass eigenstate (('phi', 0))" },
+  F[606] == { ClassName -> EP, SelfConjugate -> False, Mass -> {MEP, Internal}, Width -> {WEP, 1.1075976637808043*^-05},
+    QuantumNumbers -> {Q -> 1}, PropagatorLabel -> "EP", PropagatorType -> Straight, PropagatorArrow -> Forward, PDG -> 9906421,
+    ParticleName -> "e4+", AntiParticleName -> "e4-", FullName -> "Dirac fermion mass eigenstate" }
+};
+
+M$Parameters = {
+  lam13 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 1, Value -> 0.0009798359187591023, InteractionOrder -> {QED, 2},
+    Description -> "- (lambda13 (phi^dagger H)(H phi') + H.c.) (E.32)" },
+  lam3 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 2, Value -> -0.16248363034675672, InteractionOrder -> {QED, 2},
+    Description -> "- (lambda3 (H^dagger phi')^2 + H.c.) (E.32)" },
+  lam2 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 3, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- lambda2 (H^dagger H)(phi^dagger phi) (E.32)" },
+  lam7 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 4, Value -> -1.0029920453446308, InteractionOrder -> {QED, 2},
+    Description -> "- lambda7 (H^dagger phi)(phi^dagger H) (E.32)" },
+  lam1 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 5, Value -> 0.6500328329026333, InteractionOrder -> {QED, 2},
+    Description -> "- lambda1 (H^dagger H)(phi'^dagger phi') (E.32)" },
+  lam5 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 6, Value -> -0.3250655722091198, InteractionOrder -> {QED, 2},
+    Description -> "- lambda5 (H^dagger phi')(phi'^dagger H) (E.32)" },
+  lam12 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 7, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- lambda12 (phi^dagger phi)^2 (E.32)" },
+  M2phi == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 8, Value -> 52900.0,
+    Description -> "- M_phi^2 phi^dagger phi (E.32)" },
+  lam9 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 9, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- lambda9 (phi'^dagger phi')(phi^dagger phi) (E.32)" },
+  lam10 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 10, Value -> 0.0, InteractionOrder -> {QED, 2},
+    Description -> "- lambda10 (phi'^dagger phi)(phi^dagger phi') (E.32)" },
+  lam8 == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 11, Value -> 0.1, InteractionOrder -> {QED, 2},
+    Description -> "- lambda8 (phi'^dagger phi')^2 (E.32)" },
+  M2phip == { ParameterType -> External, BlockName -> POTNEW, OrderBlock -> 12, Value -> 2500.0,
+    Description -> "- M_phi'^2 phi'^dagger phi' (E.32)" },
+  lam15abs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 1, Value -> 0.001, InteractionOrder -> {QED, 1},
+    Description -> "|lam15| lepton flavour 1, generation 1 ((E.32))" },
+  lam15ph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 1, Value -> 0.0,
+    Description -> "phase of lam15 lepton flavour 1, generation 1 (rad)" },
+  lam15abs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 2, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|lam15| lepton flavour 2, generation 1 ((E.32))" },
+  lam15ph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 2, Value -> 0.0,
+    Description -> "phase of lam15 lepton flavour 2, generation 1 (rad)" },
+  lam15abs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 3, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|lam15| lepton flavour 3, generation 1 ((E.32))" },
+  lam15ph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 3, Value -> 0.0,
+    Description -> "phase of lam15 lepton flavour 3, generation 1 (rad)" },
+  lam14abs11 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 4, Value -> 0.001, InteractionOrder -> {QED, 1},
+    Description -> "|lam14| lepton flavour 1, generation 1 ((E.32))" },
+  lam14ph11 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 4, Value -> 0.0,
+    Description -> "phase of lam14 lepton flavour 1, generation 1 (rad)" },
+  lam14abs21 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 5, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|lam14| lepton flavour 2, generation 1 ((E.32))" },
+  lam14ph21 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 5, Value -> 0.0,
+    Description -> "phase of lam14 lepton flavour 2, generation 1 (rad)" },
+  lam14abs31 == { ParameterType -> External, BlockName -> YUKNEW, OrderBlock -> 6, Value -> 0.0, InteractionOrder -> {QED, 1},
+    Description -> "|lam14| lepton flavour 3, generation 1 ((E.32))" },
+  lam14ph31 == { ParameterType -> External, BlockName -> YUKPHASE, OrderBlock -> 6, Value -> 0.0,
+    Description -> "phase of lam14 lepton flavour 3, generation 1 (rad)" },
+  Mpsi == { ParameterType -> External, BlockName -> MASSNEW, OrderBlock -> 1, Value -> 400.0,
+    Description -> "- (M_psi1psi2 psi1 psi2 + H.c.) (E.32); our default" },
+  lam1511 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lam15abs11 Exp[I lam15ph11],
+    InteractionOrder -> {QED, 1}, Description -> "lam15 = modulus x exp(i phase)" },
+  lam1521 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lam15abs21 Exp[I lam15ph21],
+    InteractionOrder -> {QED, 1}, Description -> "lam15 = modulus x exp(i phase)" },
+  lam1531 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lam15abs31 Exp[I lam15ph31],
+    InteractionOrder -> {QED, 1}, Description -> "lam15 = modulus x exp(i phase)" },
+  lam1411 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lam14abs11 Exp[I lam14ph11],
+    InteractionOrder -> {QED, 1}, Description -> "lam14 = modulus x exp(i phase)" },
+  lam1421 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lam14abs21 Exp[I lam14ph21],
+    InteractionOrder -> {QED, 1}, Description -> "lam14 = modulus x exp(i phase)" },
+  lam1431 == { ParameterType -> Internal, ComplexParameter -> True, Value -> lam14abs31 Exp[I lam14ph31],
+    InteractionOrder -> {QED, 1}, Description -> "lam14 = modulus x exp(i phase)" },
+  SP1thdd == { ParameterType -> Internal, Value -> -M2phi + M2phip + (1/2)*lam1*vev^2 - 1/2*lam2*vev^2 - 1/2*lam7*vev^2,
+    Description -> "a - d of the 2x2 block (separate parameter: the 1e-300 regulator is added after the difference)" },
+  SP1th == { ParameterType -> Internal, Value -> -1/2*ArcTan[lam13*vev^2/(SP1thdd + 1/1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000)],
+    Description -> "2x2 mixing angle of [('phip', 0), ('phi', 1)] (theta = 1/2 arctan(2b/((a-d)+1e-300)); the 1e-300 changes nothing unless a = d exactly)" },
+  MPHR == { ParameterType -> Internal, Value -> Sqrt[M2phip + (1/2)*lam1*vev^2 + lam3*vev^2 + (1/2)*lam5*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MPHI == { ParameterType -> Internal, Value -> Sqrt[M2phip + (1/2)*lam1*vev^2 - lam3*vev^2 + (1/2)*lam5*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MSP1 == { ParameterType -> Internal, Value -> Sqrt[-lam13*vev^2*Sin[SP1th]*Cos[SP1th] + (M2phip + (1/2)*lam1*vev^2)*Cos[SP1th]^2 + (M2phi + (1/2)*lam2*vev^2 + (1/2)*lam7*vev^2)*Sin[SP1th]^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MSP2 == { ParameterType -> Internal, Value -> Sqrt[lam13*vev^2*Sin[SP1th]*Cos[SP1th] + (M2phip + (1/2)*lam1*vev^2)*Sin[SP1th]^2 + (M2phi + (1/2)*lam2*vev^2 + (1/2)*lam7*vev^2)*Cos[SP1th]^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MSPP == { ParameterType -> Internal, Value -> Sqrt[M2phi + (1/2)*lam2*vev^2],
+    Description -> "tree-level mass (generator: second derivative of the potential at H = (0, v/Sqrt2))" },
+  MEP == { ParameterType -> Internal, Value -> Mpsi,
+    Description -> "tree-level fermion mass (generator: mass matrix analysis)" }
+};
+
+Tphip = {{{0, 1/2}, {1/2, 0}}, {{0, -1/2*I}, {(1/2)*I, 0}}, {{1/2, 0}, {0, -1/2}}};
+Vphip = {(Cos[SP1th] SP1 - Sin[SP1th] SP2), ((PHR) + I (PHI))/Sqrt[2]};
+Yphip = 1/2;
+Dphip[i_, mu_] := del[Vphip[[i]], mu] - I g1 Yphip B[mu] Vphip[[i]] - I gw Sum[Tphip[[aa, i, j]] Vphip[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 2}];
+LKinphip := Block[{mu}, Sum[HC[Dphip[i, mu]] Dphip[i, mu], {i, 1, 2}]];
+Tphi = {{{0, 1/2}, {1/2, 0}}, {{0, -1/2*I}, {(1/2)*I, 0}}, {{1/2, 0}, {0, -1/2}}};
+Vphi = {SPP, (Sin[SP1th] SP1 + Cos[SP1th] SP2)};
+Yphi = 3/2;
+Dphi[i_, mu_] := del[Vphi[[i]], mu] - I g1 Yphi B[mu] Vphi[[i]] - I gw Sum[Tphi[[aa, i, j]] Vphi[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 2}];
+LKinphi := Block[{mu}, Sum[HC[Dphi[i, mu]] Dphi[i, mu], {i, 1, 2}]];
+LKinF := Block[{mu},
+  + I EPbar.Ga[mu].del[EP, mu]
+  + g1 (1) HC[1] (1) EPbar.Ga[mu].ProjM.EP B[mu]
+  + g1 (-1) HC[1] (1) (-EPbar.Ga[mu].ProjP.EP) B[mu]];
+
+feynmangaugerules := If[Not[FeynmanGauge], {G0|GP|GPbar -> 0}, {}];
+
+LPotNew := ( 0
+
+  - lam13 ((Phibar[1])^2*(HC[((PHR) + I (PHI))/Sqrt[2]])*(SPP) - (Phibar[1])*(Phibar[2])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(SPP) + (Phibar[1])*(Phibar[2])*(HC[((PHR) + I (PHI))/Sqrt[2]])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) - (Phibar[2])^2*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (HC[SPP])*(Phi[1])^2*(((PHR) + I (PHI))/Sqrt[2]) - (HC[SPP])*(Phi[1])*(Phi[2])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[1])*(Phi[2])*(((PHR) + I (PHI))/Sqrt[2]) - (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[2])^2*((Cos[SP1th] SP1 - Sin[SP1th] SP2)))
+
+  - lam3 ((Phibar[1])^2*((Cos[SP1th] SP1 - Sin[SP1th] SP2))^2 + 2*(Phibar[1])*(Phibar[2])*((Cos[SP1th] SP1 - Sin[SP1th] SP2))*(((PHR) + I (PHI))/Sqrt[2]) + (Phibar[2])^2*(((PHR) + I (PHI))/Sqrt[2])^2 + (HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])^2*(Phi[1])^2 + 2*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(HC[((PHR) + I (PHI))/Sqrt[2]])*(Phi[1])*(Phi[2]) + (HC[((PHR) + I (PHI))/Sqrt[2]])^2*(Phi[2])^2)
+
+  - lam2 ((Phibar[1])*(HC[SPP])*(Phi[1])*(SPP) + (Phibar[1])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[1])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (Phibar[2])*(HC[SPP])*(Phi[2])*(SPP) + (Phibar[2])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[2])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)))
+
+  - lam7 ((Phibar[1])*(HC[SPP])*(Phi[1])*(SPP) + (Phibar[1])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[2])*(SPP) + (Phibar[2])*(HC[SPP])*(Phi[1])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (Phibar[2])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(Phi[2])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)))
+
+  - lam1 ((Phibar[1])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[1])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (Phibar[1])*(HC[((PHR) + I (PHI))/Sqrt[2]])*(Phi[1])*(((PHR) + I (PHI))/Sqrt[2]) + (Phibar[2])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[2])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (Phibar[2])*(HC[((PHR) + I (PHI))/Sqrt[2]])*(Phi[2])*(((PHR) + I (PHI))/Sqrt[2]))
+
+  - lam5 ((Phibar[1])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[1])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (Phibar[1])*(HC[((PHR) + I (PHI))/Sqrt[2]])*(Phi[2])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (Phibar[2])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(Phi[1])*(((PHR) + I (PHI))/Sqrt[2]) + (Phibar[2])*(HC[((PHR) + I (PHI))/Sqrt[2]])*(Phi[2])*(((PHR) + I (PHI))/Sqrt[2]))
+
+  - lam12 ((HC[SPP])^2*(SPP)^2 + 2*(HC[SPP])*(HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(SPP)*((Sin[SP1th] SP1 + Cos[SP1th] SP2)) + (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])^2*((Sin[SP1th] SP1 + Cos[SP1th] SP2))^2)
+
+  - M2phi ((HC[SPP])*(SPP) + (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*((Sin[SP1th] SP1 + Cos[SP1th] SP2)))
+
+  - lam9 ((HC[SPP])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(SPP)*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (HC[SPP])*(HC[((PHR) + I (PHI))/Sqrt[2]])*(SPP)*(((PHR) + I (PHI))/Sqrt[2]) + (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*((Sin[SP1th] SP1 + Cos[SP1th] SP2))*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(HC[((PHR) + I (PHI))/Sqrt[2]])*((Sin[SP1th] SP1 + Cos[SP1th] SP2))*(((PHR) + I (PHI))/Sqrt[2]))
+
+  - lam10 ((HC[SPP])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(SPP)*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (HC[SPP])*(HC[((PHR) + I (PHI))/Sqrt[2]])*((Sin[SP1th] SP1 + Cos[SP1th] SP2))*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(SPP)*(((PHR) + I (PHI))/Sqrt[2]) + (HC[(Sin[SP1th] SP1 + Cos[SP1th] SP2)])*(HC[((PHR) + I (PHI))/Sqrt[2]])*((Sin[SP1th] SP1 + Cos[SP1th] SP2))*(((PHR) + I (PHI))/Sqrt[2]))
+
+  - lam8 ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])^2*((Cos[SP1th] SP1 - Sin[SP1th] SP2))^2 + 2*(HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*(HC[((PHR) + I (PHI))/Sqrt[2]])*((Cos[SP1th] SP1 - Sin[SP1th] SP2))*(((PHR) + I (PHI))/Sqrt[2]) + (HC[((PHR) + I (PHI))/Sqrt[2]])^2*(((PHR) + I (PHI))/Sqrt[2])^2)
+
+  - M2phip ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])*((Cos[SP1th] SP1 - Sin[SP1th] SP2)) + (HC[((PHR) + I (PHI))/Sqrt[2]])*(((PHR) + I (PHI))/Sqrt[2]))
+ ) /. feynmangaugerules;
+
+LYukNew0 := ( 0
+
+  - (((Sin[SP1th] SP1 + Cos[SP1th] SP2))) lam1511 (1) EPbar.ProjM.ve
+  - (((Sin[SP1th] SP1 + Cos[SP1th] SP2))) lam1521 (1) EPbar.ProjM.vm
+  - (((Sin[SP1th] SP1 + Cos[SP1th] SP2))) lam1531 (1) EPbar.ProjM.vt
+  - (-(SPP)) lam1511 (1) EPbar.ProjM.e
+  - (-(SPP)) lam1521 (1) EPbar.ProjM.mu
+  - (-(SPP)) lam1531 (1) EPbar.ProjM.ta
+
+  - ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])) lam1411 (1) CC[EPbar].ProjM.ve
+  - ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])) lam1421 (1) CC[EPbar].ProjM.vm
+  - ((HC[(Cos[SP1th] SP1 - Sin[SP1th] SP2)])) lam1431 (1) CC[EPbar].ProjM.vt
+  - ((HC[((PHR) + I (PHI))/Sqrt[2]])) lam1411 (1) CC[EPbar].ProjM.e
+  - ((HC[((PHR) + I (PHI))/Sqrt[2]])) lam1421 (1) CC[EPbar].ProjM.mu
+  - ((HC[((PHR) + I (PHI))/Sqrt[2]])) lam1431 (1) CC[EPbar].ProjM.ta
+
+  - (1) Mpsi (1) (1) EPbar.ProjM.EP
+ );
+LYukNew := (LYukNew0 + HC[LYukNew0]) /. feynmangaugerules;
+
+LNew := LKinphip + LKinphi + LKinF + LPotNew + LYukNew;
+LFull := LSM + LNew;

@@ -1,0 +1,367 @@
+{
+  "model": "vlq_by",
+  "archived_verdict": "pass",
+  "date": "2026-11-25T02:50:30",
+  "identity": {
+    "tested_particle_table_sha256": "122e373459d9a39cd94706c5bc2ef8aaa0da58e31cfb9de947d89f9426e84cfd",
+    "archived_particle_table_sha256": "8d43c5a30b9a4474cc7438cd9bfdee25045388817cf8a73f10dd1c8d265061bc",
+    "old_to_new_PDG": {
+      "9907001": 9907101
+    }
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {},
+  "comparisons": [
+    {
+      "point": "V1_fit1_m1000",
+      "quantity": "Y_Wb",
+      "unit": "GeV",
+      "expected": 4.6229668575819804,
+      "observed": 4.62296685758198,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V1_fit1_m1000",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 9.67727848641336e-05,
+      "observed": 9.67727848641336e-05,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V1_fit1_m1000",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 2.256753315127249,
+      "observed": 2.2567533151272494,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V1_fit1_m1000",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 2.328272811579155,
+      "observed": 2.3282728115791533,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V2_fit2_m1000",
+      "quantity": "Y_Wb",
+      "unit": "GeV",
+      "expected": 7.790166511099219,
+      "observed": 7.790166511099215,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V2_fit2_m1000",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 0.00016739007762307703,
+      "observed": 0.000167390077623077,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V2_fit2_m1000",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 3.8227961555448693,
+      "observed": 3.822796155544867,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V2_fit2_m1000",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 3.9439530145541823,
+      "observed": 3.943953014554183,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V3_max_m1000",
+      "quantity": "Y_Wb",
+      "unit": "GeV",
+      "expected": 10.117981819049286,
+      "observed": 10.117981819049284,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V3_max_m1000",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 0.00022178920859699042,
+      "observed": 0.00022178920859699044,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V3_max_m1000",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 4.984961081943521,
+      "observed": 4.9849610819435215,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V3_max_m1000",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 5.142958230250099,
+      "observed": 5.142958230250103,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V4_fit1_m1400",
+      "quantity": "Y_Wb",
+      "unit": "GeV",
+      "expected": 12.68688368870727,
+      "observed": 12.686883688707262,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V4_fit1_m1400",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 0.00014165661697121935,
+      "observed": 0.00014165661697121933,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V4_fit1_m1400",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 6.288850143740858,
+      "observed": 6.28885014374086,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V4_fit1_m1400",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 6.3896984561236545,
+      "observed": 6.389698456123652,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V5_fit2_m1100",
+      "quantity": "Y_Wb",
+      "unit": "GeV",
+      "expected": 10.369215840287092,
+      "observed": 10.369215840287088,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V5_fit2_m1100",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 0.00018707572022809042,
+      "observed": 0.00018707572022809042,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V5_fit2_m1100",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 5.116114959209958,
+      "observed": 5.116114959209957,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V5_fit2_m1100",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 5.249727300709454,
+      "observed": 5.249727300709449,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V6_s03_m500",
+      "quantity": "Y_Wb",
+      "unit": "GeV",
+      "expected": 3.1966795409167146,
+      "observed": 3.1966795409167132,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V6_s03_m500",
+      "quantity": "B_Wt",
+      "unit": "GeV",
+      "expected": 0.0002448779131694052,
+      "observed": 0.00024487791316940517,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V6_s03_m500",
+      "quantity": "B_Hb",
+      "unit": "GeV",
+      "expected": 1.4770137368976868,
+      "observed": 1.4770137368976868,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "V6_s03_m500",
+      "quantity": "B_Zb",
+      "unit": "GeV",
+      "expected": 1.6744445463996915,
+      "observed": 1.674444546399692,
+      "source": "verdict",
+      "relative_tolerance": 0.001
+    },
+    {
+      "point": "Higgs-reduction",
+      "quantity": "Higgs to b pair width reduction",
+      "unit": "%",
+      "expected": 6.4,
+      "observed": 6.375023999999973,
+      "source": "verdict",
+      "decision": "pass",
+      "allowed_interval": [
+        6.35,
+        6.45
+      ],
+      "ratio_over_cosine_fourth": 1.0000000000000002
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "t_Wb",
+      "unit": "GeV",
+      "expected": 1.4668768693401673,
+      "observed": 1.4668768693401673,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "ratio": 1.0
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "h_bb",
+      "unit": "GeV",
+      "expected": 0.005390686522769101,
+      "observed": 0.005390686522769101,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "ratio": 1.0
+    },
+    {
+      "point": "SM_limit",
+      "quantity": "Z_bb",
+      "unit": "GeV",
+      "expected": 0.36277728022939065,
+      "observed": 0.36277728022939065,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "ratio": 1.0
+    },
+    {
+      "point": "Q1_gg_BB",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.6568688069758247,
+      "observed": 0.655154,
+      "source": "verdict",
+      "relative_tolerance": 0.00650242385759684,
+      "decision": "pass",
+      "error_pb": 0.001201645,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "Q2_uu_BB",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.6200230215502396,
+      "observed": 0.61997,
+      "source": "verdict",
+      "relative_tolerance": 0.0013244463441779441,
+      "decision": "pass",
+      "error_pb": 6.7049e-05,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "Q3_gg_YY",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.6670182603820269,
+      "observed": 0.666025,
+      "source": "verdict",
+      "relative_tolerance": 0.00582049022183852,
+      "decision": "pass",
+      "error_pb": 0.001070189,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "E1_uu_YY_sR0",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.010552620726031081,
+      "observed": 0.010553,
+      "source": "verdict",
+      "relative_tolerance": 0.0013134228181559747,
+      "decision": "pass",
+      "error_pb": 1.102517e-06,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "E2_udbar_BYbar_sR0",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.023131449497119826,
+      "observed": 0.023128,
+      "source": "verdict",
+      "relative_tolerance": 0.0013555819785541336,
+      "decision": "pass",
+      "error_pb": 2.7413e-06,
+      "alpha_s": 0.1300001
+    },
+    {
+      "point": "L1_lib_gg_BB",
+      "quantity": "comparison ratio",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0022193255326226,
+      "source": "verdict",
+      "relative_tolerance": 0.008715010381814842,
+      "decision": "pass"
+    },
+    {
+      "point": "L2_lib_gg_YY",
+      "quantity": "comparison ratio",
+      "unit": "1",
+      "expected": 1,
+      "observed": 1.0030959798806351,
+      "source": "verdict",
+      "relative_tolerance": 0.007959654698350877,
+      "decision": "pass"
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "60a9569590db0cb686dd8c2abe8ecabf1490cc89898d19ae116eb9f9f23d1e8e"
+  },
+  "records_sha256": {
+    "verdict": "439a01cd5e9c97cdcf5afc7e226f88d11fe3da8365331a14982b42d332c37f98",
+    "PDG_mapping": "782ad56ad3864d460990db0703091b9dbd805c0c985734896fa3030ba8bf06e2",
+    "PDG_raw_comparison": "644028d4e48f183db009cd08a9df807f62859a4dfd8a16ca400b8c79b6a4e1bc",
+    "PDG_python3_comparison": "f63c08442076092820558daf95064b1d9c7c81471b57a3d638de2eb5efd9419d",
+    "reference": "de177f0eb0ed1576de26b05b4d17bd2eebe7a1a0c1bc55ee7b48922e32c2b38c",
+    "partonic_points": "9fefa5b6d6c8d20904db99d0a6529ad24c0af5b57b18b4654855168e6a114f41"
+  }
+}

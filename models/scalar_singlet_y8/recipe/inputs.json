@@ -1,0 +1,20 @@
+{
+  "id": "scalar_singlet_y8",
+  "model": "Particael_Scalar_Singlet_Y8",
+  "version": "1.0",
+  "lagrangian": "LS1Y8",
+  "source_sha256": "6c30c17ad10ced47057cd6cccaf1fe764902f921b947d93d1a6e1bf017058bde",
+  "distributed_sha256": "62715b76fb70d96ec50f55a9d00674648bff9fd04a90d2134d669f5fcda5bf40",
+  "distributed_file": "scalar_singlet_y8.fr",
+  "requires_assembly": false,
+  "restrictions": [
+    "Massless.rst",
+    "DiagonalCKM.rst"
+  ],
+  "pdg_migrated": false,
+  "feynrules": "2.3.49",
+  "wolfram": 15.0,
+  "input_verified_against_record": true,
+  "historical_summary_sha256": "802990b2c549b53b1874cbecd557fbe0f6bcc881a3e9eeb4dc7a766103fe3d07",
+  "archive_sha256": "79e8bef3dca3de20ffb96dbf391b08e9d7d0a28d33c3ead8e7da48f6830a4206"
+}

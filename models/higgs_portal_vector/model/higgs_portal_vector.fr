@@ -1,0 +1,33 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Higgs_Portal_Vector_DM";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Biekoetter, Pierre, arXiv:2208.05505v2 Sec. 3.1, Eqs.(3.1)-(3.2)"}
+};
+
+M$ClassesDescription = {
+  V[100] == { ClassName -> VD, SelfConjugate -> True, Mass -> {MVD, 50.}, Width -> {WVD, 0.},
+    PropagatorLabel -> "VD", PropagatorType -> Sine, PropagatorArrow -> None, PDG -> 9907001,
+    ParticleName -> "vdm", FullName -> "Higgs-portal real vector dark matter" }
+};
+
+M$Parameters = {
+  lamV == {
+    ParameterType -> External, BlockName -> HPORTAL, OrderBlock -> 1, Value -> 0.01, InteractionOrder -> {QED, 2},
+    TeX -> Subscript[\[Lambda], V], Description -> "Higgs-portal coupling lambda_V of 2208.05505 Eq.(3.1)" },
+  MVD0 == {
+    ParameterType -> Internal, Value -> Sqrt[MVD^2 + lamV vev^2/4],
+    Description -> "bare vector mass mV0 (mV0^2 = MVD^2 + lambda_V v^2/4, from Eq.(3.1) after EWSB)" }
+};
+
+LVDKin := Block[{mu, nu}, -1/4 FS[VD, mu, nu] FS[VD, mu, nu] + 1/2 MVD0^2 VD[mu] VD[mu] ];
+
+LVDPortal := Block[{ii, mu, feynmangaugerules},
+  feynmangaugerules = If[Not[FeynmanGauge], {G0|GP|GPbar -> 0}, {}];
+  ExpandIndices[ -1/4 lamV Phibar[ii] Phi[ii] VD[mu] VD[mu], FlavorExpand -> {SU2D}] /. feynmangaugerules ];
+
+LVD := LSM + LVDKin + LVDPortal;

@@ -1,0 +1,30 @@
+{
+  "model": "singlet_dirac_ym3",
+  "shared_inputs": {},
+  "points": {
+    "photon-1": {
+      "process": "u u~ > X X~ / z",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "Q": 3
+    },
+    "photon-2": {
+      "process": "u u~ > X X~ / z",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 300.0,
+      "Q": 3
+    },
+    "ratio": {
+      "points": [
+        "photon-1",
+        "photon-2"
+      ]
+    },
+    "vll_singlet_ym3__NC0": {
+      "process": "u u~ > s1d--- s1d+++",
+      "sqrt_s_GeV": 1000,
+      "mass_GeV": 400.0,
+      "seed": 7231002
+    }
+  }
+}

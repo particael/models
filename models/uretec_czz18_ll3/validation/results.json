@@ -1,0 +1,238 @@
+{
+  "model": "uretec_czz18_ll3",
+  "archived_verdict": "pass",
+  "date": "2026-11-25T12:11:55",
+  "identity": {
+    "tested_particle_table_sha256": "7b01793ed11df2009a3d61ca71bd1f59688ab4f615c5593dc3d92d3c1d6ce627",
+    "archived_particle_table_sha256": "7b01793ed11df2009a3d61ca71bd1f59688ab4f615c5593dc3d92d3c1d6ce627"
+  },
+  "previous_attempts": [],
+  "width_point_decisions": {
+    "LL3_default": "pass",
+    "LL3_f_e_tau": "pass",
+    "LL3_f_closed": "pass",
+    "LL3_f_portal_h": "pass"
+  },
+  "comparisons": [
+    {
+      "point": "LL3_e_F_NC",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.02488787689923024,
+      "observed": 0.02489,
+      "source": "verdict",
+      "relative_tolerance": 0.0013708718360787465,
+      "decision": "pass",
+      "error_pb": 3.077e-06
+    },
+    {
+      "point": "LL3_e_F_CC",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.07273095412473625,
+      "observed": 0.07274,
+      "source": "verdict",
+      "relative_tolerance": 0.0014071075061864173,
+      "decision": "pass",
+      "error_pb": 9.871e-06
+    },
+    {
+      "point": "LL3_e_S_NC",
+      "quantity": "cross section",
+      "unit": "pb",
+      "expected": 0.0017133762501277004,
+      "observed": 0.001713,
+      "source": "verdict",
+      "relative_tolerance": 0.002188441330998249,
+      "decision": "pass",
+      "error_pb": 6.786e-07
+    },
+    {
+      "point": "LL3_default",
+      "quantity": "s+ > f0~ mu+",
+      "unit": "GeV",
+      "expected": 7.018732990352584,
+      "observed": 7.018735,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_default",
+      "quantity": "s+ > f+ vm(~)",
+      "unit": "GeV",
+      "expected": 7.018732990352584,
+      "observed": 7.018735,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_default",
+      "quantity": "total width of f0",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_default",
+      "quantity": "total width of f-",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_default",
+      "quantity": "total width of s+",
+      "unit": "GeV",
+      "expected": 14.037465980705168,
+      "observed": 14.03747,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_e_tau",
+      "quantity": "s+ > f0~ e+",
+      "unit": "GeV",
+      "expected": 1.057859698651575,
+      "observed": 1.0578597069407998,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_e_tau",
+      "quantity": "s+ > f0~ ta+",
+      "unit": "GeV",
+      "expected": 2.9384598998737084,
+      "observed": 2.938460110632,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_e_tau",
+      "quantity": "s+ > f+ ve(~)",
+      "unit": "GeV",
+      "expected": 1.057859698651575,
+      "observed": 1.0578597069407998,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_e_tau",
+      "quantity": "s+ > f+ vt(~)",
+      "unit": "GeV",
+      "expected": 2.9384991629210413,
+      "observed": 2.9384992747542,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_e_tau",
+      "quantity": "total width of f0",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_e_tau",
+      "quantity": "total width of f-",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_e_tau",
+      "quantity": "total width of s+",
+      "unit": "GeV",
+      "expected": 7.9926784600979,
+      "observed": 7.992678,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_closed",
+      "quantity": "total width of f0",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_closed",
+      "quantity": "total width of f-",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_closed",
+      "quantity": "total width of s+",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_portal_h",
+      "quantity": "H > s+ s-",
+      "unit": "GeV",
+      "expected": 0.0023156879450528718,
+      "observed": 0.0023156876049748,
+      "source": "verdict",
+      "relative_tolerance": 1e-05,
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_portal_h",
+      "quantity": "total width of f0",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_portal_h",
+      "quantity": "total width of f-",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    },
+    {
+      "point": "LL3_f_portal_h",
+      "quantity": "total width of s+",
+      "unit": "GeV",
+      "expected": 0.0,
+      "observed": 0.0,
+      "source": "verdict",
+      "decision": "pass"
+    }
+  ],
+  "criteria_sha256": {
+    "acceptance_criteria": "566b27f745c02d78fc31f16c637a6dfa19b42bed765f866c5125fa5afeef4d47",
+    "clarification_c": "2415e61307f84434350b3f952b8afa3da3a19703f69e87bd83121f9ec30eb977"
+  },
+  "records_sha256": {
+    "verdict": "387ea8e4ab036d25a6dd7905da4524218d1a9684e1e3d1210cc541ee34e5874f",
+    "model_specification": "3596d89a458afba26e7a46a251582c67d53b90e4bf257b4c5441799f8ac2fe1f",
+    "reference": "cc14e9d7c027e065a23b244e87e048b3605dafbc7ce402680f013dc9fcd154da"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "model": "quintuplet_dirac_y0",
+  "version": "pair-1",
+  "process": "a a > q5a1++ q5a1--",
+  "overrides": {},
+  "inputs": {
+    "mass_GeV": 599.0,
+    "twice_spin": 1,
+    "charge": 2.0,
+    "colour_dimension": 1,
+    "initial": "photons",
+    "aEWM1": 127.9
+  },
+  "diagrams": 2,
+  "nodes": 24,
+  "relative_tolerance": 1e-07,
+  "comparisons": [
+    {
+      "energy_GeV": 1497.5,
+      "expected_pb": 2.1461371307799935,
+      "observed_pb": 2.1461371307799917,
+      "relative_error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "energy_GeV": 1996.6666666666672,
+      "expected_pb": 2.1102368417703414,
+      "observed_pb": 2.1102368417703903,
+      "relative_error": 2.3092638912203256e-14,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

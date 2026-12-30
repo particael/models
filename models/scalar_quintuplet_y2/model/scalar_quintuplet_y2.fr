@@ -1,0 +1,52 @@
+(* Particael model input. See the accompanying generation guide and source references. *)
+
+M$ModelName = "Particael_Scalar_5plet_Y2";
+
+M$Information = {
+  Authors -> {"Particael"},
+  Version    -> "1.0",
+  Date       -> "23.11.2026",
+  References -> {"Cirelli, Strumia, arXiv:0903.3381v1 Eq.(1), Table 1", "Cirelli, Fornengo, Strumia, hep-ph/0512090v4 Eq.(1)", "Baumgart et al., arXiv:2309.11562v2 Eqs.(A.3),(A.10),(A.11)"}
+};
+
+TGEN = {
+  {{0, 2/2, 0, 0, 0}, {2/2, 0, Sqrt[6]/2, 0, 0}, {0, Sqrt[6]/2, 0, Sqrt[6]/2, 0}, {0, 0, Sqrt[6]/2, 0, 2/2}, {0, 0, 0, 2/2, 0}},
+  {{0, -I 2/2, 0, 0, 0}, {I 2/2, 0, -I Sqrt[6]/2, 0, 0}, {0, I Sqrt[6]/2, 0, -I Sqrt[6]/2, 0}, {0, 0, I Sqrt[6]/2, 0, -I 2/2}, {0, 0, 0, I 2/2, 0}},
+  DiagonalMatrix[{2, 1, 0, -1, -2}] };
+YMULTS5A = 2;
+S5AF = {S5A1, S5A2, S5A3, S5A4, S5A5};
+
+M$ClassesDescription = {
+  S[511] == { ClassName -> S5A1, SelfConjugate -> False, Mass -> {MS5A1, Internal}, Width -> {WS5A1, 0.}, QuantumNumbers -> {Q -> 4},
+    PropagatorLabel -> "S5A1", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905511,
+    ParticleName -> "s5a1++++", AntiParticleName -> "s5a1----", FullName -> "scalar_quintuplet_y2: T3 = 2, Q = 4" },
+  S[512] == { ClassName -> S5A2, SelfConjugate -> False, Mass -> {MS5A2, Internal}, Width -> {WS5A2, 0.}, QuantumNumbers -> {Q -> 3},
+    PropagatorLabel -> "S5A2", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905521,
+    ParticleName -> "s5a2+++", AntiParticleName -> "s5a2---", FullName -> "scalar_quintuplet_y2: T3 = 1, Q = 3" },
+  S[513] == { ClassName -> S5A3, SelfConjugate -> False, Mass -> {MS5A3, Internal}, Width -> {WS5A3, 0.}, QuantumNumbers -> {Q -> 2},
+    PropagatorLabel -> "S5A3", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905531,
+    ParticleName -> "s5a3++", AntiParticleName -> "s5a3--", FullName -> "scalar_quintuplet_y2: T3 = 0, Q = 2" },
+  S[514] == { ClassName -> S5A4, SelfConjugate -> False, Mass -> {MS5A4, Internal}, Width -> {WS5A4, 0.}, QuantumNumbers -> {Q -> 1},
+    PropagatorLabel -> "S5A4", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905541,
+    ParticleName -> "s5a4+", AntiParticleName -> "s5a4-", FullName -> "scalar_quintuplet_y2: T3 = -1, Q = 1" },
+  S[515] == { ClassName -> S5A5, SelfConjugate -> False, Mass -> {MS5A5, Internal}, Width -> {WS5A5, 0.}, QuantumNumbers -> {Q -> 0},
+    PropagatorLabel -> "S5A5", PropagatorType -> D, PropagatorArrow -> Forward, PDG -> 9905551,
+    ParticleName -> "s5a50", AntiParticleName -> "s5a50~", FullName -> "scalar_quintuplet_y2: T3 = -2, Q = 0" }
+};
+
+M$Parameters = {
+  MS5A == {
+    ParameterType -> External, BlockName -> MULTIPLET, OrderBlock -> 1, Value -> 1000.,
+    Description   -> "scalar_quintuplet_y2: common tree-level mass M (GeV), 0512090 Eq.(1)" },
+  MS5A1 == { ParameterType -> Internal, Value -> MS5A, Description -> "S5A1 mass = M (tree-level degenerate)" },
+  MS5A2 == { ParameterType -> Internal, Value -> MS5A, Description -> "S5A2 mass = M (tree-level degenerate)" },
+  MS5A3 == { ParameterType -> Internal, Value -> MS5A, Description -> "S5A3 mass = M (tree-level degenerate)" },
+  MS5A4 == { ParameterType -> Internal, Value -> MS5A, Description -> "S5A4 mass = M (tree-level degenerate)" },
+  MS5A5 == { ParameterType -> Internal, Value -> MS5A, Description -> "S5A5 mass = M (tree-level degenerate)" }
+};
+
+DS5A[i_, mu_] := del[S5AF[[i]], mu] - I g1 YMULTS5A B[mu] S5AF[[i]] - I gw Sum[TGEN[[aa, i, j]] S5AF[[j]] Wi[mu, aa], {aa, 1, 3}, {j, 1, 5}];
+
+LS5AKin := Block[{mu}, Sum[ HC[DS5A[i, mu]] DS5A[i, mu], {i, 1, 5}] - MS5A^2 Sum[ HC[S5AF[[i]]] S5AF[[i]], {i, 1, 5}] ];
+
+LS5A := LSM + LS5AKin;
